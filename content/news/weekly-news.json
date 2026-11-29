@@ -1,42 +1,42 @@
 {
-  "weekOf": "2026-11-23",
-  "lastUpdated": "2026-11-27T04:58:39Z",
+  "weekOf": "2026-11-29",
+  "lastUpdated": "2026-11-29T12:57:09Z",
   "ticker": [
     {
       "id": "1",
-      "headline": "Black Friday November 27 is the single worst crowd day of the season",
-      "tag": "⚠️ Worst Day",
-      "link": "/news/disneyland-news-families-week-of-november-23-2026",
+      "headline": "20% off 3- and 4-day 2027 Disneyland tickets goes on sale December 1",
+      "tag": "💰 New Deal",
+      "link": "/news/disneyland-news-families-week-of-november-29-2026",
       "priority": 1
     },
     {
       "id": "2",
-      "headline": "Black Friday through Cyber Monday is the top 2027 ticket deal window",
-      "tag": "💰 Best Deals",
-      "link": "/news/disneyland-news-families-week-of-november-23-2026",
+      "headline": "Doctor Doom arrives at Avengers Campus in DCA on December 11",
+      "tag": "🦸 New Meet",
+      "link": "/news/disneyland-news-families-week-of-november-29-2026",
       "priority": 2
     },
     {
       "id": "3",
-      "headline": "December 1 to 13 is the low-crowd Holidays sweet spot. Book it",
-      "tag": "✨ Sweet Spot",
-      "link": "/news/disneyland-news-families-week-of-november-23-2026",
+      "headline": "Candlelight Processional is December 5 and 6. Expect a packed Main Street",
+      "tag": "🕯️ Dec 5 & 6",
+      "link": "/news/disneyland-news-families-week-of-november-29-2026",
       "priority": 3
     },
     {
       "id": "4",
-      "headline": "Candlelight Processional returns for two nights on Main Street",
-      "tag": "🕯️ Dec 5 & 6",
-      "link": "/news/disneyland-news-families-week-of-november-23-2026",
+      "headline": "Avengers: Doomsday food at DCA starts December 10, including a Doom Dog",
+      "tag": "🍿 Food",
+      "link": "/news/disneyland-news-families-week-of-november-29-2026",
       "priority": 4
     },
     {
       "id": "5",
-      "headline": "December 19 to January 3 is the full Magic Key blockout. Worst crowds",
-      "tag": "🚫 Avoid",
-      "link": "/news/disneyland-news-families-week-of-november-23-2026",
+      "headline": "Sweethearts' Nite 2027 tickets go on sale December 8 to 10",
+      "tag": "👀 Watching",
+      "link": "/news/disneyland-news-families-week-of-november-29-2026",
       "priority": 5
     }
   ],
-  "currentPostSlug": "disneyland-news-families-week-of-november-23-2026"
+  "currentPostSlug": "disneyland-news-families-week-of-november-29-2026"
 }
