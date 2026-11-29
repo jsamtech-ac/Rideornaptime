@@ -1,4 +1,63 @@
 {
   "about": "Audit trail for automated reviews. Each scheduled run appends one entry. CI requires an entry dated today for any automated PR, and every bumped *_LAST_REVIEWED date must be listed here with its sources.",
-  "runs": []
+  "runs": [
+    {
+      "date": "2026-11-29",
+      "job": "weekly-roundup",
+      "post": "content/news/posts/2026-11-29.mdx",
+      "pagesReviewed": [
+        {
+          "page": "/news/disneyland-news-families-week-of-november-29-2026",
+          "sources": [
+            "https://wdwnt.com/2026/11/specially-priced-3-and-4-day-2027-disneyland-resort-ticket-offers-coming-in-december/",
+            "https://mickeyvisit.com/disneyland-black-friday-ticket-sale-november-26-2026/",
+            "https://mickeyvisit.com/disney-offering-new-discounts-black-friday-november-18-2026/",
+            "https://www.enchantedinsider.com/disneyland-black-friday-deals-2026/",
+            "https://wdwnt.com/2026/11/breaking-doctor-doom-meet-and-greet-coming-to-disneyland/",
+            "https://www.fantasylandnews.com/2026/11/28/doctor-doom-disneyland-paris-hong-kong-avengers-doomsday/",
+            "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/",
+            "https://disneyparksblog.com/disney-experiences/foodie-guide-to-avengers-doomsday/",
+            "https://www.micechat.com/334812-disney-parks-candlelight-processional/",
+            "https://mickeyblog.com/2026/11/27/photos-preparations-underway-for-disneyland-parks-candlelight-processional",
+            "https://www.laughingplace.com/disney-parks/disneyland-2026-candy-cane-distribution-dates/",
+            "https://mickeyvisit.com/disneyland-handmade-candy-cane-schedule-october-28-2026/",
+            "https://www.laughingplace.com/disney-parks/disneyland-after-dark-2027-dates-disneylandia-nite/",
+            "https://www.foxla.com/news/disneyland-after-dark-2027-disneylandia-nite-latino",
+            "https://www.enchantedinsider.com/disneyland-refurbishment-schedule-2026-every-ride-closure-reopening-date/",
+            "https://mickeyvisit.com/disney-ride-closures-december-november-23-2026/",
+            "https://mouseplanet.com/disneyland-resort-update-for-november-23-2026/53594/",
+            "https://mouseplanet.com/disneyland-resort-update-for-november-17-2026/53587/",
+            "https://wdwnt.com/2026/11/more-construction-walls-come-down-around-new-security-area-at-disneyland-resort/",
+            "https://www.laughingplace.com/disney-parks/disneyland-resort-costco-deal-2026/",
+            "https://disneytouristblog.com/save-233-with-new-costco-disneyland-2-day-park-hopper-ticket-deal-with-lightning-lanes-for-late-2026/"
+          ]
+        },
+        {
+          "page": "/news/disneyland-news-families-week-of-november-23-2026",
+          "sources": [
+            "https://wdwnt.com/2021/07/steakhouse-55-permanently-closed-at-the-disneyland-hotel",
+            "https://www.laughingplace.com/w/news/2021/07/01/steakhouse-55-to-remain-closed-permanently-at-the-disneyland-hotel/",
+            "https://mouseplanet.com/disneyland-resort-update-for-november-23-2026/53594/",
+            "https://www.enchantedinsider.com/disneyland-refurbishment-schedule-2026-every-ride-closure-reopening-date/"
+          ]
+        }
+      ],
+      "changes": [
+        "New roundup for week of November 29, 2026 (lead: 20%-off 2027 3- and 4-day tickets via travel advisors from Dec 1)",
+        "Ticker updated to the new post's five headlines",
+        "Corrected Nov 26 roundup: removed Steakhouse 55 (permanently closed since 2021) from Thanksgiving menus",
+        "Corrected Nov 26 roundup: Chiller at Paradise Gardens Park is a snack stand, not a water play area",
+        "No ride or character data changes (no confirmed status changes)"
+      ],
+      "needsAshu": [
+        "Confirm promo code RIDETIME still works at Get Away Today (Nov 26 roundup said it 'typically still applies'; not verified, left out of this week's post)",
+        "Verify Nov 26 claim that Dec 19 to Jan 3 is a full Magic Key blockout for all four tiers including Inspire (could not confirm; MousePlanet's 2027 Inspire blockout is Dec 21 to New Year's Eve). Correct that post if wrong",
+        "Confirm Get Away Today will sell the Dec 1 travel-advisor 20%-off 2027 ticket deal and what child prices are (only one outlet says GAT carries it)",
+        "Candy cane dates conflict: LaughingPlace and MickeyVisit list Candy Palace Dec 21, 23, 25; MousePlanet lists Dec 22, 24, 25. Post uses the two-source dates",
+        "Unconfirmed: Pinocchio's Daring Journey and Snow White's Enchanted Wish showing Jan 4 to 7, 2027 refurb on Disney's schedule (Enchanted Insider only). Labeled unconfirmed in post",
+        "Early-December Fantasmic, Columbia and Canoes schedules come from one source with conflicts; post just says check the app",
+        "Firsthand note worth adding if you visit: how the Fantastic Four / Doctor Doom meets work with young kids"
+      ]
+    }
+  ]
 }
