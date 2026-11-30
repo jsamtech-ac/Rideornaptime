@@ -10,7 +10,7 @@ import UpdatedBadge from '@/components/UpdatedBadge'
 import { SITE_URL } from '@/lib/content'
 
 const BLUEY_PUBLISHED = '2026-10-28'
-const BLUEY_LAST_REVIEWED = '2026-10-28'
+const BLUEY_LAST_REVIEWED = '2026-11-30'
 
 const TITLE = 'Bluey at Disneyland: The Complete Family Guide (2026)'
 const DESCRIPTION =

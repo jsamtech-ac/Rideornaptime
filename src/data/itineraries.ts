@@ -63,7 +63,7 @@ function stub(
  * Lightning Lane rules, even if nothing changed. Editing this file also moves the "Plan checked"
  * badge, which reads the file's last commit date.
  */
-export const ITINERARIES_LAST_REVIEWED = '2026-11-15'
+export const ITINERARIES_LAST_REVIEWED = '2026-11-30'
 
 export const dayTemplates: DayTemplate[] = [
   // ===== Disneyland (15) — populated in Session 2A =====
@@ -387,7 +387,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'rope-drop',
         title: "Rope drop Fantasyland's deep cuts",
-        body: "Through the castle, hard right. Snow White's Enchanted Wish first — the queen scenes are mildly intense; brave 4+ kids love it. Then Pinocchio, then Mr. Toad's Wild Ride. Three back-to-back dark rides, all under 15 minutes of wait at rope drop.",
+        body: "Through the castle, hard right. Snow White's Enchanted Wish first — the queen scenes are mildly intense; brave 4+ kids love it. Then Pinocchio, then Mr. Toad's Wild Ride. Three back-to-back dark rides, all under 15 minutes of wait at rope drop. Visiting Jan 4 – 7, 2027? Snow White and Pinocchio are closed for a short refurbishment, so start with Mr. Toad and Storybook Land.",
         rideIds: ['snow-whites-enchanted-wish', 'pinocchios-daring-journey', 'mr-toads-wild-ride'],
       },
       {
@@ -974,7 +974,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'rope-drop',
         title: 'Rope drop the Fantasyland dark rides',
-        body: 'Through the castle, hard right. Snow White first (the queen scene is mildly intense), then Pinocchio, then Mr. Toad. Three back-to-back dark rides, all under 15-minute waits at rope drop. The one-day-blitz families miss all three.',
+        body: 'Through the castle, hard right. Snow White first (the queen scene is mildly intense), then Pinocchio, then Mr. Toad. Three back-to-back dark rides, all under 15-minute waits at rope drop. The one-day-blitz families miss all three. Visiting Jan 4 – 7, 2027? Snow White and Pinocchio are closed for a short refurbishment, so start with Mr. Toad and Storybook Land.',
         rideIds: ['snow-whites-enchanted-wish', 'pinocchios-daring-journey', 'mr-toads-wild-ride'],
       },
       {

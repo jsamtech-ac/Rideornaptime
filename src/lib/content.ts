@@ -276,6 +276,7 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: 'Any height',
     heightInches: null,
+    closing: 'Closed Jan 4 – 7, 2027 for a brief refurbishment (reopens Jan 8)',
     age2: 'maybe',
     age4: 'must-do',
     age6: 'must-do',
@@ -292,6 +293,7 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: 'Any height',
     heightInches: null,
+    closing: 'Closed Jan 4 – 7, 2027 for a brief refurbishment (reopens Jan 8)',
     age2: 'maybe',
     age4: 'must-do',
     age6: 'must-do',
@@ -1240,10 +1242,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-11-15'
-export const SEASONAL_LAST_REVIEWED = '2026-10-14'
+export const RIDES_LAST_REVIEWED = '2026-11-30'
+export const SEASONAL_LAST_REVIEWED = '2026-11-30'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-10-14'
+export const HOLIDAYS_LAST_REVIEWED = '2026-11-30'
 
 export const PRIVACY_LAST_REVIEWED = '2026-04-22'
 
@@ -1386,18 +1388,18 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'after-dark',
     name: 'Disneyland After Dark Nights',
     park: 'Disneyland',
-    start: '2027-01-15',
-    end: '2027-06-30',
-    dateLabel: '2027 dates TBA (select nights)',
+    start: '2027-01-24',
+    end: '2027-06-17',
+    dateLabel: 'Select nights, Jan 24 – Jun 17, 2027',
     ticketed: true,
     priceHint: '2026 nights ran ~$159–$185 per ticket',
     bookWhen: 'Tickets usually drop 8–10 weeks before each event',
     familyVerdict: 'skip-with-littles',
     theme: 'castle',
     whatItIs:
-      "Separately-ticketed after-hours parties (9pm–1am) with themed entertainment. The 2026 lineup (January–June) included Sweethearts' Nite, Disney Channel Nite, Star Wars Nite, and Pride Nite; 2027 nights haven't been announced.",
+      "Separately-ticketed after-hours parties (9pm–1am) with themed entertainment. The 2027 lineup: Sweethearts' Nite (Jan 24, 26, 28, 31 and Feb 2, 4, 7, 9, 11, 16), the new Disneylandia Nite (Apr 11, 13, 15), Star Wars Nite (Apr 27, 29 and May 4, 6) and Pride Nite (Jun 17). Sweethearts' Nite tickets go on sale Dec 10, 2026 for the general public (Magic Key holders a day or two earlier).",
     kidNotes:
-      'Starts at 9pm and runs past midnight — not a toddler event. Best if your kids are 10+ and can handle a late night. Disney Channel Nite is the most kid-leaning of the lineup.',
+      'Starts at 9pm and runs past midnight — not a toddler event. Best if your kids are 10+ and can handle a late night. Disney Channel Nite, the most kid-leaning of the 2026 nights, isn't on the 2027 lineup.',
   },
   {
     slug: 'food-and-wine',
@@ -1442,7 +1444,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: 'Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Haunted Mansion closes Jan 8 – Feb 4, 2027 to remove the holiday overlay.',
+    desc: 'Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.',
   },
   {
     month: 'February',

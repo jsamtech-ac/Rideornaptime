@@ -58,6 +58,115 @@
         "Early-December Fantasmic, Columbia and Canoes schedules come from one source with conflicts; post just says check the app",
         "Firsthand note worth adding if you visit: how the Fantastic Four / Doctor Doom meets work with young kids"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "job": "content-audit",
+      "rotation": [
+        "/hidden-gems",
+        "/best-strollers",
+        "/bluey-at-disneyland",
+        "/holidays",
+        "/seasonal"
+      ],
+      "pagesReviewed": [
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://mickeyvisit.com/disneyland-reveals-details-fantasyland-closures-november-27-2026/",
+            "https://wdwnt.com/refurbishments-and-closures/",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://wdwnt.com/2026/06/disneyland-must-retire-gas-powered-autopia-cars-by-february-2027-under-state-agreement/"
+          ]
+        },
+        {
+          "page": "/characters",
+          "dateField": "CHARACTERS_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://mickeyvisit.com/disney-ride-closures-december-november-23-2026/"
+          ]
+        },
+        {
+          "page": "/itineraries",
+          "dateField": "ITINERARIES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://mickeyvisit.com/disneyland-reveals-details-fantasyland-closures-november-27-2026/",
+            "https://mickeyblog.com/2026/08/15/fan-favorite-entertainment-is-returning-to-disneyland-next-year/",
+            "https://wdwnt.com/2026/08/breaking-remember-dreams-come-true-50th-fireworks-original-world-of-color-magic-happens-parade-return-in-2027/"
+          ]
+        },
+        {
+          "page": "/holidays",
+          "dateField": "HOLIDAYS_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://mickeyvisit.com/disneyland-reveals-details-fantasyland-closures-november-27-2026/",
+            "https://disneyland.disney.go.com/offers-discounts/2026-fall-room-offer-disneyland/",
+            "https://www.disneytouristblog.com/deals-for-late-2026-on-hotels-of-disneyland-resort/",
+            "https://www.newsweek.com/disney-ride-closures-2027-list-of-attractions-shutting-across-parks-12619916",
+            "https://disneyblog.com/news/disneylands-indiana-jones-adventure-reopens-with-major-capacity-boost/",
+            "https://insidethemagic.net/2026/10/indiana-jones-disney-closure-update-cj1/"
+          ]
+        },
+        {
+          "page": "/seasonal",
+          "dateField": "SEASONAL_LAST_REVIEWED",
+          "sources": [
+            "https://www.foxla.com/news/disneyland-after-dark-2027-disneylandia-nite-latino",
+            "https://www.laughingplace.com/disney-parks/disneyland-after-dark-2027-dates-disneylandia-nite/",
+            "https://blogmickey.com/?p=213440",
+            "https://mickeyvisit.com/?p=123876",
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://mickeyvisit.com/disneyland-reveals-details-fantasyland-closures-november-27-2026/"
+          ]
+        },
+        {
+          "page": "/bluey-at-disneyland",
+          "dateField": "BLUEY_LAST_REVIEWED",
+          "sources": [
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disney-ride-closures-december-november-23-2026/",
+            "https://www.bluey.tv/blog/date-announced-bluey-movie-landing-in-cinemas-on-august-6-2027/"
+          ]
+        },
+        {
+          "page": "/best-strollers",
+          "sources": ["https://disneyland.disney.go.com/faq/parks/strollers/"]
+        },
+        {
+          "page": "/hidden-gems",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-november-30-2026/53615/",
+            "https://wdwnt.com/refurbishments-and-closures/"
+          ]
+        }
+      ],
+      "changes": [
+        "/rides: added Jan 4–7, 2027 closure (reopens Jan 8) to Snow White's Enchanted Wish and Pinocchio's Daring Journey",
+        "/characters: Avengers Campus intro notes Doctor Doom drops in from Dec 11 (format not announced)",
+        "/itineraries: Fantasyland dark-ride rope-drop blocks (Disneyland 3-day and 2-day) now warn that Snow White and Pinocchio are closed Jan 4–7, 2027",
+        "/holidays + /seasonal: removed Haunted Mansion 'Jan 8 – Feb 4, 2027' closure (those are Tokyo Disneyland's dates; Disneyland's 2027 overlay-removal dates are unannounced)",
+        "/holidays: removed stale Indiana Jones 'closed' line (reopened in October); added Snow White/Pinocchio Jan 4–7 closure",
+        "/holidays: corrected hotel deal to Disney's terms (up to 20% off 3+ night stays through Dec 18, book by Dec 15; not Sun–Thu) and dropped the past Nov 16–19 window",
+        "/holidays: Dec 4–6 crowd note mentions Candlelight Processional Dec 5–6",
+        "/seasonal: After Dark card updated with announced 2027 dates (Sweethearts', new Disneylandia, Star Wars, Pride Nites); noted Disney Channel Nite isn't returning",
+        "/bluey-at-disneyland, /best-strollers, /hidden-gems: checked, no changes needed (Bluey stamp bumped)"
+      ],
+      "needsAshu": [
+        "/lightning-lane (next rotation): still lists Indiana Jones Adventure as 'Closed — return TBD'; it reopened in October 2026. Fix in the Lightning Lane/saving-money rotation or by hand",
+        "/saving-money: hotel deal described as Sunday–Thursday through Dec 18; Disney's fall offer is up to 20% off 3+ consecutive nights (no weekday rule), book by Dec 15. The Sun–Thu terms belong to the separate Jan 4 – Feb 25, 2027 offer",
+        "Indiana Jones reopening date: /rides says Oct 22, 2026; one outlet (disneyblog.com) says Oct 23. Left as is",
+        "Magic Happens return timing conflicts: /seasonal says summer 2027 (Disney Tourist Blog); WDWNT's Aug 15 D23 deck says all three shows return February 2027. Left as summer; confirm with Disney",
+        "Bucky Barnes and Yelena Belova at Avengers Campus (debuted ~Nov 28): only one independent source confirmed today, not added to /characters",
+        "Bluey's Best Day Ever reportedly dark Dec 5–6 (Candlelight weekend) per MickeyVisit only; not added to /bluey-at-disneyland",
+        "Pixie Hollow (Tinker Bell) reported closed Tuesdays and Thursdays in December (MousePlanet); /characters has no Tinker Bell entry. Consider adding one",
+        "Doctor Doom: once Disney shares whether it's a meet-and-greet and times, consider a full /characters entry",
+        "/holidays still recommends Nov 16–19 as the best window in its FAQ and stat tile; that window has passed. Worth a light seasonal refresh (stat tile/FAQ wording is SEO-sensitive, so left alone)"
+      ]
     }
   ]
 }

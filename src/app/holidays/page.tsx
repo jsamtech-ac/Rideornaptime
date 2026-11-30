@@ -80,7 +80,7 @@ const disneyland: HolidayItem[] = [
     title: 'Haunted Mansion Holiday',
     fit: { label: 'Brave 4+, most 6+', tone: 'caution' },
     accent: 'gold',
-    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through early January, then the ride closes Jan 8 – Feb 4, 2027 to remove the overlay.",
+    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through early January, then the ride closes for a stretch to remove the overlay (2027 dates not yet announced).",
   },
   {
     title: '"A Christmas Fantasy" parade',
@@ -168,7 +168,12 @@ const crowdCalendar: {
     tag: 'Great',
     note: 'Post-Thanksgiving dip — a sleeper pick.',
   },
-  { dates: 'Dec 4–6', level: 'ok', tag: 'Weekend', note: 'Busier, but manageable with rope drop.' },
+  {
+    dates: 'Dec 4–6',
+    level: 'ok',
+    tag: 'Weekend',
+    note: 'Busier, but manageable with rope drop. Candlelight Processional (Dec 5–6) packs Main Street in the evening.',
+  },
   { dates: 'Dec 7–10', level: 'best', tag: 'Great', note: 'Weekdays before school breaks begin.' },
   { dates: 'Dec 11–13', level: 'busy', tag: 'Busy weekend', note: 'Holiday-party weekend crowds.' },
   {
@@ -233,8 +238,8 @@ const sampleDay = [
 const closures = [
   "it's a small world — closed Oct 30 – Nov 12 for the holiday overlay (reopens Nov 13).",
   "Redwood Creek Challenge Trail — closed Nov 1 – 12 (reopens Nov 13 as Santa's DCA spot).",
-  'Haunted Mansion — closed Jan 8 – Feb 4, 2027 after Holiday comes down.',
-  'Indiana Jones Adventure — closed for refurbishment, return date not announced.',
+  'Haunted Mansion — closes for a stretch in January after Holiday comes down (2027 dates not yet announced).',
+  "Snow White's Enchanted Wish and Pinocchio's Daring Journey — closed Jan 4 – 7, 2027 (reopen Jan 8).",
   'Autopia — gas cars must be retired by Feb 1, 2027; expect a closure for the electric switch.',
 ]
 
@@ -537,9 +542,9 @@ export default function HolidaysPage() {
             </div>
           </div>
           <p>
-            Disneyland Resort hotels are up to 20% off Sunday–Thursday nights through Dec 18, 2026
-            (book by Dec 15) — a nice fit for the Nov 16–19 and Dec 7–10 windows. Staying close
-            makes the nap break easy.
+            Disneyland Resort hotels are up to 20% off select stays of 3+ nights through Dec 18,
+            2026 (book by Dec 15) — a nice fit for the Dec 7–10 window. Staying close makes the nap
+            break easy.
           </p>
         </div>
 

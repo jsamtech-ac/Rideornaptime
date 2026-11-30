@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-11-15'
+export const CHARACTERS_LAST_REVIEWED = '2026-11-30'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -109,7 +109,7 @@ export const DCA_LAND_INTROS: Record<string, string> = {
   'San Fransokyo Square':
     'Baymax and Hiro greet outside the Hamada Bot Shop — one of the friendliest big-character meets for little kids. Check the app for times.',
   'Avengers Campus':
-    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ. Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
+    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ. Disney says Doctor Doom drops in starting Dec 11 (format and times not announced yet; a big armored villain is a pass for most 2–4 year olds). Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
   'Pixar Pier':
     'The roam-heaviest area in the resort. Buzz, Joy & Sadness, Incredibles, and the Toy Story crew all rotate here.',
   'Paradise Gardens':
