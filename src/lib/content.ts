@@ -1399,7 +1399,7 @@ export const EVENTS_2026: SeasonalEvent[] = [
     whatItIs:
       "Separately-ticketed after-hours parties (9pm–1am) with themed entertainment. The 2027 lineup: Sweethearts' Nite (Jan 24, 26, 28, 31 and Feb 2, 4, 7, 9, 11, 16), the new Disneylandia Nite (Apr 11, 13, 15), Star Wars Nite (Apr 27, 29 and May 4, 6) and Pride Nite (Jun 17). Sweethearts' Nite tickets go on sale Dec 10, 2026 for the general public (Magic Key holders a day or two earlier).",
     kidNotes:
-      'Starts at 9pm and runs past midnight — not a toddler event. Best if your kids are 10+ and can handle a late night. Disney Channel Nite, the most kid-leaning of the 2026 nights, isn't on the 2027 lineup.',
+      "Starts at 9pm and runs past midnight — not a toddler event. Best if your kids are 10+ and can handle a late night. Disney Channel Nite, the most kid-leaning of the 2026 nights, isn't on the 2027 lineup.",
   },
   {
     slug: 'food-and-wine',
@@ -1444,7 +1444,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: 'Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.',
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.",
   },
   {
     month: 'February',
