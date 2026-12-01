@@ -58,6 +58,7 @@ export type EventSlug =
   | 'nighttime-returns'
   | 'food-and-wine'
   | 'magic-happens'
+  | 'hyperspace-mountain'
 
 export type FamilyVerdict = 'must-see' | 'worth-it' | 'bonus' | 'skip-with-littles'
 export type EventTheme = 'coral' | 'sun' | 'castle' | 'sky' | 'mint'
@@ -346,7 +347,7 @@ export const RIDES: Ride[] = [
     age4: 'skip',
     age6: 'maybe',
     age8: 'must-do',
-    take: "Indoor coaster in the dark — speed is moderate but pitch-black tunnels can terrify a nervous 6-year-old. If they've handled Big Thunder, they're ready.",
+    take: "Indoor coaster in the dark — speed is moderate but pitch-black tunnels can terrify a nervous 6-year-old. If they've handled Big Thunder, they're ready. Apr 1 – May 23, 2027 it runs as Hyperspace Mountain (Star Wars overlay with louder blaster effects), so the same rules apply, just noisier.",
     llType: 'MP',
     averageStandbyMin: { earlyMorning: 25, midMorning: 55, afternoon: 65, evening: 45 },
     riderSwitchUseful: true,
@@ -1242,10 +1243,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-11-30'
-export const SEASONAL_LAST_REVIEWED = '2026-11-30'
+export const RIDES_LAST_REVIEWED = '2026-12-01'
+export const SEASONAL_LAST_REVIEWED = '2026-12-01'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-11-30'
+export const HOLIDAYS_LAST_REVIEWED = '2026-12-01'
 
 export const PRIVACY_LAST_REVIEWED = '2026-04-22'
 
@@ -1256,14 +1257,14 @@ export const EVENTS_2026: SeasonalEvent[] = [
     park: 'Disneyland',
     start: '2026-03-22',
     end: '2027-12-31',
-    dateLabel: 'Running now — Thu–Mon',
+    dateLabel: 'Running now · Bluey & Bingo at DCA from May 25, 2027',
     ticketed: false,
     familyVerdict: 'must-see',
     theme: 'mint',
     whatItIs:
-      "Fantasyland Theatre transforms into Bluey's school — live stage show with Bluey and Bingo, musical segments, Keepy Uppy, and a walk-through Gnome Village and Fairy Garden play space. Opened March 22, 2026; no end date announced.",
+      "Fantasyland Theatre transforms into Bluey's school — live stage show with Bluey and Bingo, musical segments, Keepy Uppy, and a walk-through Gnome Village and Fairy Garden play space. Opened March 22, 2026; Disney's 2027 calendar confirms it keeps running on select days. New for 2027: a separate Bluey and Bingo character experience debuts May 25, 2027 at Stage 17 in Hollywood Land at DCA (details still to come).",
     kidNotes:
-      'Absolute must for ages 2–6 who watch the show. It now runs Thursday through Monday only — dark Tuesdays and Wednesdays — so plan your Fantasyland day around it. Check showtimes in the app the morning-of and queue 20 minutes early for a front seat.',
+      'Absolute must for ages 2–6 who watch the show. It now runs Thursday through Monday only — dark Tuesdays and Wednesdays — so plan your Fantasyland day around it. Check showtimes in the app the morning-of and queue 20 minutes early for a front seat. From May 25, 2027 you get a second Bluey stop at DCA, which should make a true meet possible for the first time.',
     ctaCampaign: 'event_bluey',
     ctaLabel: 'Plan a Bluey trip',
   },
@@ -1271,16 +1272,16 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'halloween-time',
     name: 'Halloween Time',
     park: 'Both',
-    start: '2026-08-21',
-    end: '2026-10-31',
-    dateLabel: 'Aug 21 – Oct 31, 2026',
+    start: '2027-08-20',
+    end: '2027-10-31',
+    dateLabel: 'Aug 20 – Oct 31, 2027',
     ticketed: false,
     familyVerdict: 'must-see',
     theme: 'coral',
     whatItIs:
-      "Included with park admission. Haunted Mansion Holiday overlay (Nightmare Before Christmas takeover), the giant Mickey jack-o'-lantern on Main Street, the Mickey & Friends Halloween Cavalcade, Halloween Screams fireworks (Fri–Sun only), World of Color – ONE at DCA, Cars Land Haul-O-Ween, pumpkin beignets, and the new Madame Leota's Swinging Wake street party. Space Mountain runs its Ghost Galaxy evening overlay — spooky sound and projections, so check in with nervous kids before you go.",
+      "Included with park admission. Expect the usual lineup: Haunted Mansion Holiday overlay (Nightmare Before Christmas takeover), the giant Mickey jack-o'-lantern on Main Street, a Halloween cavalcade, Cars Land Haul-O-Ween, and pumpkin beignets. In 2026 Halloween Screams fireworks ran Fri–Sun only and Space Mountain ran its spooky Ghost Galaxy overlay at night; Disney hasn't detailed the 2027 entertainment yet.",
     kidNotes:
-      'Not scary — decorations are festive, not creepy. Haunted Mansion Holiday is the single best ride overlay Disney does. Weekdays in September and early October are the sweet spot: full Halloween vibes, manageable crowds. Want fireworks? Go Friday–Sunday. Halloween Time usually returns late August each year.',
+      'Not scary — decorations are festive, not creepy. Haunted Mansion Holiday is the single best ride overlay Disney does. Weekdays in September and early October are the sweet spot: full Halloween vibes, manageable crowds. Disney has not said which nights fireworks run in 2027, so check the app calendar before you lock dates.',
     ctaCampaign: 'event_halloween',
     ctaLabel: 'Book a Halloween Time trip',
   },
@@ -1288,18 +1289,19 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'oogie-boogie-bash',
     name: 'Oogie Boogie Bash – A Disney Halloween Party',
     park: 'DCA',
-    start: '2026-08-18',
-    end: '2026-10-31',
-    dateLabel: '33 select nights, Aug 18 – Oct 31, 2026',
+    start: '2027-08-17',
+    end: '2027-10-31',
+    dateLabel: '33 select nights, Aug 17 – Oct 31, 2027',
     ticketed: true,
-    priceHint: '$139–$199 per ticket (2026 October nights sold out)',
-    bookWhen: 'On-sale each June (2026 tickets went on sale June 18); Magic Key pre-sale first',
+    priceHint: '2027 prices TBA (2026 ran $139–$199; October nights sold out)',
+    bookWhen:
+      '2027 on-sale date TBA; 2026 tickets went on sale June 18 with a Magic Key pre-sale first',
     familyVerdict: 'worth-it',
     theme: 'castle',
     whatItIs:
-      "Separately-ticketed hard-ticket Halloween party at DCA, 6pm–11pm. Trick-or-treat trails, villains cavalcade, rare character meets (Oogie Boogie himself, villains you never see in the regular park), and — new for 2026 — Madame Leota's Swinging Wake in place of the Frightfully Fun Parade (paused for 2026 while Coco construction blocks the route).",
+      'Separately-ticketed hard-ticket Halloween party at DCA, 6pm–11pm. Trick-or-treat trails, villains cavalcade, rare character meets (Oogie Boogie himself, villains you never see in the regular park). 2027 nights: Aug 17, 19, 22, 24, 26, 29, 31; Sep 2, 5, 7, 9, 12, 14, 16, 19, 21, 23, 26, 28, 30; Oct 3, 5, 7, 10, 12, 14, 17, 19, 21, 24, 26, 28, 31.',
     kidNotes:
-      'Best for ages 5+. Costumes are encouraged — kids can wear them inside the park (adults have rules, check the app). Expect to walk 3–5 miles in 5 hours; bring snacks for early-evening hunger before the candy stations open. Sells out — for 2027, watch for the June on-sale and book day one.',
+      'Best for ages 5+. Costumes are encouraged — kids can wear them inside the park (adults have rules, check the app). Expect to walk 3–5 miles in 5 hours; bring snacks for early-evening hunger before the candy stations open. Sells out, especially October. Watch for the on-sale (it was mid-June in 2026) and book day one.',
     ctaCampaign: 'event_oogieboogie',
     ctaLabel: 'Plan an Oogie Boogie Bash trip',
   },
@@ -1307,9 +1309,9 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'plaza-de-la-familia',
     name: 'Plaza de la Familia (Día de los Muertos)',
     park: 'DCA',
-    start: '2026-08-21',
-    end: '2026-11-02',
-    dateLabel: 'Aug 21 – Nov 2, 2026',
+    start: '2027-08-20',
+    end: '2027-11-02',
+    dateLabel: 'Aug 20 – Nov 2, 2027',
     ticketed: false,
     familyVerdict: 'bonus',
     theme: 'sun',
@@ -1354,14 +1356,14 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'lunar-new-year',
     name: 'Lunar New Year at Disney California Adventure',
     park: 'DCA',
-    start: '2027-02-06',
-    end: '2027-02-28',
-    dateLabel: 'Early 2027 — dates TBA',
+    start: '2027-01-22',
+    end: '2027-02-21',
+    dateLabel: 'Jan 22 – Feb 21, 2027',
     ticketed: false,
     familyVerdict: 'worth-it',
     theme: 'coral',
     whatItIs:
-      "Lunar New Year 2027 (Year of the Goat) falls on Feb 6. Expect Mulan's Lunar New Year Procession, Asian-inspired food marketplaces around Paradise Gardens, and meet-and-greets with Mulan and Mushu. Disney hasn't announced 2027 dates yet — the 2026 celebration ran Jan 23 – Feb 22.",
+      "Lunar New Year 2027 (Year of the Goat) falls on Feb 6. Expect Mulan's Lunar New Year Procession, Asian-inspired food marketplaces around Paradise Gardens, and meet-and-greets with Mulan and Mushu. Disney confirmed Jan 22 – Feb 21, 2027.",
     kidNotes:
       "Stroller-friendly and usually low-crowd — late January and early February are among the calmest weeks of the year. Kids who've watched Mulan will flip for the procession. Food booths are small-plate style, great for sharing.",
     ctaCampaign: 'event_lunar',
@@ -1369,18 +1371,18 @@ export const EVENTS_2026: SeasonalEvent[] = [
   },
   {
     slug: 'nighttime-returns',
-    name: 'Remember… Dreams Come True & World of Color Return',
+    name: 'Remember… Dreams Come True, World of Color & The Muppets Return',
     park: 'Both',
-    start: '2027-02-01',
+    start: '2027-02-19',
     end: '2027-12-31',
-    dateLabel: 'Returns Feb 2027 — exact date TBA',
+    dateLabel: 'Starts Feb 19, 2027',
     ticketed: false,
     familyVerdict: 'must-see',
     theme: 'sky',
     whatItIs:
-      'Disneyland\'s "Remember… Dreams Come True" fireworks come back with new projections on Main Street, the it\'s a small world facade, and the Rivers of America, and an updated version of the original World of Color returns at DCA. Announced on the Disney Parks Blog in August 2026.',
+      'Disneyland\'s "Remember… Dreams Come True" fireworks come back with new projections on Main Street, the it\'s a small world facade, and the Rivers of America, and the classic World of Color returns at DCA. Both start Feb 19, 2027 for a limited time (no end date announced), with fireworks on select nights only. Also new on Feb 19: "The Muppets Take Carthay Circle," a nighttime projection show on the Carthay Circle Restaurant at DCA with The Electric Mayhem.',
     kidNotes:
-      'The first non-seasonal nighttime spectaculars since the 70th-anniversary shows ended Aug 20, 2026. Small world becomes a projection screen, so the small world mall turns into a prime (and busier) viewing spot — see the fireworks guide.',
+      'The first non-seasonal nighttime spectaculars since the 70th-anniversary shows ended Aug 20, 2026. Small world becomes a projection screen, so the small world mall turns into a prime (and busier) viewing spot — see the fireworks guide. The Muppets show could be the easy win for kids who fade before World of Color, since it plays on Buena Vista Street near the entrance (showtimes TBA).',
     ctaCampaign: 'event_nighttime_2027',
     ctaLabel: 'Plan a 2027 trip',
   },
@@ -1397,7 +1399,7 @@ export const EVENTS_2026: SeasonalEvent[] = [
     familyVerdict: 'skip-with-littles',
     theme: 'castle',
     whatItIs:
-      "Separately-ticketed after-hours parties (9pm–1am) with themed entertainment. The 2027 lineup: Sweethearts' Nite (Jan 24, 26, 28, 31 and Feb 2, 4, 7, 9, 11, 16), the new Disneylandia Nite (Apr 11, 13, 15), Star Wars Nite (Apr 27, 29 and May 4, 6) and Pride Nite (Jun 17). Sweethearts' Nite tickets go on sale Dec 10, 2026 for the general public (Magic Key holders a day or two earlier).",
+      "Separately-ticketed after-hours parties (9pm–1am) with themed entertainment. The 2027 lineup: Sweethearts' Nite (Jan 24, 26, 28, 31 and Feb 2, 4, 7, 9, 11, 16), the new Disneylandia Nite (Apr 11, 13, 15), Star Wars Nite (Apr 27, 29 and May 4, 6) and Pride Nite (Jun 17). Each ticket also gets you into Disneyland from 6pm, three hours before the party starts. Sweethearts' Nite tickets go on sale Dec 10, 2026 for the general public (Magic Key holders a day or two earlier).",
     kidNotes:
       "Starts at 9pm and runs past midnight — not a toddler event. Best if your kids are 10+ and can handle a late night. Disney Channel Nite, the most kid-leaning of the 2026 nights, isn't on the 2027 lineup.",
   },
@@ -1406,15 +1408,15 @@ export const EVENTS_2026: SeasonalEvent[] = [
     name: 'Disney California Adventure Food & Wine Festival',
     park: 'DCA',
     start: '2027-03-05',
-    end: '2027-04-30',
-    dateLabel: 'Spring 2027 — dates TBA',
+    end: '2027-04-26',
+    dateLabel: 'Mar 5 – Apr 26, 2027',
     ticketed: false,
     familyVerdict: 'worth-it',
     theme: 'sun',
     whatItIs:
-      "Walk-around food marketplaces lining DCA with small plates and sips from California cuisine, plus culinary demos and live music. Included with park admission; food is à la carte (2026 plates ran $7–$12). The 2026 festival ran Mar 6 – Apr 27; 2027 dates aren't announced yet.",
+      'Walk-around food marketplaces lining DCA with small plates and sips from California cuisine, plus culinary demos and live music. Included with park admission; food is à la carte (2026 plates ran $7–$12). 2027 runs Mar 5 – Apr 26.',
     kidNotes:
-      'There\'s usually a kid-focused "Jr. Chef" booth with simple bites. The pacing is slower than a ride-heavy day — build in a stroller nap between marketplaces. It overlaps with spring break (Easter 2027 is Mar 28), so aim for the first week of March or the last week of April.',
+      'There\'s usually a kid-focused "Jr. Chef" booth with simple bites. The pacing is slower than a ride-heavy day — build in a stroller nap between marketplaces. It overlaps with spring break (Easter 2027 is Mar 28), so aim for the first week of March or Apr 19 – 26, the final week of the festival.',
     ctaCampaign: 'event_foodwine',
     ctaLabel: 'Book a Food & Wine trip',
   },
@@ -1422,16 +1424,31 @@ export const EVENTS_2026: SeasonalEvent[] = [
     slug: 'magic-happens',
     name: 'Magic Happens Parade Returns',
     park: 'Disneyland',
-    start: '2027-06-01',
+    start: '2027-05-25',
     end: '2027-12-31',
-    dateLabel: 'Returns summer 2027 — date TBA',
+    dateLabel: 'Returns May 25, 2027',
     ticketed: false,
     familyVerdict: 'worth-it',
     theme: 'mint',
     whatItIs:
-      'The daytime Magic Happens parade comes back in summer 2027. Until then, Disneyland has no regular daily parade — just seasonal ones like A Christmas Fantasy during the holidays.',
+      'The daytime Magic Happens parade returns May 25, 2027 for a limited time, and Mirabel, Isabela, Luisa and Bruno from Encanto join it for the first time on a new float. Until then, Disneyland has no regular daily parade — just seasonal ones like A Christmas Fantasy during the holidays.',
     kidNotes:
       'Parades are a free Fantasyland hack: lines drop while everyone lines Main Street. Once Magic Happens is back, either grab a shaded curb 30 minutes early or use the parade window to ride Peter Pan and Dumbo.',
+  },
+  {
+    slug: 'hyperspace-mountain',
+    name: 'Hyperspace Mountain (Star Wars 50th)',
+    park: 'Disneyland',
+    start: '2027-04-01',
+    end: '2027-05-23',
+    dateLabel: 'Apr 1 – May 23, 2027',
+    ticketed: false,
+    familyVerdict: 'skip-with-littles',
+    theme: 'sky',
+    whatItIs:
+      "Space Mountain gets its Star Wars overlay back for the franchise's 50th anniversary: X-wing dogfight projections and blaster sound effects on the same dark coaster. It overlaps Star Wars Nite (Apr 27, 29 and May 4, 6).",
+    kidNotes:
+      "Same 40-inch coaster, just louder. Fine for 8-year-olds who already like Space Mountain; skip it with anyone under 6. Expect longer waits than regular Space Mountain while it's here, so it's a Multi Pass pick if your big kid cares.",
   },
 ]
 
@@ -1441,10 +1458,10 @@ export const SEASONS: SeasonMonth[] = [
     verdict: 'go',
     crowds: 'Low',
     weather: { highF: 68, lowF: 48, note: 'Cool, occasionally rainy — layers + poncho' },
-    eventsActive: ['holidays', 'bluey', 'after-dark'],
+    eventsActive: ['holidays', 'lunar-new-year', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.",
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.",
   },
   {
     month: 'February',
@@ -1454,7 +1471,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['lunar-new-year', 'nighttime-returns', 'bluey', 'after-dark'],
     avoidDates: "Feb 13 – 15 (Presidents' Day weekend) — Valentine's + holiday combine",
     bestWindow: "Weekdays in early February, then the week after Presidents' Day",
-    desc: "Great until Presidents' Day weekend. Lunar New Year (Feb 6) brings festive food to DCA, and Remember… Dreams Come True plus World of Color are slated to return this month (exact dates TBA). Autopia's gas cars must be retired by Feb 1, so expect it to close for the switch to electric.",
+    desc: "Great until Presidents' Day weekend. Lunar New Year runs at DCA through Feb 21, and Remember… Dreams Come True, World of Color and the new Muppets show all start Feb 19. Mickey and pals debut new sun-themed outfits at DCA on Feb 22. Autopia's gas cars must be retired by Feb 1, so expect it to close for the switch to electric.",
   },
   {
     month: 'March',
@@ -1470,20 +1487,32 @@ export const SEASONS: SeasonMonth[] = [
     verdict: 'maybe',
     crowds: 'Med–High',
     weather: { highF: 75, lowF: 55, note: 'Warm days, cool evenings — perfect park weather' },
-    eventsActive: ['food-and-wine', 'nighttime-returns', 'bluey', 'after-dark'],
+    eventsActive: [
+      'food-and-wine',
+      'nighttime-returns',
+      'hyperspace-mountain',
+      'bluey',
+      'after-dark',
+    ],
     avoidDates: 'Mar 27 – Apr 11 (Easter + spring break overflow)',
-    bestWindow: 'Apr 19 – Apr 30 (crowds thin, Food & Wine typically still running)',
-    desc: 'The first half is spring break overflow. Late April is golden — crowds thin and the weather peaks.',
+    bestWindow: 'Apr 19 – Apr 26 (crowds thin, last week of Food & Wine)',
+    desc: 'The first half is spring break overflow. Late April is golden — crowds thin and the weather peaks. Hyperspace Mountain runs from Apr 1 and Food & Wine ends Apr 26.',
   },
   {
     month: 'May',
     verdict: 'go',
     crowds: 'Low–Med',
     weather: { highF: 78, lowF: 58, note: 'Warm but not hot — peak springtime' },
-    eventsActive: ['nighttime-returns', 'bluey', 'after-dark'],
+    eventsActive: [
+      'nighttime-returns',
+      'hyperspace-mountain',
+      'magic-happens',
+      'bluey',
+      'after-dark',
+    ],
     bestWindow: 'May 3 – May 21 (weekdays especially) — skip Memorial Day weekend',
     avoidDates: 'May 29 – May 31 (Memorial Day weekend)',
-    desc: "Sweet spot. School's still in, weather is warm but not brutal. Weekdays are golden, and the new nighttime lineup should be running.",
+    desc: "Sweet spot. School's still in, weather is warm but not brutal, and the full nighttime lineup is running. Magic Happens returns and Bluey and Bingo debut at DCA on May 25, the Tuesday before Memorial Day weekend, so expect that week to run busier than a normal May week. Hyperspace Mountain ends May 23.",
   },
   {
     month: 'June',
@@ -1492,7 +1521,7 @@ export const SEASONS: SeasonMonth[] = [
     weather: { highF: 82, lowF: 62, note: '"June Gloom" mornings, hot afternoons' },
     eventsActive: ['nighttime-returns', 'magic-happens', 'bluey'],
     bestWindow: 'Jun 1 – Jun 11 (before most schools release)',
-    desc: 'Summer kicks in hard. Hot, crowded, expensive. Go early in the month if you must. Magic Happens is due back sometime in summer 2027.',
+    desc: 'Summer kicks in hard. Hot, crowded, expensive. Go early in the month if you must. Magic Happens is running and Bluey and Bingo are new at DCA, which is the best reason to brave June with a preschooler.',
   },
   {
     month: 'July',
@@ -1501,17 +1530,23 @@ export const SEASONS: SeasonMonth[] = [
     weather: { highF: 92, lowF: 66, note: 'Hot — 90s most days, occasional 100°F+ inland' },
     eventsActive: ['nighttime-returns', 'magic-happens', 'bluey'],
     avoidDates: 'Jul 1 – Jul 5 (Independence Day weekend)',
-    desc: 'Peak everything. High-90s heat, 60+ min lines for everything, cranky toddlers everywhere (including yours).',
+    desc: "Peak everything. High-90s heat, 60+ min lines for everything, cranky toddlers everywhere (including yours). Disney Jr. Let's Play! Party is set for July 30 at DCA (details TBA).",
   },
   {
     month: 'August',
     verdict: 'maybe',
     crowds: 'Med–High',
     weather: { highF: 88, lowF: 65, note: 'Hot; heat peaks early-to-mid month' },
-    eventsActive: ['nighttime-returns', 'magic-happens', 'bluey'],
-    bestWindow:
-      'Last week of August (school-restart lull; Halloween Time usually opens late August)',
-    desc: 'Late August is surprisingly good. Halloween Time and Oogie Boogie Bash typically start in the second half of the month, and schools restart in most districts. Avoid early August heat if you can.',
+    eventsActive: [
+      'nighttime-returns',
+      'magic-happens',
+      'bluey',
+      'halloween-time',
+      'oogie-boogie-bash',
+      'plaza-de-la-familia',
+    ],
+    bestWindow: 'Last week of August (school-restart lull; Halloween Time opens Aug 20)',
+    desc: 'Late August is surprisingly good. Oogie Boogie Bash starts Aug 17, Halloween Time and Plaza de la Familia open Aug 20, and schools restart in most districts. Avoid early August heat if you can.',
   },
   {
     month: 'September',
@@ -1521,7 +1556,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['bluey', 'halloween-time', 'oogie-boogie-bash', 'plaza-de-la-familia'],
     bestWindow: 'Mid-Sep to late Sep (Tue–Thu are lightest)',
     avoidDates: 'Labor Day weekend',
-    desc: 'Best-kept secret. Schools are back, full Halloween Time decor is up, and Oogie Boogie Bash runs select nights. The lowest-crowd month outside of January with the best vibes of the year. (Event chips show the 2026 dates — 2027 dates are usually announced in late spring.)',
+    desc: 'Best-kept secret. Schools are back, full Halloween Time decor is up, and Oogie Boogie Bash runs select nights. The lowest-crowd month outside of January with the best vibes of the year.',
   },
   {
     month: 'October',
@@ -1529,9 +1564,9 @@ export const SEASONS: SeasonMonth[] = [
     crowds: 'Med',
     weather: { highF: 80, lowF: 58, note: 'Ideal — warm days, cool evenings, dry' },
     eventsActive: ['bluey', 'halloween-time', 'oogie-boogie-bash', 'plaza-de-la-familia'],
-    avoidDates: 'Halloween weekend (Oct 30 – 31, 2026)',
+    avoidDates: 'Halloween weekend (Oct 30 – 31, 2027)',
     bestWindow: 'Early-to-mid October weekdays, especially Tue–Wed',
-    desc: 'Halloween at Disneyland is magical. Haunted Mansion Holiday in full effect, pumpkin beignets everywhere, Oogie Boogie Bash nights. Halloween Screams fireworks run Fridays–Sundays in 2026. Weekdays are manageable; weekends crowd hard.',
+    desc: 'Halloween is the best season at Disneyland. Haunted Mansion Holiday in full effect, pumpkin beignets everywhere, Oogie Boogie Bash nights. Weekdays are manageable; weekends crowd hard.',
   },
   {
     month: 'November',
@@ -1539,9 +1574,9 @@ export const SEASONS: SeasonMonth[] = [
     crowds: 'Med–High',
     weather: { highF: 74, lowF: 52, note: 'Cool, layered clothing weather' },
     eventsActive: ['bluey', 'plaza-de-la-familia', 'holidays', 'festival-of-holidays'],
-    avoidDates: 'Nov 23 – Nov 29 (Thanksgiving week)',
-    bestWindow: 'Nov 16 – Nov 19 (holiday decor up, pre-Thanksgiving weekdays)',
-    desc: "Holidays at the Resort begin Nov 13 with fresh decor + Festival of Holidays marketplaces at DCA. The weekdays before Thanksgiving week are the secret window — holiday magic without Thanksgiving crowds. Heads up: it's a small world is closed Oct 30 – Nov 12 and Redwood Creek Trail Nov 1 – 12 for holiday conversions.",
+    avoidDates: 'Nov 20 – Nov 28, 2027 (Thanksgiving week)',
+    bestWindow: 'Nov 15 – Nov 18, 2027 (holiday decor up, pre-Thanksgiving weekdays)',
+    desc: "Holidays at the Resort begin Nov 12, 2027 (they ran from Nov 13 in 2026) with fresh decor + Festival of Holidays marketplaces at DCA, and Plaza de la Familia wraps Nov 2. The weekdays before Thanksgiving week are the secret window — holiday magic without Thanksgiving crowds. Expect it's a small world to close for a couple of weeks before the holiday overlay opens, as it did in 2026.",
   },
   {
     month: 'December',

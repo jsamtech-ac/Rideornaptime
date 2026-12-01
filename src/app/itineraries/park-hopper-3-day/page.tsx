@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: 'How do you split the nighttime shows across three Park Hopper nights?',
-    a: "Day 1: World of Color at DCA. Days 2 and 3: Disneyland fireworks — but only on nights the app calendar shows a show (Believe… in Holiday Magic runs nightly through Jan 6; after that it's seasonal, with Remember… Dreams Come True from Feb 2027). First show night from Main Street for the castle view, the next from Galaxy's Edge for an easier exit with tired kids. Only one fireworks night? Give the other evening to World of Color.",
+    a: "Day 1: World of Color at DCA. Days 2 and 3: Disneyland fireworks — but only on nights the app calendar shows a show (Believe… in Holiday Magic runs nightly through Jan 6; after that it's seasonal, with Remember… Dreams Come True from Feb 19, 2027). First show night from Main Street for the castle view, the next from Galaxy's Edge for an easier exit with tired kids. Only one fireworks night? Give the other evening to World of Color.",
   },
 ]
 

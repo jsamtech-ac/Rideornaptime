@@ -10,7 +10,7 @@ import UpdatedBadge from '@/components/UpdatedBadge'
 import { SITE_URL } from '@/lib/content'
 
 const BLUEY_PUBLISHED = '2026-10-28'
-const BLUEY_LAST_REVIEWED = '2026-11-30'
+const BLUEY_LAST_REVIEWED = '2026-12-01'
 
 const TITLE = 'Bluey at Disneyland: The Complete Family Guide (2026)'
 const DESCRIPTION =
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'Where is Bluey at Disneyland?',
-    a: "Bluey is at the Fantasyland Theatre in Disneyland Park, across from \"it's a small world\" next to the Toontown train station. That's where Bluey's Best Day Ever! runs, along with the Gnome Village and Fairy Garden play areas around it. Bluey isn't at Disney California Adventure.",
+    a: "Bluey is at the Fantasyland Theatre in Disneyland Park, across from \"it's a small world\" next to the Toontown train station. That's where Bluey's Best Day Ever! runs, along with the Gnome Village and Fairy Garden play areas around it. Bluey isn't at Disney California Adventure yet: a separate Bluey and Bingo character experience opens there May 25, 2027, at Stage 17 in Hollywood Land.",
   },
   {
     q: "What time is Bluey's Best Day Ever?",
@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: 'Can you meet Bluey and Bingo at Disneyland?',
-    a: "Not at a traditional meet-and-greet. Bluey and Bingo appear in the show, walk down the ramps toward the audience at the end, and stay on stage for about 20 minutes afterward for closer photos. Sit near the front and don't leave when the music stops. That's your meet.",
+    a: "Not at a traditional meet-and-greet yet. Right now Bluey and Bingo appear in the show, walk down the ramps toward the audience at the end, and stay on stage for about 20 minutes afterward for closer photos. Sit near the front and don't leave when the music stops. That changes May 25, 2027, when a new Bluey and Bingo character experience debuts at Stage 17 in Hollywood Land at Disney California Adventure (Disney hasn't shared the format yet).",
   },
   {
     q: 'How long is the Bluey show at Disneyland?',
@@ -411,7 +411,8 @@ export default function BlueyPage() {
           <span className="section-icon">🤔</span>
           <h2>Can You Actually Meet Bluey and Bingo?</h2>
           <p className="section-intro">
-            The honest answer: <strong>no, not at a dedicated meet-and-greet.</strong>
+            The honest answer:{' '}
+            <strong>not at a dedicated meet-and-greet, until May 25, 2027.</strong>
           </p>
         </div>
 
@@ -426,6 +427,12 @@ export default function BlueyPage() {
           <p>
             If a photo with Bluey is non-negotiable: see the show (either version),{' '}
             <strong>sit close to the front</strong>, and <strong>stay after</strong>.
+          </p>
+          <p>
+            <strong>Coming May 25, 2027:</strong> Disney&apos;s 2027 calendar adds a Bluey and Bingo
+            character experience at <strong>Stage 17 in Hollywood Land</strong> at California
+            Adventure. Format and hours are still to come; if it turns into a true photo meet, it
+            becomes the best Bluey stop at the resort for 2–5 year olds.
           </p>
         </div>
 
@@ -587,6 +594,11 @@ export default function BlueyPage() {
 
         <div className="tip-card">
           <p>
+            <strong>May 25, 2027: Bluey and Bingo come to DCA.</strong> A new character experience
+            at Stage 17 in Hollywood Land, the same day Magic Happens returns at Disneyland.
+            Bluey&apos;s Best Day Ever! keeps running at Fantasyland Theatre on select days.
+          </p>
+          <p>
             <strong>The Bluey Movie opens August 6, 2027.</strong> Expect the Fantasyland Theatre
             show to add movie tie-ins around that date. Merch and show demand should keep climbing
             through mid-2027 as the hype builds.
@@ -596,10 +608,10 @@ export default function BlueyPage() {
         <div className="callout pro">
           <div className="callout-label">Planning a 2027 trip?</div>
           <p>
-            If you have a Bluey kid, <strong>July and August 2027</strong> will be peak Bluey season
-            at the park. Expect bigger show lines and fast-moving merch, and pick an early show.
-            Check our <Link href="/seasonal">month-by-month guide</Link> for what else is running
-            then.
+            If you have a Bluey kid, <strong>late May through August 2027</strong> will be peak
+            Bluey season, with two Bluey stops (one per park) once the DCA experience opens May 25.
+            Expect bigger show lines and fast-moving merch, and pick an early show. Check our{' '}
+            <Link href="/seasonal">month-by-month guide</Link> for what else is running then.
           </p>
         </div>
       </section>

@@ -141,11 +141,11 @@ const faqsLookup: { q: string; a: string; link?: { href: string; label: string }
   },
   {
     q: 'Where can I meet Jack Skellington?',
-    a: 'Royal Courtyard near Haunted Mansion Holiday in New Orleans Square — Halloween Time only. The 2026 run ended Oct 31; expect it back in late Aug 2027.',
+    a: 'Royal Courtyard near Haunted Mansion Holiday in New Orleans Square — Halloween Time only. Halloween Time 2027 runs Aug 20 – Oct 31.',
   },
   {
     q: 'Where can I meet Maleficent?',
-    a: 'Oogie Boogie Bash at DCA only (separate-ticket Halloween party on select nights from mid-August through Oct 31). The 2026 season is over; 2027 tickets usually go on sale in early summer.',
+    a: 'Oogie Boogie Bash at DCA only (separate-ticket Halloween party on select nights from mid-August through Oct 31). 2027 runs 33 nights, Aug 17 – Oct 31; the on-sale date is not announced yet (2026 went on sale June 18).',
   },
   {
     q: 'Where can I meet Chip and Dale?',
@@ -494,23 +494,50 @@ export default function CharactersPage() {
 
           <article className="seasonal-row">
             <div className="seasonal-row-meta">
-              <span className="seasonal-row-dates">Early 2027 — dates TBA</span>
+              <span className="seasonal-row-dates">Jan 22 – Feb 21, 2027</span>
               <span className="seasonal-row-cost">Included with park admission</span>
             </div>
             <h3 className="seasonal-row-title">🐉 Lunar New Year at DCA</h3>
             <p>
               <strong>Mulan</strong> anchors the Paradise Gardens procession with{' '}
               <strong>Mushu</strong>. The one consistent window to meet Mulan, who's rare in Royal
-              Hall the rest of the year. The 2026 celebration ran Jan 23 – Feb 22; Lunar New Year
-              2027 falls on Feb 6, so expect a similar window.
+              Hall the rest of the year.
             </p>
           </article>
 
           <article className="seasonal-row">
             <div className="seasonal-row-meta">
-              <span className="seasonal-row-dates">
-                Returns late Aug 2027 (2026 ran Aug 21 – Nov 2)
-              </span>
+              <span className="seasonal-row-dates">From Feb 22, 2027</span>
+              <span className="seasonal-row-cost">Included with park admission</span>
+            </div>
+            <h3 className="seasonal-row-title">☀️ California Mickey at DCA</h3>
+            <p>
+              <strong>Mickey and some of his pals</strong> start greeting guests at California
+              Adventure in new California-inspired outfits whose sun-themed looks change from
+              sunrise to sunset. Disney hasn&apos;t revealed the outfits or location yet.
+            </p>
+          </article>
+
+          <article className="seasonal-row">
+            <div className="seasonal-row-meta">
+              <span className="seasonal-row-dates">From May 25, 2027</span>
+              <span className="seasonal-row-cost">Included with park admission</span>
+            </div>
+            <h3 className="seasonal-row-title">
+              🐶 Bluey and Bingo at DCA + Encanto in Magic Happens
+            </h3>
+            <p>
+              The biggest character day of 2027 for little kids. <strong>Bluey and Bingo</strong>{' '}
+              debut a new character experience at Stage 17 in Hollywood Land (format TBA; see our{' '}
+              <Link href="/bluey-at-disneyland">Bluey guide</Link>), and the{' '}
+              <strong>Magic Happens</strong> parade returns at Disneyland with{' '}
+              <strong>Mirabel, Isabela, Luisa and Bruno</strong> from Encanto added on a new float.
+            </p>
+          </article>
+
+          <article className="seasonal-row">
+            <div className="seasonal-row-meta">
+              <span className="seasonal-row-dates">Aug 20 – Nov 2, 2027</span>
               <span className="seasonal-row-cost">Included with park admission</span>
             </div>
             <h3 className="seasonal-row-title">💀 Plaza de la Familia at DCA</h3>
@@ -523,9 +550,7 @@ export default function CharactersPage() {
 
           <article className="seasonal-row">
             <div className="seasonal-row-meta">
-              <span className="seasonal-row-dates">
-                Returns late Aug 2027 (2026 ran Aug 21 – Oct 31)
-              </span>
+              <span className="seasonal-row-dates">Aug 20 – Oct 31, 2027</span>
               <span className="seasonal-row-cost">Included with park admission</span>
             </div>
             <h3 className="seasonal-row-title">🎃 Halloween Time at Disneyland</h3>
@@ -540,19 +565,18 @@ export default function CharactersPage() {
 
           <article className="seasonal-row">
             <div className="seasonal-row-meta">
-              <span className="seasonal-row-dates">
-                Returns Aug 2027, select nights (dates TBA)
+              <span className="seasonal-row-dates">33 select nights, Aug 17 – Oct 31, 2027</span>
+              <span className="seasonal-row-cost">
+                Separate ticket — 2027 prices TBA ($139–$199 in 2026)
               </span>
-              <span className="seasonal-row-cost">Separate ticket — $139–$199 in 2026</span>
             </div>
             <h3 className="seasonal-row-title">👻 Oogie Boogie Bash at DCA</h3>
             <p>
               The only reliable way to meet{' '}
               <strong>Maleficent, Cruella, the Evil Queen, Oogie Boogie</strong>, and other rare
-              villains. In 2026 the Frightfully Fun Parade is paused (Coco construction blocks the
-              route) and Madame Leota's Swinging Wake street party takes its place. 2026 tickets
-              went on sale June 18 (Magic Key pre-sale first) and October nights sold out. Expect a
-              similar early-summer sale for 2027.
+              villains. 2026 tickets went on sale June 18 (Magic Key pre-sale first) and October
+              nights sold out; the 2027 on-sale date isn't announced yet, so book day one when it
+              drops.
             </p>
           </article>
         </div>

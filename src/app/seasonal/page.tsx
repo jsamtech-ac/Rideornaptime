@@ -17,9 +17,9 @@ import {
   type SeasonalEvent,
 } from '@/lib/content'
 
-const META_TITLE = 'Disneyland 2026–2027 Events & Best Months to Visit with Kids'
+const META_TITLE = 'Disneyland 2027 Calendar: Events & Best Months to Visit with Kids'
 const META_DESCRIPTION =
-  'The Disneyland family planner for late 2026 and 2027: Holidays, Lunar New Year, Food & Wine, the 2027 fireworks and parade returns, Halloween Time — with dates and when to book.'
+  'Every confirmed 2027 Disneyland date for families: World of Color and Remember return Feb 19, Magic Happens and Bluey at DCA May 25, Halloween Time Aug 20, Holidays Nov 12, plus crowd picks by month.'
 
 export const metadata: Metadata = {
   title: META_TITLE,
@@ -39,44 +39,44 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: 'When is the best time to go to Disneyland with kids in 2026 and 2027?',
-    a: 'Late September and October weekdays are the sweet spot — Halloween Time decor is fully up, Oogie Boogie Bash runs select nights, and crowds are among the lowest of the year now that schools are back. Honorable mentions: early May (pre-summer warmth, weekdays), late April (after spring break), and Jan 5–21 (the post-holiday lull). If nighttime shows matter to you, aim for February 2027 or later, when Remember… Dreams Come True and World of Color return.',
+    q: 'When is the best time to go to Disneyland with kids in 2027?',
+    a: 'Late September and October weekdays are the sweet spot — Halloween Time decor is fully up, Oogie Boogie Bash runs select nights, and crowds are among the lowest of the year now that schools are back. Honorable mentions: early May (pre-summer warmth, weekdays), late April (after spring break), and Jan 5–21 (the post-holiday lull). If nighttime shows matter to you, go Feb 19, 2027 or later, when Remember… Dreams Come True and World of Color return.',
   },
   {
     q: 'What months should I avoid Disneyland?',
-    a: "July (peak heat plus peak summer crowds), early-to-mid August before schools restart, all of March (rolling spring break across the US), Thanksgiving week (Nov 23–29), and especially Dec 20 through Jan 1 — the parks regularly hit capacity and phase-close entry. Presidents' Day weekend (Feb 13–15, 2027) is a stealth-crowded week too. Late August can actually be a sweet spot once most districts are back in session.",
+    a: "July (peak heat plus peak summer crowds), early-to-mid August before schools restart, all of March (rolling spring break across the US), Thanksgiving week (Nov 20–28, 2027), and especially Dec 20 through Jan 1 — the parks regularly hit capacity and phase-close entry. Presidents' Day weekend (Feb 13–15, 2027) is a stealth-crowded week too. Late August can actually be a sweet spot once most districts are back in session.",
   },
   {
-    q: 'What are the 2026 Oogie Boogie Bash dates and how much are tickets?',
-    a: "Oogie Boogie Bash runs 33 select nights from Aug 18 to Oct 31, 2026 at Disney California Adventure. It's a separately-ticketed hard-ticket party (6pm–11pm). 2026 tickets run $139–$199 depending on date — $139 on select August nights, $159 the standard price for most September and October dates, up to $199 on peak Halloween-weekend nights. Tickets went on sale June 18, 2026 (with a Magic Key pre-sale first), and every October night sold out. 2027 dates aren't announced yet — expect an early-summer on-sale and book day one.",
+    q: 'What are the 2027 Oogie Boogie Bash dates and how much are tickets?',
+    a: "Oogie Boogie Bash runs 33 select nights from Aug 17 to Oct 31, 2027 at Disney California Adventure. It's a separately-ticketed hard-ticket party. 2027 prices and the on-sale date aren't out yet. For reference, 2026 tickets ran $139–$199 depending on date, went on sale June 18 with a Magic Key pre-sale first, and every October night sold out. Book on day one.",
   },
   {
-    q: 'When does Halloween Time start at Disneyland in 2026?',
-    a: "Halloween Time runs Aug 21 through Oct 31, 2026 and is included with park admission — no separate ticket needed. You'll get the Haunted Mansion Holiday overlay, the giant Mickey jack-o'-lantern on Main Street, Cars Land Haul-O-Ween, pumpkin beignets, the Mickey & Friends Halloween Cavalcade, Space Mountain Ghost Galaxy, and Halloween Screams fireworks on Fridays through Sundays. Mid-September weekdays are the highest-value window.",
+    q: 'When does Halloween Time start at Disneyland in 2027?',
+    a: "Halloween Time runs Aug 20 through Oct 31, 2027 and is included with park admission — no separate ticket needed. Expect the Haunted Mansion Holiday overlay, the giant Mickey jack-o'-lantern on Main Street, Cars Land Haul-O-Ween and pumpkin beignets; Disney hasn't detailed the 2027 fireworks and cavalcade yet. Mid-September weekdays are the highest-value window.",
   },
   {
-    q: 'When does the Disneyland holiday season start in 2026?',
-    a: 'Holidays at the Disneyland Resort run Nov 13, 2026 through Jan 6, 2027. The best-value holiday window is the weekdays of Nov 16–19 (decor up, before Thanksgiving crowds). Avoid Dec 20 through Jan 1 — the parks will phase-close.',
+    q: 'When does the Disneyland holiday season start?',
+    a: 'The current season runs Nov 13, 2026 through Jan 6, 2027. Next year, Holidays at the Disneyland Resort run Nov 12, 2027 through Jan 6, 2028. The best-value holiday window is the weekdays before Thanksgiving week (Nov 15–18 in 2027). Avoid Dec 20 through Jan 1 — the parks will phase-close.',
   },
   {
     q: "What is Bluey's Best Day Ever at Disneyland?",
-    a: "A live show that opened March 22, 2026 at Fantasyland Theatre. Bluey and Bingo appear with a live cast for musical numbers, Keepy Uppy, and a walk-through Gnome Village and Fairy Garden play space. Included with park admission, and it now runs Thursday through Monday (dark Tuesdays and Wednesdays). It's an absolute must for ages 2–6 who watch the show.",
+    a: "A live show that opened March 22, 2026 at Fantasyland Theatre. Bluey and Bingo appear with a live cast for musical numbers, Keepy Uppy, and a walk-through Gnome Village and Fairy Garden play space. Included with park admission, and it now runs Thursday through Monday (dark Tuesdays and Wednesdays). It continues through 2027, and a separate Bluey and Bingo character experience opens May 25, 2027 at Stage 17 in Hollywood Land at DCA. It's an absolute must for ages 2–6 who watch the show.",
   },
   {
     q: 'Is the Food & Wine Festival at Disneyland good for kids?',
-    a: "Yes — it's included with DCA admission, and food is à la carte at small-plate booths ($7–$12). There's a \"Jr. Chef\" booth each year with kid-focused bites. The 2026 festival ran March 6 – April 27; 2027 dates aren't announced yet. It overlaps with spring break, so aim for the first week of March or the last week of April.",
+    a: 'Yes — it\'s included with DCA admission, and food is à la carte at small-plate booths ($7–$12). There\'s a "Jr. Chef" booth each year with kid-focused bites. The 2027 festival runs March 5 – April 26. It overlaps with spring break, so aim for the first week of March or its final week, April 19–26.',
   },
   {
     q: 'Are there fireworks and parades at Disneyland right now?',
-    a: 'Only seasonally. The 70th anniversary ended Aug 9, 2026, and Paint the Night and Wondrous Journeys ended Aug 20. Through Oct 31 there are Halloween Screams fireworks (Fridays–Sundays) and a Halloween cavalcade; Nov 13 – Jan 6 brings Believe… in Holiday Magic and the A Christmas Fantasy parade. In February 2027, Remember… Dreams Come True and World of Color return, and the Magic Happens parade comes back in summer 2027.',
+    a: 'Right now it is holiday-only: Believe… in Holiday Magic and the A Christmas Fantasy parade run through Jan 6, 2027. After a quiet stretch, Remember… Dreams Come True and the classic World of Color start Feb 19, 2027 (fireworks on select nights), and the Magic Happens parade returns May 25, 2027 with Encanto characters added. All three are limited-time with no end date announced.',
   },
   {
     q: 'Is September really the best-kept secret for Disneyland?',
-    a: 'Yes. Schools across the US are back in session, Halloween Time opens Aug 21 so the decor is already up, and Oogie Boogie Bash nights keep the park energy high. Tuesday through Thursday in mid-to-late September consistently rank as the lowest-crowd weekdays of the year outside of January.',
+    a: 'Yes. Schools across the US are back in session, Halloween Time opens Aug 20, 2027 so the decor is already up, and Oogie Boogie Bash nights keep the park energy high. Tuesday through Thursday in mid-to-late September consistently rank as the lowest-crowd weekdays of the year outside of January.',
   },
   {
     q: 'How often is this page updated?',
-    a: `This page is reviewed quarterly and before each major event window. It was last reviewed ${new Date(`${SEASONAL_LAST_REVIEWED}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}. When Disney confirms new dates for 2027, we refresh the event cards, dates, and month-by-month notes.`,
+    a: `This page is reviewed quarterly and before each major event window. It was last reviewed ${new Date(`${SEASONAL_LAST_REVIEWED}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}. Dates reflect the 2027 calendar Disney released Dec 1, 2026; when Disney adds details (showtimes, party prices), we refresh the event cards and month-by-month notes.`,
   },
 ]
 
@@ -94,16 +94,17 @@ const VERDICT_LABEL: Record<SeasonalEvent['familyVerdict'], string> = {
 
 const DEEP_DIVE_SLUGS: EventSlug[] = [
   'bluey',
-  'halloween-time',
-  'oogie-boogie-bash',
-  'plaza-de-la-familia',
   'holidays',
   'festival-of-holidays',
   'lunar-new-year',
   'nighttime-returns',
   'after-dark',
   'food-and-wine',
+  'hyperspace-mountain',
   'magic-happens',
+  'halloween-time',
+  'oogie-boogie-bash',
+  'plaza-de-la-familia',
 ]
 
 export default function SeasonalPage() {
@@ -150,8 +151,8 @@ export default function SeasonalPage() {
       <header className="hero hero--home">
         <Image src="/seasonal.jpg" alt="" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-content">
-          <div className="hero-badge">📅 2026–2027 Planner</div>
-          <h1>Disneyland 2026–2027: Events, Crowds & Best Months to Visit</h1>
+          <div className="hero-badge">📅 2027 Calendar</div>
+          <h1>Disneyland 2027 Calendar: Events, Crowds & Best Months to Visit</h1>
           <p className="hero-sub">
             Every seasonal event from now through 2027, family-specific verdicts, and the crowd +
             weather truth for every month. The planner we wish we&apos;d had.
@@ -192,7 +193,7 @@ export default function SeasonalPage() {
             heat + peak crowds), and <strong>Dec 20 – Jan 1</strong> — the parks regularly hit
             capacity and stop letting people in. Also watch out for{' '}
             <strong>Presidents&apos; Day weekend (Feb 13–15, 2027)</strong> and{' '}
-            <strong>Thanksgiving week (Nov 23–29)</strong>.
+            <strong>Thanksgiving week (Nov 20–28, 2027)</strong>.
           </p>
         </div>
 
@@ -202,12 +203,14 @@ export default function SeasonalPage() {
             <h3>What&apos;s next</h3>
           </div>
           <p>
-            <strong>Holidays start Nov 13</strong> and run through Jan 6, 2027, with Santa in a new
-            Toontown spot — see our <Link href="/holidays">Holidays 2026 guide</Link>. In{' '}
-            <strong>February 2027</strong>, Remember… Dreams Come True and World of Color return
-            (the 70th-anniversary shows ended in August). <strong>Magic Happens</strong> is back in
-            summer 2027. <Link href="/bluey-at-disneyland">Bluey&apos;s Best Day Ever!</Link> keeps
-            running Thursday–Monday.
+            <strong>Holidays run through Jan 6, 2027</strong>, with Santa in a new Toontown spot —
+            see our <Link href="/holidays">Holidays 2026 guide</Link>. On{' '}
+            <strong>Feb 19, 2027</strong>, Remember… Dreams Come True, the classic World of Color
+            and a new Muppets projection show at DCA all start. <strong>May 25</strong> is the big
+            day for little kids: Magic Happens returns and Bluey and Bingo debut at DCA, while{' '}
+            <Link href="/bluey-at-disneyland">Bluey&apos;s Best Day Ever!</Link> keeps running at
+            Disneyland. SoCal residents can lock in a $249 3-day Park Hopper for Jan 4 – May 27; see{' '}
+            <Link href="/saving-money">how to save on tickets</Link>.
           </p>
         </div>
       </section>
@@ -219,8 +222,8 @@ export default function SeasonalPage() {
         </div>
         <p className="section-intro">
           Every seasonal event at the Disneyland Resort from now through 2027, in chronological
-          order. Dates marked TBA follow the 2026 pattern until Disney announces them. Click any
-          event for the deep-dive below.
+          order, using the 2027 calendar Disney released Dec 1, 2026. Click any event for the
+          deep-dive below.
         </p>
 
         <div className="event-timeline">
@@ -336,8 +339,8 @@ export default function SeasonalPage() {
           <h2>Month-by-Month Breakdown</h2>
         </div>
         <p className="section-intro">
-          Crowds, weather, and active events for each month's next occurrence (Nov–Dec 2026, then
-          2027) — the real planning view.
+          Crowds, weather, and active events for each month's next occurrence (Dec 2026, then 2027)
+          — the real planning view.
         </p>
 
         <div className="season-grid">

@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Where should we watch Disneyland fireworks on a 2-day trip?',
-    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks are seasonal (Remember… Dreams Come True from Feb 2027), so check the app calendar. If both nights have a show: Day 1 from Main Street for the castle view, Day 2 from Star Wars: Galaxy's Edge — way less crowded, easier exit. If only one night does, take Main Street.",
+    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks are seasonal (Remember… Dreams Come True from Feb 19, 2027), so check the app calendar. If both nights have a show: Day 1 from Main Street for the castle view, Day 2 from Star Wars: Galaxy's Edge — way less crowded, easier exit. If only one night does, take Main Street.",
   },
 ]
 

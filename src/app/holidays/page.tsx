@@ -246,7 +246,7 @@ const closures = [
 const faqs = [
   {
     q: 'When are the holidays at Disneyland in 2026?',
-    a: 'Holidays at the Disneyland Resort run Nov 13, 2026 through Jan 6, 2027 at both Disneyland Park and Disney California Adventure. Santa visits Nov 13 – Dec 24.',
+    a: 'Holidays at the Disneyland Resort run Nov 13, 2026 through Jan 6, 2027 at both Disneyland Park and Disney California Adventure. Santa visits Nov 13 – Dec 24. Next season is already on the calendar: Nov 12, 2027 through Jan 6, 2028.',
   },
   {
     q: 'Where is Santa at Disneyland in 2026?',

@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'What is the cheapest way to buy Disneyland tickets?',
-    a: "Authorized resellers like Undercover Tourist and Get Away Today consistently beat Disney's direct prices — especially on multi-day tickets. California residents should also watch for the limited-run resident ticket deal Disney typically releases early each year (the 2026 version was a 3-day Park Hopper for $249, about $83/day, sold Jan–May) — it sells out fast, so buy the week it drops.",
+    a: "Authorized resellers like Undercover Tourist and Get Away Today consistently beat Disney's direct prices — especially on multi-day tickets. Southern California residents should look at Disney's 2027 resident offer first: a 3-day Park Hopper for $249 (about $83/day), or $354 with Lightning Lane Multi Pass, for any three days Jan 4 – May 27, 2027. It went on sale Dec 1, 2026, and these deals tend to sell out, so buy early.",
   },
   {
     q: 'How do I avoid paying for Disneyland parking?',
@@ -122,10 +122,13 @@ export default function SavingMoneyPage() {
           </div>
           <p>
             Authorized Disney ticket sellers like Undercover Tourist and Get Away Today consistently
-            beat Disney's direct prices, especially on multi-day tickets. California residents
-            should also watch for the resident ticket offer Disney usually releases early in the
-            year (the 2026 version was a 3-day Park Hopper for $249) — 2027 offers haven't been
-            announced yet.
+            beat Disney's direct prices, especially on multi-day tickets. Southern California
+            residents get the best deal of early 2027: a <strong>3-Day Park Hopper for $249</strong>{' '}
+            ($83 a day), or <strong>$354 with Lightning Lane Multi Pass</strong> ($118 a day), on
+            sale now for any three days Jan 4 – May 27, 2027 (they don&apos;t need to be in a row).
+            That window covers the Feb 19 return of World of Color and Remember… Dreams Come True.
+            Disney also has up to 20% off its hotels for Sunday–Thursday nights Jan 4 – Feb 25, 2027
+            (book by Feb 17).
           </p>
           <p>
             Always check for current deals before buying direct from Disney — the savings add up
