@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-11-30'
+export const CHARACTERS_LAST_REVIEWED = '2026-12-01'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -113,7 +113,7 @@ export const DCA_LAND_INTROS: Record<string, string> = {
   'Pixar Pier':
     'The roam-heaviest area in the resort. Buzz, Joy & Sadness, Incredibles, and the Toy Story crew all rotate here.',
   'Paradise Gardens':
-    "Seasonal meets. Right now (through Jan 6) Mirabel hosts Mirabel's Gifts of the Season during the Festival of Holidays on select days. Next is Mulan during Lunar New Year (2027 dates not yet announced), then Miguel & Dante at Plaza de la Familia during Halloween Time (returns late Aug 2027).",
+    "Seasonal meets. Right now (through Jan 6) Mirabel hosts Mirabel's Gifts of the Season during the Festival of Holidays on select days. Next is Mulan during Lunar New Year (Jan 22 – Feb 21, 2027), then Miguel & Dante at Plaza de la Familia (Aug 20 – Nov 2, 2027).",
   'Grizzly Peak':
     "Santa's Holiday Visit takes over Redwood Creek Challenge Trail from Nov 13 – Dec 24, 2026 — usually a shorter line than Santa at Disneyland.",
   'Cars Land':
@@ -400,14 +400,14 @@ export const characters: Character[] = [
         park: 'DCA',
         land: 'Paradise Gardens',
         spot: 'Lunar New Year Procession (seasonal)',
-        typicalTimes: 'Lunar New Year only — 2027 dates not yet announced',
+        typicalTimes: 'Lunar New Year only — Jan 22 – Feb 21, 2027',
         reliability: 'scheduled',
       },
     ],
     kidAppeal: { age2: 'great', age4: 'must-meet', age6: 'must-meet', age8: 'great' },
     expectedLine: 'medium',
     notes:
-      'Mulan is rare year-round but reliable during Lunar New Year at DCA. If your kid is Mulan-obsessed, plan around Lunar New Year (Feb 6, 2027 — Disney usually runs the celebration for about a month around it).',
+      'Mulan is rare year-round but reliable during Lunar New Year at DCA. If your kid is Mulan-obsessed, plan around Lunar New Year at DCA, Jan 22 – Feb 21, 2027.',
   },
   {
     id: 'tiana',
@@ -1184,14 +1184,14 @@ export const characters: Character[] = [
         park: 'DCA',
         land: 'Oogie Boogie Bash',
         spot: "Villains trail + Madame Leota's Swinging Wake street party",
-        typicalTimes: 'Select Bash nights, Aug 18 – Oct 31, 2026',
+        typicalTimes: 'Select Bash nights, Aug 17 – Oct 31, 2027',
         reliability: 'rare',
       },
     ],
     kidAppeal: { age2: 'skip', age4: 'skip', age6: 'great', age8: 'must-meet' },
     expectedLine: 'long',
     notes:
-      'Maleficent is an Oogie Boogie Bash exclusive at DCA — you need the separate-ticket Halloween party to meet her. 2026 nights are sold out; tickets usually go on sale in early summer, and they sell out fast.',
+      'Maleficent is an Oogie Boogie Bash exclusive at DCA — you need the separate-ticket Halloween party to meet her. 2027 runs 33 nights from Aug 17; the on-sale date is not announced yet, and they sell out fast.',
   },
   {
     id: 'cruella',
@@ -1202,7 +1202,7 @@ export const characters: Character[] = [
         park: 'DCA',
         land: 'Oogie Boogie Bash',
         spot: 'Themed trick-or-treat trail',
-        typicalTimes: 'Select Bash nights, Aug 18 – Oct 31, 2026',
+        typicalTimes: 'Select Bash nights, Aug 17 – Oct 31, 2027',
         reliability: 'rare',
       },
     ],
@@ -1220,7 +1220,7 @@ export const characters: Character[] = [
         park: 'DCA',
         land: 'Oogie Boogie Bash',
         spot: 'Villains trick-or-treat trail',
-        typicalTimes: 'Select Bash nights, Aug 18 – Oct 31, 2026',
+        typicalTimes: 'Select Bash nights, Aug 17 – Oct 31, 2027',
         reliability: 'rare',
       },
     ],
@@ -1257,7 +1257,7 @@ export const characters: Character[] = [
         park: 'DL',
         land: 'New Orleans Square',
         spot: 'Royal Courtyard, near Haunted Mansion Holiday',
-        typicalTimes: 'Halloween Time only — Aug 21 – Oct 31, 2026',
+        typicalTimes: 'Halloween Time only — Aug 20 – Oct 31, 2027',
         reliability: 'scheduled',
       },
     ],

@@ -11,13 +11,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/fireworks/page.tsx'
 
 export const metadata: Metadata = {
-  title: "Disneyland Fireworks 2026–2027: Best Viewing Spots & What's Showing",
+  title: "Disneyland Fireworks 2027: Best Viewing Spots & What's Showing",
   description:
     "Skip the Main Street crush. My two favorite Disneyland fireworks spots — Star Wars: Galaxy's Edge and It's a Small World — with maps showing exactly where to stand.",
   alternates: { canonical: `${SITE_URL}/fireworks` },
   openGraph: {
     url: `${SITE_URL}/fireworks`,
-    title: "Disneyland Fireworks 2026–2027: Best Viewing Spots & What's Showing",
+    title: "Disneyland Fireworks 2027: Best Viewing Spots & What's Showing",
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     q: 'Are Disneyland fireworks on every night?',
-    a: 'No. Right now fireworks are seasonal: Halloween Screams runs Fridays through Sundays through Oct 31, 2026 (some nights are projection-only), and Believe… in Holiday Magic runs during the holidays, Nov 13, 2026 – Jan 6, 2027. Remember… Dreams Come True returns in February 2027. Weather can cancel any show, so check the Disneyland app the day of your visit.',
+    a: 'No. Right now Believe… in Holiday Magic runs during the holidays, through Jan 6, 2027. Then there is a quiet stretch until Remember… Dreams Come True returns on Feb 19, 2027, and Disney says it will have fireworks on select evenings only, with projections on other nights. Weather can cancel any show, so check the Disneyland app the day of your visit.',
   },
   {
     q: 'What fireworks show is playing at Disneyland right now?',
-    a: "Through Oct 31, 2026: Halloween Screams (Fri–Sun). From Nov 13, 2026 to Jan 6, 2027: Believe… in Holiday Magic, with snow on Main Street. From February 2027: Remember… Dreams Come True, with new projections on Main Street, the it's a small world facade, and the Rivers of America. The 70th-anniversary Wondrous Journeys show ended Aug 20, 2026.",
+    a: "Through Jan 6, 2027: Believe… in Holiday Magic, with snow on Main Street. From Feb 19, 2027: Remember… Dreams Come True, with new projections on Main Street, the it's a small world facade, and the Rivers of America, for a limited time with no end date announced.",
   },
   {
     q: "Do you see the castle projections from Galaxy's Edge or Small World?",
-    a: "From Galaxy's Edge, no — you trade the castle projections for a much calmer viewing experience. Small World is changing: when Remember… Dreams Come True returns in February 2027, the small world facade itself becomes a projection screen, so that plaza turns into a real show spot (and gets busier). If you have 3 days, mix the calm spots and save Main Street for your last night.",
+    a: "From Galaxy's Edge, no — you trade the castle projections for a much calmer viewing experience. Small World is changing: when Remember… Dreams Come True returns on Feb 19, 2027, the small world facade itself becomes a projection screen, so that plaza turns into a real show spot (and gets busier). If you have 3 days, mix the calm spots and save Main Street for your last night.",
   },
 ]
 
@@ -56,7 +56,7 @@ export default function FireworksPage() {
       />
       <ArticleJsonLd
         path="/fireworks"
-        headline={"Disneyland Fireworks 2026–2027: Best Viewing Spots & What's Showing"}
+        headline={"Disneyland Fireworks 2027: Best Viewing Spots & What's Showing"}
         description={
           'Where to watch Disneyland fireworks with kids — the best viewing spots, timing, and what to do when the baby is asleep.'
         }
@@ -89,28 +89,28 @@ export default function FireworksPage() {
 
         <div className="section-header">
           <span className="section-icon">🗓️</span>
-          <h2>What's Showing (Late 2026 – 2027)</h2>
+          <h2>What's Showing (Now – 2027)</h2>
         </div>
 
         <div className="tip-card">
-          <p>
-            <strong>Through Oct 31, 2026 — Halloween Screams.</strong> Fridays through Sundays only,
-            and some nights run projections without fireworks. Villain-heavy and loud — great for
-            6+, a lot for nervous toddlers.
-          </p>
           <p>
             <strong>Nov 13, 2026 – Jan 6, 2027 — Believe… in Holiday Magic.</strong> The gentle one:
             carols, a short show, and snow falling on Main Street afterward. The best
             first-fireworks show for little kids.
           </p>
           <p>
-            <strong>Early January – February 2027 — the quiet stretch.</strong> Expect few or no
-            fireworks between the holiday show ending and the new lineup starting.
+            <strong>Jan 7 – Feb 18, 2027 — the quiet stretch.</strong> Expect few or no fireworks
+            between the holiday show ending and the new lineup starting.
           </p>
           <p>
-            <strong>From February 2027 — Remember… Dreams Come True.</strong> The classic returns
+            <strong>From Feb 19, 2027 — Remember… Dreams Come True.</strong> The classic returns
             with new projections on Main Street, the it's a small world facade, and the Rivers of
-            America. Exact start date TBA.
+            America. Fireworks on select evenings only, so check the app calendar before you plan a
+            fireworks night.
+          </p>
+          <p>
+            <strong>Later in 2027.</strong> Halloween Time runs Aug 20 – Oct 31 and Holidays start
+            Nov 12; Disney hasn&apos;t said yet which seasonal fireworks come with them.
           </p>
         </div>
 
@@ -171,8 +171,7 @@ export default function FireworksPage() {
             📍 Stand in the plaza in front of the Small World facade (pink marker). Arrive 15–20
             minutes early and you'll have your pick of spots. Heads up for 2027: once Remember…
             Dreams Come True returns, the facade gets its own projections — great show, bigger
-            crowd, so arrive 30+ minutes early. (Small World is also closed Oct 30 – Nov 12 for its
-            holiday overlay, though the plaza stays open.)
+            crowd, so arrive 30+ minutes early.
           </p>
         </div>
 
@@ -203,11 +202,13 @@ export default function FireworksPage() {
             lot of under-5s — sit toward the back of the viewing area so you can slip out.
           </p>
           <p>
-            <strong>World of Color (DCA, Paradise Bay)</strong> is World of Color – ONE through Oct
-            31, then <strong>World of Color – Season of Light</strong> for the holidays (Nov 13 –
-            Jan 6). An updated version of the original returns in February 2027. Get a spot through
-            the free virtual queue in the Disneyland app, or book a dining package. Front rows get
-            wet — bring a poncho for the kids.
+            <strong>World of Color (DCA, Paradise Bay)</strong> is{' '}
+            <strong>World of Color – Season of Light</strong> for the holidays through Jan 6, and
+            the classic original returns on Feb 19, 2027. New the same night: The Muppets Take
+            Carthay Circle, a projection show on the Carthay Circle Restaurant at DCA, possibly a
+            good backup for kids who can&apos;t last until World of Color (showtimes TBA). Get a
+            spot through the free virtual queue in the Disneyland app, or book a dining package.
+            Front rows get wet — bring a poncho for the kids.
           </p>
         </div>
       </section>

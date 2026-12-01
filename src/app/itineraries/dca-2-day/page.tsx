@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Can you do World of Color two nights in a row?',
-    a: 'Yes — join the virtual queue at 12:00 PM each day. Showtimes and the version playing change by season — World of Color – Season of Light through Jan 6 (usually 9:00 and 10:15 PM), then an updated original from Feb 2027 — so check the app. Front-row areas get soaked; bring rain ponchos.',
+    a: 'Yes — join the virtual queue at 12:00 PM each day. Showtimes and the version playing change by season — World of Color – Season of Light through Jan 6 (usually 9:00 and 10:15 PM), then an updated original from Feb 19, 2027 — so check the app. Front-row areas get soaked; bring rain ponchos.',
   },
 ]
 

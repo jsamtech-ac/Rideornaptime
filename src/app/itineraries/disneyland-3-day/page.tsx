@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: 'How should we split fireworks viewing across three nights?',
-    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks are seasonal (Remember… Dreams Come True from Feb 2027), so check the app calendar for which of your nights have a show. First show night: castle view from Main Street. Next: the easier Galaxy's Edge view. Last: castle again as the send-off. Heads-up for 2027: Remember… also projects onto the it's a small world facade, so that mall becomes a show surface, not a quiet side view.",
+    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks are seasonal (Remember… Dreams Come True from Feb 19, 2027), so check the app calendar for which of your nights have a show. First show night: castle view from Main Street. Next: the easier Galaxy's Edge view. Last: castle again as the send-off. Heads-up for 2027: Remember… also projects onto the it's a small world facade, so that mall becomes a show surface, not a quiet side view.",
   },
   {
     q: 'Are three full park days too much for young kids?',

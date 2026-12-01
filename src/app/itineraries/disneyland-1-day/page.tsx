@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Where's the best place to watch Disneyland fireworks with kids on a 1-day visit?",
-    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks go seasonal again (Remember… Dreams Come True returns in Feb 2027), so check the Disneyland app calendar. On a show night, Star Wars: Galaxy's Edge is the move with young kids: way less crowded than Main Street and an easier exit with a stroller. You give up the castle projections; you keep your sanity on a long day.",
+    a: "Through Jan 6, Believe… in Holiday Magic runs nightly. After that, fireworks go seasonal again (Remember… Dreams Come True returns on Feb 19, 2027), so check the Disneyland app calendar. On a show night, Star Wars: Galaxy's Edge is the move with young kids: way less crowded than Main Street and an easier exit with a stroller. You give up the castle projections; you keep your sanity on a long day.",
   },
 ]
 

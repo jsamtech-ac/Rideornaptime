@@ -876,7 +876,7 @@ export default function LightningLanePage() {
             </div>
           </div>
           <p>
-            Wait times drop 30–50% during parades and cavalcades (Magic Happens returns in summer
+            Wait times drop 30–50% during parades and cavalcades (Magic Happens returns May 25,
             2027) and during nighttime spectaculars. If your kids don't care about the parade, this
             is pure alpha — Fantasyland becomes a ghost town for 25 minutes.
           </p>

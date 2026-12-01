@@ -63,7 +63,7 @@ function stub(
  * Lightning Lane rules, even if nothing changed. Editing this file also moves the "Plan checked"
  * badge, which reads the file's last commit date.
  */
-export const ITINERARIES_LAST_REVIEWED = '2026-11-30'
+export const ITINERARIES_LAST_REVIEWED = '2026-12-01'
 
 export const dayTemplates: DayTemplate[] = [
   // ===== Disneyland (15) — populated in Session 2A =====
@@ -215,7 +215,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 45,
         type: 'show',
         title: "Fireworks from Galaxy's Edge — on show nights",
-        body: "Through Jan 6, Believe… in Holiday Magic runs nightly (after that fireworks go seasonal again, with Remember… Dreams Come True back in Feb 2027), so check the Disneyland app calendar for tonight's time. On a show night, skip the Main Street crush: walk into Galaxy's Edge by 8:50 and post up in the open plaza — way less crowded, easier exit with a stroller. You give up the castle projections; you keep your sanity. No show tonight? That's your Peter Pan window.",
+        body: "Through Jan 6, Believe… in Holiday Magic runs nightly (after that fireworks go seasonal again, with Remember… Dreams Come True back on Feb 19, 2027), so check the Disneyland app calendar for tonight's time. On a show night, skip the Main Street crush: walk into Galaxy's Edge by 8:50 and post up in the open plaza — way less crowded, easier exit with a stroller. You give up the castle projections; you keep your sanity. No show tonight? That's your Peter Pan window.",
       },
     ],
   },
@@ -599,7 +599,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: "Parade or cavalcade? Check today's schedule",
-        body: "There's no daily parade right now — Magic Happens returns summer 2027. But A Christmas Fantasy Parade runs daily through Jan 6 (afternoon, usually around 3:30 and 5:30 PM), and last day is the day for it: check the app for times and find a Main Street curb 25 minutes before. Nothing on today? Take this half hour slow — a churro and a bench count.",
+        body: "There's no daily parade right now — Magic Happens returns May 25, 2027. But A Christmas Fantasy Parade runs daily through Jan 6 (afternoon, usually around 3:30 and 5:30 PM), and last day is the day for it: check the app for times and find a Main Street curb 25 minutes before. Nothing on today? Take this half hour slow — a churro and a bench count.",
       },
       {
         id: 'final-rides',
@@ -632,7 +632,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: "Castle fireworks from Main Street — if they're on tonight",
-        body: 'Final night — if the calendar shows fireworks, give them the castle show. Check the Disneyland app: Believe… in Holiday Magic runs nightly through Jan 6, and Remember… Dreams Come True returns Feb 2027. Stake out a curb 20 minutes early near the Plaza Inn end (less crowded than the hub). After the show, walk against the exit crush by going through Adventureland instead of straight down Main Street.',
+        body: 'Final night — if the calendar shows fireworks, give them the castle show. Check the Disneyland app: Believe… in Holiday Magic runs nightly through Jan 6, and Remember… Dreams Come True returns Feb 19, 2027. Stake out a curb 20 minutes early near the Plaza Inn end (less crowded than the hub). After the show, walk against the exit crush by going through Adventureland instead of straight down Main Street.',
       },
     ],
   },
@@ -759,7 +759,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: "Seasonal parade, if one's running",
-        body: "No regular daily parade right now (Magic Happens is back summer 2027). Through Jan 6, A Christmas Fantasy Parade runs daily in the afternoon. Check the app for today's times and grab a Main Street curb 20 minutes before — or skip it and keep riding while everyone else lines the route.",
+        body: "No regular daily parade right now (Magic Happens is back May 25, 2027). Through Jan 6, A Christmas Fantasy Parade runs daily in the afternoon. Check the app for today's times and grab a Main Street curb 20 minutes before — or skip it and keep riding while everyone else lines the route.",
       },
       {
         id: 'tomorrowland',
@@ -928,7 +928,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'Holiday parade or cavalcade, if running',
-        body: 'Day 1 is the right day to bank a parade — if there is one. Magic Happens is off until summer 2027, but A Christmas Fantasy Parade runs daily through Jan 6 — check the app for times. No parade today? Use the half hour for a snack and a shady bench.',
+        body: 'Day 1 is the right day to bank a parade — if there is one. Magic Happens is off until May 25, 2027, but A Christmas Fantasy Parade runs daily through Jan 6 — check the app for times. No parade today? Use the half hour for a snack and a shady bench.',
       },
       {
         id: 'tomorrowland',
@@ -1213,7 +1213,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: "Last-day parade — if there's one today",
-        body: "Check the app first: Magic Happens doesn't return until summer 2027, so you're looking for a seasonal one (A Christmas Fantasy runs daily through Jan 6). If it's on, stake out a Main Street curb 25 minutes before — the Plaza Inn end is less crowded than the hub. If not, take a snack break in the shade and save your legs.",
+        body: "Check the app first: Magic Happens doesn't return until May 25, 2027, so you're looking for a seasonal one (A Christmas Fantasy runs daily through Jan 6). If it's on, stake out a Main Street curb 25 minutes before — the Plaza Inn end is less crowded than the hub. If not, take a snack break in the shade and save your legs.",
       },
       {
         id: 'big-thunder',
@@ -1256,7 +1256,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'Castle fireworks from Main Street (show nights)',
-        body: "Final night = castle show, if one's on. Check the app calendar — Believe… in Holiday Magic runs nightly through Jan 6, then Remember… Dreams Come True is back in Feb 2027. Stake out a curb 20 minutes before near the Plaza Inn end of Main Street (less crush than the hub). After the show, exit through Adventureland or NOLA Square — Main Street is gridlocked.",
+        body: "Final night = castle show, if one's on. Check the app calendar — Believe… in Holiday Magic runs nightly through Jan 6, then Remember… Dreams Come True is back on Feb 19, 2027. Stake out a curb 20 minutes before near the Plaza Inn end of Main Street (less crush than the hub). After the show, exit through Adventureland or NOLA Square — Main Street is gridlocked.",
       },
     ],
   },
@@ -1820,7 +1820,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: "Pace break: parade if one's running",
-        body: 'Magic Happens is out until summer 2027, but a seasonal parade (A Christmas Fantasy, daily through Jan 6) makes a great last-day pace break. Check the app for times and stake a curb 20 minutes before — the Plaza Inn end is less crowded. No parade? Grab a snack and sit for 20 anyway.',
+        body: 'Magic Happens is out until May 25, 2027, but a seasonal parade (A Christmas Fantasy, daily through Jan 6) makes a great last-day pace break. Check the app for times and stake a curb 20 minutes before — the Plaza Inn end is less crowded. No parade? Grab a snack and sit for 20 anyway.',
       },
       {
         id: 'tianas',
@@ -2245,7 +2245,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'Sit-and-rest break (parade if there is one)',
-        body: "No-nap day, this half hour IS your rest. If a seasonal parade or cavalcade is running (check the app — Magic Happens isn't back until summer 2027), grab a Main Street curb 20 minutes before and let it come to you. No parade? Mark Twain Riverboat is the same idea on water: 14 minutes, seated, breeze.",
+        body: "No-nap day, this half hour IS your rest. If a seasonal parade or cavalcade is running (check the app — Magic Happens isn't back until May 25, 2027), grab a Main Street curb 20 minutes before and let it come to you. No parade? Mark Twain Riverboat is the same idea on water: 14 minutes, seated, breeze.",
       },
       {
         id: 'tomorrowland',
@@ -2403,7 +2403,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'Day 1 fireworks from Main Street (if on tonight)',
-        body: "Day 1 = castle show, on nights there is one — check the app calendar (Believe… in Holiday Magic runs Nov 13 – Jan 6; Remember… Dreams Come True returns Feb 2027). Curb on Main Street 25 minutes before. Galaxy's Edge view is your Day 2 or 3 option.",
+        body: "Day 1 = castle show, on nights there is one — check the app calendar (Believe… in Holiday Magic runs Nov 13 – Jan 6; Remember… Dreams Come True returns Feb 19, 2027). Curb on Main Street 25 minutes before. Galaxy's Edge view is your Day 2 or 3 option.",
       },
     ],
   },
@@ -2564,7 +2564,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'World of Color from your virtual queue spot',
-        body: "Your virtual queue text comes through ~45 minutes before showtime with your viewing area. Check the app for tonight's showtimes — and which version is playing (World of Color – Season of Light through Jan 6, usually 9:00 and 10:15 PM; an updated original returns Feb 2027). Walk to your assigned area 15 minutes early; bring rain ponchos for the front rows.",
+        body: "Your virtual queue text comes through ~45 minutes before showtime with your viewing area. Check the app for tonight's showtimes — and which version is playing (World of Color – Season of Light through Jan 6, usually 9:00 and 10:15 PM; an updated original returns Feb 19, 2027). Walk to your assigned area 15 minutes early; bring rain ponchos for the front rows.",
       },
     ],
   },
@@ -3857,7 +3857,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'show',
         title: 'Final night show — your call',
-        body: "Check the app calendar first — fireworks are seasonal right now (Believe… in Holiday Magic Nov 13 – Jan 6; Remember… Dreams Come True from Feb 2027, with projections on Main Street, the small world facade, and the Rivers of America). On a show night: Main Street for the castle finale, Galaxy's Edge for the easy exit with a stroller. Ending in DCA? World of Color is your closer. Either way, last night of the trip.",
+        body: "Check the app calendar first — fireworks are seasonal right now (Believe… in Holiday Magic Nov 13 – Jan 6; Remember… Dreams Come True from Feb 19, 2027, with projections on Main Street, the small world facade, and the Rivers of America). On a show night: Main Street for the castle finale, Galaxy's Edge for the easy exit with a stroller. Ending in DCA? World of Color is your closer. Either way, last night of the trip.",
       },
     ],
   },
