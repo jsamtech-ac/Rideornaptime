@@ -578,9 +578,8 @@ export default function HolidaysPage() {
         </div>
         <p className="section-intro" style={{ marginTop: '1.5rem' }}>
           Planning a different month? See the{' '}
-          <Link href="/seasonal">full 2026–2027 seasonal planner</Link>. Dates come from
-          Disney&apos;s official holiday announcement; always confirm showtimes in the Disneyland
-          app.
+          <Link href="/seasonal">full 2027 Disneyland calendar</Link>. Dates come from Disney&apos;s
+          official holiday announcement; always confirm showtimes in the Disneyland app.
         </p>
       </section>
 
