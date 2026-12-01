@@ -2848,16 +2848,26 @@ body {
 }
 
 /* ===== ITINERARY CONFIGURATOR ===== */
+/* Scrolls with the page by default. On phones the panel is taller than half the
+   viewport, so making it sticky hid the plan underneath it. Sticky only where it fits. */
 .configurator-panel {
-  position: sticky;
-  top: calc(72px + var(--space-sm));
-  z-index: 5;
+  position: relative;
   background: var(--white);
   border: 1px solid var(--sand-dark);
   border-radius: var(--radius-lg);
   padding: var(--space-lg);
   box-shadow: var(--shadow-soft);
   margin-bottom: var(--space-xl);
+}
+
+@media (min-width: 1024px) and (min-height: 800px) {
+  .configurator-panel {
+    position: sticky;
+    top: calc(72px + var(--space-sm));
+    z-index: 5;
+    max-height: calc(100vh - 72px - var(--space-xl));
+    overflow-y: auto;
+  }
 }
 
 .configurator-row {
