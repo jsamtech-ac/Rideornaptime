@@ -4481,3 +4481,38 @@ body {
   font-size: 0.9rem;
   color: var(--sun-light);
 }
+
+/* 2027 calendar announcement variant: confetti dots over a sky-to-castle gradient. */
+.home-feature--calendar .home-feature-inner {
+  align-items: flex-start;
+  background:
+    radial-gradient(4px 4px at 24px 18px, var(--sun-light), transparent),
+    radial-gradient(3px 3px at 120px 64px, var(--coral-light), transparent),
+    radial-gradient(4px 4px at 92% 22px, var(--sun-light), transparent),
+    radial-gradient(3px 3px at 78% 78%, var(--mint-light), transparent),
+    radial-gradient(3px 3px at 55% 12px, var(--white), transparent),
+    linear-gradient(125deg, var(--sky-deep) 0%, var(--castle) 75%, var(--coral) 140%);
+}
+
+.home-feature-highlights {
+  list-style: none;
+  margin: var(--space-sm) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.home-feature-highlights li {
+  font-size: 0.88rem;
+  line-height: 1.4;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+}
+
+.home-feature-highlights strong {
+  font-family: var(--font-display);
+  color: var(--sun-light);
+  margin-right: 6px;
+}

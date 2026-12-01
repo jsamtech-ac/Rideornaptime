@@ -5,6 +5,7 @@ import FaqJsonLd from '@/components/FaqJsonLd'
 import ArticleJsonLd from '@/components/ArticleJsonLd'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/ItemListJsonLd'
+import EventsJsonLd from '@/components/EventsJsonLd'
 import TicketsCTA from '@/components/TicketsCTA'
 import EventCTA from '@/components/EventCTA'
 import UpdatedBadge from '@/components/UpdatedBadge'
@@ -123,7 +124,7 @@ export default function SeasonalPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', path: '/' },
-          { name: 'Best Time to Visit', path: '/seasonal' },
+          { name: '2027 Calendar', path: '/seasonal' },
         ]}
       />
       <ArticleJsonLd
@@ -134,9 +135,13 @@ export default function SeasonalPage() {
         dateModified={SEASONAL_LAST_REVIEWED}
       />
       <FaqJsonLd items={faqs} />
+      <EventsJsonLd
+        path="/seasonal"
+        events={EVENTS_2026.filter((e) => DEEP_DIVE_SLUGS.includes(e.slug))}
+      />
       <ItemListJsonLd
         path="/seasonal"
-        name="Disneyland 2026–2027 Seasonal Events"
+        name="Disneyland 2027 Calendar of Events"
         items={[...EVENTS_2026]
           .sort((a, b) => a.start.localeCompare(b.start))
           .map((e) => ({

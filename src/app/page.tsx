@@ -6,14 +6,15 @@ import TicketsCTA from '@/components/TicketsCTA'
 import { SITE_URL } from '@/lib/content'
 
 export const metadata: Metadata = {
-  title: 'Ride or Naptime — The Disneyland Family Guide That Actually Helps',
+  title: 'Disneyland with Kids 2027: Family Guide for Ages 2–8 | Ride or Naptime',
   description:
-    'The no-fluff Disneyland guide for families with kids ages 2–8 — ride ratings, itineraries, Lightning Lane, food, packing, seasons, saving money, and more.',
+    'The no-fluff Disneyland guide for families with kids ages 2–8, updated with the 2027 calendar: event dates, ride ratings by age, itineraries, Lightning Lane, food, and saving money.',
   alternates: { canonical: SITE_URL },
   openGraph: {
     url: SITE_URL,
-    title: 'Ride or Naptime — The Disneyland Family Guide That Actually Helps',
-    description: 'The no-fluff Disneyland guide for families with kids ages 2–8.',
+    title: 'Disneyland with Kids 2027: Family Guide for Ages 2–8 | Ride or Naptime',
+    description:
+      'The no-fluff Disneyland guide for families with kids ages 2–8, now with every confirmed 2027 event date.',
     type: 'website',
     siteName: 'Ride or Naptime',
   },
@@ -27,6 +28,10 @@ const faqs = [
   {
     q: 'How many days at Disneyland with kids is best?',
     a: 'Two days hits the sweet spot — one at Disneyland, one at DCA, with a long midday break on each day. Three days is ideal if you can swing it because you get a flex day to re-ride favorites and catch what you missed.',
+  },
+  {
+    q: 'What is on the Disneyland 2027 calendar?',
+    a: 'Disney released the 2027 Disneyland Resort calendar on Dec 1, 2026. Highlights: Remember… Dreams Come True, the classic World of Color, and a new Muppets show at DCA start Feb 19; Hyperspace Mountain runs Apr 1 – May 23; Magic Happens returns and Bluey and Bingo debut at DCA on May 25; Halloween Time runs Aug 20 – Oct 31; Holidays start Nov 12. Every date, with family verdicts, is on our 2027 calendar page.',
   },
   {
     q: 'What is the best month to go to Disneyland with young kids?',
@@ -53,11 +58,11 @@ const sections = [
   },
   {
     href: '/seasonal',
-    icon: '🌤',
-    title: 'Best Time to Visit',
+    icon: '📅',
+    title: '2027 Calendar & Best Time to Visit',
     summary:
-      'Month-by-month crowd and weather verdict. Which weeks to absolutely avoid, and the low-crowd secret window most families miss.',
-    cta: 'Pick a month →',
+      'Every confirmed 2027 event date with a family verdict, plus the month-by-month crowd and weather read and the low-crowd windows most families miss.',
+    cta: 'See the 2027 calendar →',
   },
   {
     href: '/lightning-lane',
@@ -148,7 +153,7 @@ export default function Home() {
       <header className="hero hero--home">
         <Image src="/hero.jpg" alt="" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-content">
-          <div className="hero-badge">🏰 Updated for 2026 Season</div>
+          <div className="hero-badge">🏰 Updated for the 2027 Season</div>
           <h1>Disneyland with Kids: The Family Guide for Ages 2–8</h1>
           <p className="hero-tagline">
             The Disneyland guide for families who don't have time for{' '}
@@ -162,18 +167,33 @@ export default function Home() {
         </div>
       </header>
 
-      <Link href="/holidays" className="home-feature">
+      <Link href="/seasonal" className="home-feature home-feature--calendar">
         <div className="home-feature-inner">
           <span className="home-feature-emoji" aria-hidden="true">
-            🎄
+            🎉
           </span>
           <div>
-            <div className="home-feature-kicker">New · Holiday season starts Nov 13</div>
-            <div className="home-feature-title">Holidays at Disneyland 2026 with Kids</div>
+            <div className="home-feature-kicker">Just announced · Dec 1, 2026</div>
+            <div className="home-feature-title">The Disneyland 2027 Calendar Is Out</div>
             <p className="home-feature-text">
-              Santa&apos;s new spot, the best (and worst) weeks to go, and a nap-friendly game plan.
+              Disney dropped every 2027 date, and it&apos;s a big year for little kids. We&apos;ve
+              updated the whole site. The highlights:
             </p>
-            <span className="home-feature-cta">Read the holiday guide →</span>
+            <ul className="home-feature-highlights">
+              <li>
+                <strong>Feb 19</strong> World of Color, Remember… and a new Muppets show
+              </li>
+              <li>
+                <strong>Apr 1</strong> Hyperspace Mountain returns (through May 23)
+              </li>
+              <li>
+                <strong>May 25</strong> Magic Happens is back, and Bluey and Bingo come to DCA
+              </li>
+              <li>
+                <strong>Aug 20</strong> Halloween Time · <strong>Nov 12</strong> Holidays
+              </li>
+            </ul>
+            <span className="home-feature-cta">See every 2027 date →</span>
           </div>
         </div>
       </Link>
