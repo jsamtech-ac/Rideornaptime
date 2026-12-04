@@ -15,6 +15,7 @@ const ROUTES = [
   '/hidden-gems',
   '/fireworks',
   '/best-strollers',
+  '/disneyland-naps',
 ]
 
 for (const route of ROUTES) {

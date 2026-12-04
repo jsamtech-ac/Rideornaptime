@@ -129,8 +129,9 @@ export const NAV_GROUPS: NavGroup[] = [
     label: 'Tips & Gear',
     items: [
       { href: '/hidden-gems', label: 'Hidden Gems', icon: '✨' },
-      { href: '/fireworks', label: 'Fireworks', icon: '🎆' },
       { href: '/best-strollers', label: 'Best Strollers', icon: '👶' },
+      { href: '/disneyland-naps', label: 'Naps & Sleep', icon: '😴' },
+      { href: '/fireworks', label: 'Fireworks', icon: '🎆' },
       { href: '/news', label: 'Weekly News', icon: '📰' },
     ],
   },
