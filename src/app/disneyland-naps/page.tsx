@@ -133,7 +133,7 @@ const disneylandSpots = [
   },
   {
     name: 'Main Street Opera House (lap nap)',
-    note: 'Air-conditioned, dark, and quiet. Great Moments with Mr. Lincoln runs from park open to 1:30 PM and Walt Disney – A Magical Life from 2 PM. A kid on your lap often drops off within 10 minutes.',
+    note: 'Air-conditioned, dark, and quiet. Great Moments with Mr. Lincoln runs from park open to 1:30 PM and the Walt Disney animatronic show takes over from 2 PM. A kid on your lap often drops off within 10 minutes.',
   },
   {
     name: 'Disneyland Railroad full loop (lap nap)',
