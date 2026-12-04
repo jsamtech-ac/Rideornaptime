@@ -287,7 +287,9 @@ export default function BestStrollersPage() {
           pod, a snack cart, a shade tent, a diaper bag on wheels, and — on hour 11 — a lifeboat.
           Get this one thing right and the rest of the day gets easier. The{' '}
           <Link href="/itineraries">hour-by-hour Disneyland itineraries</Link> help line up stroller
-          naps with the afternoon meltdown window.
+          naps with the afternoon meltdown window, and our{' '}
+          <Link href="/disneyland-naps">guide to napping at Disneyland</Link> covers the best quiet
+          spots and the nap gear to clip on.
         </p>
         <p>
           Disneyland's rule: <strong>strollers must be 31" wide by 52" long or smaller</strong> (79

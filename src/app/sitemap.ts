@@ -59,6 +59,7 @@ const staticRoutes: StaticRoute[] = [
   { path: '/hidden-gems', file: 'src/app/hidden-gems/page.tsx' },
   { path: '/fireworks', file: 'src/app/fireworks/page.tsx' },
   { path: '/best-strollers', file: 'src/app/best-strollers/page.tsx' },
+  { path: '/disneyland-naps', file: 'src/app/disneyland-naps/page.tsx' },
 ]
 
 function priorityFor(path: string): number {

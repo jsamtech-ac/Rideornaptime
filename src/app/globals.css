@@ -322,6 +322,14 @@ body {
 
 .nav-mobile.open {
   display: block;
+  /* The nav is position: fixed, so a drawer taller than the screen can't be
+     scrolled with the page. Cap it to the viewport and scroll inside it so the
+     last group (Tips & Gear) is reachable on phones. */
+  max-height: calc(100vh - 64px);
+  max-height: calc(100dvh - 64px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .nav-mobile-group {
