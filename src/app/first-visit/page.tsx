@@ -355,9 +355,11 @@ export default function FirstVisitPage() {
           <div className="callout-label">Non-Negotiable</div>
           <p>
             From roughly <strong>12:30–3:30 PM</strong>, leave the park. Go back to your hotel. Nap
-            the toddler, let the big kids swim, eat a snack, lie down. Parents who skip the midday
-            break have a 3 PM meltdown, a 5 PM exit, and miss fireworks. Parents who take it watch
-            fireworks with happy kids at 9:30 PM.
+            the toddler, let the big kids swim, eat a snack, lie down. (Staying too far to walk
+            back? Here&apos;s{' '}
+            <Link href="/disneyland-naps">where toddlers can nap inside the parks</Link>.) Parents
+            who skip the midday break have a 3 PM meltdown, a 5 PM exit, and miss fireworks. Parents
+            who take it watch fireworks with happy kids at 9:30 PM.
           </p>
         </div>
 

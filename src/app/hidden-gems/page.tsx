@@ -236,7 +236,8 @@ export default function HiddenGemsPage() {
             mid-day so you can keep going past their usual bedtime for fireworks. Even kids who've
             "outgrown" strollers at home will use it by hour four at Disneyland. Worth every bit of
             the hassle. Picking one is its own thing — see our{' '}
-            <Link href="/best-strollers">best Disneyland strollers for families</Link>.
+            <Link href="/best-strollers">best Disneyland strollers for families</Link>, plus the
+            quietest <Link href="/disneyland-naps">places to nap at Disneyland</Link>.
           </p>
         </div>
 

@@ -144,6 +144,14 @@ const sections = [
       'Three singles and three doubles that fit Disneyland\'s 31" x 52" rule, fold fast for rides and security, and survive a full park day.',
     cta: 'See the picks →',
   },
+  {
+    href: '/disneyland-naps',
+    icon: '😴',
+    title: 'Disneyland Nap Guide',
+    summary:
+      'Hotel nap or stroller nap, the quietest nap spots in both parks, and the gear that keeps a toddler asleep through parade music.',
+    cta: 'Plan the nap →',
+  },
 ]
 
 export default function Home() {
