@@ -151,7 +151,8 @@ export default function SavingMoneyPage() {
           </p>
           <p>
             Key requirement: walkable distance so you can go back for naps without dealing with
-            parking or shuttles.
+            parking or shuttles. Our <Link href="/disneyland-naps">Disneyland nap guide</Link>{' '}
+            explains when the walk back is worth it.
           </p>
         </div>
 
