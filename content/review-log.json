@@ -167,6 +167,69 @@
         "Doctor Doom: once Disney shares whether it's a meet-and-greet and times, consider a full /characters entry",
         "/holidays still recommends Nov 16–19 as the best window in its FAQ and stat tile; that window has passed. Worth a light seasonal refresh (stat tile/FAQ wording is SEO-sensitive, so left alone)"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "job": "weekly-roundup",
+      "post": "content/news/posts/2026-12-06.mdx",
+      "pagesReviewed": [
+        {
+          "page": "/news/disneyland-news-families-week-of-december-6-2026",
+          "sources": [
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/",
+            "https://disneyexperiences.com/disneyland-press/?p=40987",
+            "https://www.laughingplace.com/disney-parks/disneyland-resort-announces-2027-at-a-glance/",
+            "https://www.nbclosangeles.com/the-scene/disneyland-resort-reveals-its-2027-spectaculars-and-new-socal-resident-deals/3977128/",
+            "https://wdwnt.com/2026/12/bluey-and-bingo-character-experience-to-debut-at-disney-california-adventure/",
+            "https://disneyland.disney.go.com/offers-discounts/southern-california-resident-ticket-2027/",
+            "https://www.disneytouristblog.com/2027-disneyland-southern-california-resident-park-hopper-ticket-deal/",
+            "https://mickeyvisit.com/disneyland-cast-members-authorize-strike-december-4-2026/",
+            "https://blogmickey.com/2026/12/disneyland-resort-hotel-cast-members-vote-overwhelmingly-to-authorize-strike/",
+            "https://wdwnt.com/2026/12/2026-candlelight-processional-celebrity-narrator-at-disneyland/",
+            "https://mickeyvisit.com/disneyland-candlelight-processional-celebrity-narrator-december-5-2026/",
+            "https://mickeyblog.com/2026/12/03/everything-happening-around-disneyland-resort-this-december-2026",
+            "https://wdwnt.com/2026/12/doctor-dooms-doomstadt-throne-installed-at-disneyland/",
+            "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/",
+            "https://disneyparksblog.com/disney-experiences/foodie-guide-to-avengers-doomsday/",
+            "https://disneyparksblog.com/dlr/guide-to-gingerbread-at-disneyland-resort-holiday-season/",
+            "https://www.laughingplace.com/disney-parks/disneyland-2026-candy-cane-distribution-dates/",
+            "https://mickeyvisit.com/disneyland-reveals-closure-end-date-december-4-2026/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://wdwnt.com/2026/12/mark-twain-riverboat-reopening-date-revealed-for-disneyland/",
+            "https://wdwnt.com/2026/12/grizzly-river-run-closing-for-refurbishment-at-disney-california-adventure/",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://blogmickey.com/2026/11/two-fantasyland-dark-rides-closing-for-refurbishment-in-early-january-at-disneyland/"
+          ]
+        },
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-reveals-closure-end-date-december-4-2026/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://wdwnt.com/2026/12/mark-twain-riverboat-reopening-date-revealed-for-disneyland/",
+            "https://wdwnt.com/2026/12/grizzly-river-run-closing-for-refurbishment-at-disney-california-adventure/",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://blogmickey.com/2026/11/two-fantasyland-dark-rides-closing-for-refurbishment-in-early-january-at-disneyland/"
+          ]
+        }
+      ],
+      "changes": [
+        "New roundup for week of December 6, 2026 (lead: Bluey and Bingo character experience at DCA from May 25, 2027, plus 2027 calendar)",
+        "Ticker updated to the new post's five headlines",
+        "/rides: Haunted Mansion closing note now says it closes Jan 11, 2027 for overlay removal (reopening not yet announced)",
+        "/rides: added Mark Twain Riverboat closure Jan 11-14, 2027 (reopens Jan 15)",
+        "/rides: added Grizzly River Run closure from Jan 11, 2027 (reopening not yet announced)"
+      ],
+      "needsAshu": [
+        "Disneyland hotel December perks (free Story Time With Santa at the three hotels, movie nights, crafts) reported by MickeyVisit only; not in the post. Worth adding if you can confirm on Disneyland.com",
+        "Dec 1 early park closure (8 PM) for a flash-flood warning: WDWNT only, left out",
+        "Tomorrowland Skyline Terrace reopening: last week's post said late January 2027; Disney Tourist Blog now lists it as undated (likely spring 2027). Dropped from this week's table; consider correcting the Nov 29 post if Disney confirms",
+        "Bluey and Bingo DCA experience (May 25, 2027, Stage 17): /bluey-at-disneyland and /characters don't mention it yet. Good for the Monday audit or a hand edit (SEO-sensitive page)",
+        "Mark Twain Jan 11-14 closure also affects Fantasmic! finale; Fantasmic schedule for that week unconfirmed",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
+        "Firsthand note worth adding: whether the Doctor Doom meet is workable with young kids once it starts Dec 11"
+      ]
     }
   ]
 }
