@@ -230,6 +230,111 @@
         "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
         "Firsthand note worth adding: whether the Doctor Doom meet is workable with young kids once it starts Dec 11"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "job": "content-audit",
+      "rotation": ["/lightning-lane", "/saving-money", "/holidays", "/seasonal"],
+      "pagesReviewed": [
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://www.wdw-magazine.com/disneyland-refurbishment-schedule/",
+            "https://insidethemagic.net/2026/10/indiana-jones-disney-closure-update-cj1/",
+            "https://www.laughingplace.com/disney-parks/indiana-jones-adventure-reopens-2026/",
+            "https://disneyblog.com/news/disneylands-indiana-jones-adventure-reopens-with-major-capacity-boost/"
+          ]
+        },
+        {
+          "page": "/characters",
+          "dateField": "CHARACTERS_LAST_REVIEWED",
+          "sources": [
+            "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/",
+            "https://www.laughingplace.com/disney-parks/doctor-doom-coming-to-disney-parks/",
+            "https://insidethemagic.net/2026/12/new-marvel-characters-avengers-campus-disneyland-resort-doctor-doom-th1/",
+            "https://themeparkshark.com/2026/11/28/doctor-doom-avengers-campus-disney-parks-2026/",
+            "https://www.disneytouristblog.com/doctor-doom-character-coming-to-three-disney-parks/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/",
+            "https://wdwnt.com/2026/12/bluey-and-bingo-character-experience-to-debut-at-disney-california-adventure/"
+          ]
+        },
+        {
+          "page": "/itineraries",
+          "dateField": "ITINERARIES_LAST_REVIEWED",
+          "sources": [
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://www.wdw-magazine.com/disneyland-refurbishment-schedule/"
+          ]
+        },
+        {
+          "page": "/holidays",
+          "dateField": "HOLIDAYS_LAST_REVIEWED",
+          "sources": [
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://www.wdw-magazine.com/disneyland-refurbishment-schedule/",
+            "https://disneyland.disney.go.com/offers-discounts/2026-fall-room-offer-disneyland/"
+          ]
+        },
+        {
+          "page": "/seasonal",
+          "dateField": "SEASONAL_LAST_REVIEWED",
+          "sources": [
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://www.wdw-magazine.com/disneyland-refurbishment-schedule/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        },
+        {
+          "page": "/lightning-lane",
+          "sources": [
+            "https://disneyland.disney.go.com/faq/lightning-lane-passes/cost/",
+            "https://mickeyvisit.com/disney-tickets-price-increases-announced-october-6-2026/",
+            "https://insidethemagic.net/2026/10/indiana-jones-disney-closure-update-cj1/",
+            "https://www.laughingplace.com/disney-parks/indiana-jones-adventure-reopens-2026/",
+            "https://disneyblog.com/news/disneylands-indiana-jones-adventure-reopens-with-major-capacity-boost/",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mickeyvisit.com/disneyland-ride-closures-refurbishment-calendar-november-30-2026/",
+            "https://www.wdw-magazine.com/disneyland-refurbishment-schedule/"
+          ]
+        },
+        {
+          "page": "/saving-money",
+          "sources": [
+            "https://disneyland.disney.go.com/faq/lightning-lane-passes/cost/",
+            "https://mickeyvisit.com/disney-tickets-price-increases-announced-october-6-2026/",
+            "https://disneyland.disney.go.com/offers-discounts/2026-fall-room-offer-disneyland/"
+          ]
+        }
+      ],
+      "changes": [
+        "/rides: it's a small world note now says the overlay comes out in a short January closure (dates not yet announced)",
+        "/characters: Avengers Campus intro adds Bucky Barnes and Yelena Belova (Heroic Encounters since Nov 27) and says Doctor Doom (Dec 11) is a face-to-face appearance, times TBA",
+        "/characters: Bluey & Bingo entry notes the separate DCA character experience at Stage 17 from May 25, 2027",
+        "/characters: Santa timing tip no longer says 'in November'",
+        "/itineraries: added Haunted Mansion closure warning (from Jan 11, 2027, reopening TBA) to the first Mansion block in each affected plan, plus Mark Twain Riverboat (Jan 11-14) and Grizzly River Run (from Jan 11) warnings",
+        "/holidays: closures list drops past Oct/Nov closures, adds Haunted Mansion Jan 11, Mark Twain Jan 11-14, Grizzly River Run Jan 11 and small world overlay removal; Haunted Mansion Holiday card gives the Jan 11 close date",
+        "/holidays: 'Best week' stat tile and best-week FAQ answer moved off the past Nov 16-19 window to Dec 7-10 (and Dec 14-17), matching the page's own crowd calendar; removed stale mid-November ticket note",
+        "/seasonal: January month card now lists the announced Jan 11 Haunted Mansion, Mark Twain and Grizzly closures",
+        "/lightning-lane: Indiana Jones Adventure no longer listed as closed (reopened Oct 2026) in the ages 6-8 card, matrix call, footnote and Single Rider list; Haunted Mansion matrix call notes the Jan 11 closure",
+        "/saving-money: hotel deal corrected to Disney's terms (3+ night stays through Dec 18, not Sun-Thu); dropped stale 'November 2026 has several' $104 days note"
+      ],
+      "needsAshu": [
+        "/saving-money hotel deal: Disney's fall-offer page couldn't be reloaded today; the correction (3+ nights through Dec 18, book by Dec 15) uses the terms confirmed from that page in the Nov 30 audit and already on /holidays. Quick check on Disneyland.com worth doing",
+        "Lightning Lane Single Pass ($15-30 RSR, ~$25 Rise) and Premier Pass ($300-449) ranges on /lightning-lane: Disney's cost FAQ gives no dollar figures and no outlet confirmed current Disneyland prices. Left as is; spot-check in the app",
+        "/saving-money parking ($40/day garage, Downtown Disney $10/$14 hours), Magic Key prices and military ticket prices: not re-verified this week (Oct 6 coverage says parking and Magic Key unchanged, no figures)",
+        "it's a small world overlay-removal closure dates still unannounced; add to /rides, /holidays and itineraries once Disney posts them",
+        "Haunted Mansion reopening date after the Jan 11 closure unannounced (2026's version lasted 11 days per MickeyVisit). Itinerary warnings say 'from Jan 11' with no end; tighten once Disney posts a date",
+        "Autopia: Disney Tourist Blog says it won't be open by Feb 2, 2027 under the CARB deadline; no Disney closure date yet. Current 'expect a closure' wording kept",
+        "Indiana Jones reopening date still conflicts (Oct 22 on /rides vs Oct 23 per disneyblog.com). Left as is",
+        "Bigger rewrite worth doing: /holidays becomes stale after Jan 6, 2027. Plan a post-season version (or swap the nav label 'Holidays 2026') in early January",
+        "Firsthand note worth adding once Doom starts Dec 11: whether the meet is workable with kids under 5"
+      ]
     }
   ]
 }

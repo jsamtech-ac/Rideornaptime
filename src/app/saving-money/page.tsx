@@ -97,8 +97,8 @@ export default function SavingMoneyPage() {
           </p>
           <p>
             <strong>Pick a $104 day if you can</strong> — the cheapest tier shows up on select
-            weekdays (November 2026 has several). Lightning Lane Multi Pass is about $35/person
-            bought in advance, $38+ day-of.
+            weekdays; check Disney's ticket calendar for your dates. Lightning Lane Multi Pass is
+            about $35/person bought in advance, $38+ day-of.
           </p>
           <p>
             <strong>Magic Key</strong> (annual pass) prices held steady: Inspire $1,899, Believe
@@ -108,7 +108,7 @@ export default function SavingMoneyPage() {
           <p>
             <strong>Deals running now</strong> (check dates before you book): Costco&apos;s 2-Day
             Park Hopper bundle with Lightning Lane Multi Pass and a dining card ($329.99, valid
-            through Dec 18, 2026); up to 20% off Disneyland Resort hotels Sunday–Thursday through
+            through Dec 18, 2026); up to 20% off Disneyland Resort hotel stays of 3+ nights through
             Dec 18 (book by Dec 15); and military tickets at $104 adult / $98 child.
           </p>
         </div>

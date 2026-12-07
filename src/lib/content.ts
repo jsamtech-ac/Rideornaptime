@@ -165,7 +165,8 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: 'Any height',
     heightInches: null,
-    closing: 'Holiday overlay (400,000 lights) through early January 2027',
+    closing:
+      'Holiday overlay (400,000 lights) through early January 2027, then a short January closure to remove it (dates not yet announced)',
     age2: 'must-do',
     age4: 'must-do',
     age6: 'must-do',
@@ -1246,10 +1247,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-06'
-export const SEASONAL_LAST_REVIEWED = '2026-12-01'
+export const RIDES_LAST_REVIEWED = '2026-12-07'
+export const SEASONAL_LAST_REVIEWED = '2026-12-07'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-12-01'
+export const HOLIDAYS_LAST_REVIEWED = '2026-12-07'
 
 export const PRIVACY_LAST_REVIEWED = '2026-04-22'
 
@@ -1464,7 +1465,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'lunar-new-year', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion and it's a small world each close for a stretch in January to remove their holiday overlays (2027 dates not yet announced), and Snow White and Pinocchio are closed Jan 4 – 7.",
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion closes Jan 11 to remove its holiday overlay (reopening not yet announced) and it's a small world closes for a stretch later in January (dates not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, and Grizzly River Run at DCA from Jan 11.",
   },
   {
     month: 'February',

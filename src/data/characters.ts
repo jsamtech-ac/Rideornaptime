@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-12-01'
+export const CHARACTERS_LAST_REVIEWED = '2026-12-07'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -109,7 +109,7 @@ export const DCA_LAND_INTROS: Record<string, string> = {
   'San Fransokyo Square':
     'Baymax and Hiro greet outside the Hamada Bot Shop — one of the friendliest big-character meets for little kids. Check the app for times.',
   'Avengers Campus':
-    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ. Disney says Doctor Doom drops in starting Dec 11 (format and times not announced yet; a big armored villain is a pass for most 2–4 year olds). Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
+    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ, and Bucky Barnes and Yelena Belova joined the Heroic Encounters lineup on Nov 27. Doctor Doom arrives Dec 11 for a limited time; Disney says guests may come face-to-face with him, but hasn't shared times (a big armored villain is a pass for most 2–4 year olds). Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
   'Pixar Pier':
     'The roam-heaviest area in the resort. Buzz, Joy & Sadness, Incredibles, and the Toy Story crew all rotate here.',
   'Paradise Gardens':
@@ -621,7 +621,7 @@ export const characters: Character[] = [
     kidAppeal: { age2: 'must-meet', age4: 'must-meet', age6: 'great', age8: 'maybe' },
     expectedLine: 'medium',
     notes:
-      "Not a classic photo line — it's a short live show plus a dance party and activity area with Bluey and Bingo. A top pick for 2–5 year olds. Check the app for showtimes, and remember it's dark Tuesdays and Wednesdays.",
+      "Not a classic photo line — it's a short live show plus a dance party and activity area with Bluey and Bingo. A top pick for 2–5 year olds. Check the app for showtimes, and remember it's dark Tuesdays and Wednesdays. Coming May 25, 2027: a separate Bluey and Bingo character experience at DCA, inside Stage 17 in Hollywood Land (format and times not announced yet).",
   },
 
   // ─── FROZEN (DCA) ─────────────────────────────────────────────────────────
@@ -1291,6 +1291,6 @@ export const characters: Character[] = [
     kidAppeal: { age2: 'great', age4: 'must-meet', age6: 'must-meet', age8: 'great' },
     expectedLine: 'long',
     notes:
-      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Go on a weekday morning in November for the best wait.',
+      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Go on a weekday morning before school breaks start (by Dec 17) for the best wait.',
   },
 ]

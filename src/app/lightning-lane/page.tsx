@@ -143,7 +143,7 @@ function verdictCell(v: Verdict) {
 
 const bookItCall: Record<string, string> = {
   "Mickey & Minnie's Runaway Railway": 'Rope drop it, or book',
-  'Haunted Mansion': 'Book midday',
+  'Haunted Mansion': 'Book midday (closed from Jan 11, 2027)',
   'Big Thunder Mountain Railroad': 'Book — Rider Switch for shorter kids',
   'Space Mountain': 'Book — Rider Switch for non-riders',
   "Tiana's Bayou Adventure": 'Book — Rider Switch if under 40"',
@@ -151,7 +151,7 @@ const bookItCall: Record<string, string> = {
   "It's a Small World": 'Book for a hot afternoon',
   "Roger Rabbit's Car Toon Spin": 'Book if standby > 25 min',
   'Matterhorn Bobsleds': 'Book — or free Single Rider',
-  'Indiana Jones Adventure': 'Closed — return TBD',
+  'Indiana Jones Adventure': 'Book for 8+ thrill fans — Rider Switch the rest',
   Autopia: 'Skip — bad payoff',
 }
 
@@ -260,10 +260,10 @@ export default function LightningLanePage() {
           </div>
           <p>
             Big Thunder, Space Mountain, Matterhorn, Tiana's, Star Tours — all unlocked (Indiana
-            Jones is closed for refurbishment, return TBD). Multi Pass is a must. Add a Single Pass
-            for <strong>Radiator Springs Racers</strong> if you're at DCA on a weekend or arriving
-            after 9 AM. Rope drop Toontown (Runaway Railway) or Frontierland (Big Thunder) depending
-            on your kid's bravery.
+            Jones reopened Oct 2026, but it's 46" and intense). Multi Pass is a must. Add a Single
+            Pass for <strong>Radiator Springs Racers</strong> if you're at DCA on a weekend or
+            arriving after 9 AM. Rope drop Toontown (Runaway Railway) or Frontierland (Big Thunder)
+            depending on your kid's bravery.
           </p>
         </div>
       </section>
@@ -590,8 +590,8 @@ export default function LightningLanePage() {
         <p className="footnote">
           <strong>Not on Lightning Lane at all:</strong> Peter Pan's Flight, Pirates of the
           Caribbean, Jungle Cruise, Finding Nemo Submarine Voyage, and the Fantasyland classics —
-          rope drop or standby only. Indiana Jones Adventure is on Multi Pass but closed for
-          refurbishment (return TBD). Full age-by-age calls on rides are in the{' '}
+          rope drop or standby only. Indiana Jones Adventure is back on Multi Pass after its fall
+          2026 refurbishment. Full age-by-age calls on rides are in the{' '}
           <Link href="/rides">rides guide</Link>.
         </p>
       </section>
@@ -841,9 +841,8 @@ export default function LightningLanePage() {
           <p>
             Free. You get split from your party and slotted into odd single seats. Available at:
             <strong> Matterhorn Bobsleds</strong> (DL), <strong>Radiator Springs Racers</strong>
-            (DCA), Indiana Jones Adventure (DL, once it reopens), and sometimes Incredicoaster,
-            Grizzly River Run, and Web Slingers (DCA). Ask a cast member if it's open that day — it
-            comes and goes.
+            (DCA), Indiana Jones Adventure (DL), and sometimes Incredicoaster, Grizzly River Run,
+            and Web Slingers (DCA). Ask a cast member if it's open that day — it comes and goes.
           </p>
           <p>
             <strong>Parent hack:</strong> while one parent takes the toddler on Dumbo (20-minute

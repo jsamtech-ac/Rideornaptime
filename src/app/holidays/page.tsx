@@ -74,13 +74,13 @@ const disneyland: HolidayItem[] = [
   {
     title: "it's a small world Holiday",
     fit: { label: 'Perfect for ages 2+' },
-    body: 'The ride gets holiday lights, a new soundtrack mash-up of "Jingle Bells" and "Deck the Halls," and a glowing facade at night. It\'s on Lightning Lane Multi Pass — worth booking because holiday lines run long. Closed Oct 30 – Nov 12 while the overlay goes in, back Nov 13.',
+    body: 'The ride gets holiday lights, a new soundtrack mash-up of "Jingle Bells" and "Deck the Halls," and a glowing facade at night. It\'s on Lightning Lane Multi Pass — worth booking because holiday lines run long. Runs through early January; the ride then closes briefly to remove the overlay (dates not yet announced).',
   },
   {
     title: 'Haunted Mansion Holiday',
     fit: { label: 'Brave 4+, most 6+', tone: 'caution' },
     accent: 'gold',
-    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through early January, then the ride closes for a stretch to remove the overlay (2027 dates not yet announced).",
+    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through Jan 10, then the ride closes Jan 11, 2027 to remove the overlay (reopening date not yet announced).",
   },
   {
     title: '"A Christmas Fantasy" parade',
@@ -97,7 +97,7 @@ const disneyland: HolidayItem[] = [
   {
     title: 'Santa at the Toontown Trolley Barn',
     fit: { label: 'Ages 2–8' },
-    body: 'New location for 2026, Nov 13 – Dec 24. Go on a weekday morning in November for the shortest wait, and pair it with Runaway Railway next door.',
+    body: 'New location for 2026, Nov 13 – Dec 24. Go on a weekday morning before school breaks start (by Dec 17) for the shortest wait, and pair it with Runaway Railway next door.',
   },
   {
     title: 'Sleeping Beauty Castle & Main Street decor',
@@ -236,10 +236,11 @@ const sampleDay = [
 ]
 
 const closures = [
-  "it's a small world — closed Oct 30 – Nov 12 for the holiday overlay (reopens Nov 13).",
-  "Redwood Creek Challenge Trail — closed Nov 1 – 12 (reopens Nov 13 as Santa's DCA spot).",
-  'Haunted Mansion — closes for a stretch in January after Holiday comes down (2027 dates not yet announced).',
   "Snow White's Enchanted Wish and Pinocchio's Daring Journey — closed Jan 4 – 7, 2027 (reopen Jan 8).",
+  'Haunted Mansion — closes Jan 11, 2027 to remove the Holiday overlay (reopening date not yet announced).',
+  'Mark Twain Riverboat — closed Jan 11 – 14, 2027 (reopens Jan 15).',
+  'Grizzly River Run (DCA) — closes Jan 11, 2027 for refurbishment (reopening date not yet announced).',
+  "it's a small world — closes for a stretch after the holiday overlay ends to remove it (dates not yet announced).",
   'Autopia — gas cars must be retired by Feb 1, 2027; expect a closure for the electric switch.',
 ]
 
@@ -254,7 +255,7 @@ const faqs = [
   },
   {
     q: 'What is the best week to visit Disneyland for the holidays with kids?',
-    a: 'Nov 16–19, 2026 (the Monday–Thursday after opening weekend) is the sweet spot — full decor, Santa is out, and crowds are lighter before Thanksgiving week. Nov 30 – Dec 3 and Dec 7–10 are strong runners-up. Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
+    a: 'With the season under way, Dec 7–10 is the best window left — full decor, Santa is out, and schools are still in session. Dec 14–17 is the last good stretch before winter break. (Next year, the weekdays before Thanksgiving week are the sweet spot.) Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
   },
   {
     q: 'Is Haunted Mansion Holiday scary for toddlers?',
@@ -336,8 +337,8 @@ export default function HolidaysPage() {
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Best week</div>
-          <div className="holiday-stat-value">Nov 16–19</div>
-          <div className="holiday-stat-note">Mon–Thu, pre-Thanksgiving</div>
+          <div className="holiday-stat-value">Dec 7–10</div>
+          <div className="holiday-stat-note">Mon–Thu, before school breaks</div>
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Avoid</div>
@@ -527,10 +528,9 @@ export default function HolidaysPage() {
             </div>
           </div>
           <p>
-            1-day tickets are date-based, from $104 to $224. Mid-November weekdays include some of
-            the cheapest dates of the season; the week before Christmas sits in the top tiers. Kids
-            under 3 are free. Lightning Lane Multi Pass is about $35/person bought in advance.
-            Details on our <Link href="/saving-money">saving money</Link> page.
+            1-day tickets are date-based, from $104 to $224. The week before Christmas sits in the
+            top tiers. Kids under 3 are free. Lightning Lane Multi Pass is about $35/person bought
+            in advance. Details on our <Link href="/saving-money">saving money</Link> page.
           </p>
         </div>
 
