@@ -1,42 +1,42 @@
 {
-  "weekOf": "2026-12-06",
-  "lastUpdated": "2026-12-06T12:54:23Z",
+  "weekOf": "2026-12-13",
+  "lastUpdated": "2026-12-13T12:53:23Z",
   "ticker": [
     {
       "id": "1",
-      "headline": "Bluey and Bingo meet guests at Disney California Adventure starting May 25, 2027",
-      "tag": "🐶 New Meet",
-      "link": "/news/disneyland-news-families-week-of-december-6-2026",
+      "headline": "Disneyland Railroad closes January 18, 2027, with no reopening date yet",
+      "tag": "🚂 Ride Status",
+      "link": "/news/disneyland-news-families-week-of-december-13-2026",
       "priority": 1
     },
     {
       "id": "2",
-      "headline": "Remember… Dreams Come True and classic World of Color return February 19, 2027",
-      "tag": "🎆 2027",
-      "link": "/news/disneyland-news-families-week-of-december-6-2026",
+      "headline": "Haunted Mansion closes January 11 and reopens January 22, 2027",
+      "tag": "👻 Reopening",
+      "link": "/news/disneyland-news-families-week-of-december-13-2026",
       "priority": 2
     },
     {
       "id": "3",
-      "headline": "SoCal residents: 3-day Park Hopper for $249, valid January 4 to May 27, 2027",
-      "tag": "💰 Deal",
-      "link": "/news/disneyland-news-families-week-of-december-6-2026",
+      "headline": "Doctor Doom's evening takeover of Avengers Campus started December 11",
+      "tag": "🦸 Now Open",
+      "link": "/news/disneyland-news-families-week-of-december-13-2026",
       "priority": 3
     },
     {
       "id": "4",
-      "headline": "Haunted Mansion, Mark Twain and Grizzly River Run close January 11, 2027",
-      "tag": "🎢 Ride Status",
-      "link": "/news/disneyland-news-families-week-of-december-6-2026",
+      "headline": "Sailing Ship Columbia closed January 18 to 21, back January 22",
+      "tag": "⛵ Ride Status",
+      "link": "/news/disneyland-news-families-week-of-december-13-2026",
       "priority": 4
     },
     {
       "id": "5",
-      "headline": "Doctor Doom arrives at Avengers Campus on Friday, December 11",
-      "tag": "🦸 Dec 11",
-      "link": "/news/disneyland-news-families-week-of-december-6-2026",
+      "headline": "Holidays at the Disneyland Resort ends January 6, 2027",
+      "tag": "🎄 Holidays",
+      "link": "/news/disneyland-news-families-week-of-december-13-2026",
       "priority": 5
     }
   ],
-  "currentPostSlug": "disneyland-news-families-week-of-december-6-2026"
+  "currentPostSlug": "disneyland-news-families-week-of-december-13-2026"
 }
