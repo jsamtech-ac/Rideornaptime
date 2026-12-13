@@ -335,6 +335,68 @@
         "Bigger rewrite worth doing: /holidays becomes stale after Jan 6, 2027. Plan a post-season version (or swap the nav label 'Holidays 2026') in early January",
         "Firsthand note worth adding once Doom starts Dec 11: whether the meet is workable with kids under 5"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "job": "weekly-roundup",
+      "post": "content/news/posts/2026-12-13.mdx",
+      "pagesReviewed": [
+        {
+          "page": "/news/disneyland-news-families-week-of-december-13-2026",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/",
+            "https://mickeyvisit.com/disney-ride-closures-january-december-11-2026/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://wdwnt.com/2026/12/disneyland-railroad-and-sailing-ship-columbia-closing-for-refurbishment-in-january-2027/",
+            "https://themeparkshark.com/2026/12/13/sailing-ship-columbia-refurbishment-january-2027/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://mouseplanet.com/disneyland-resort-update-for-december-7-2026/53640/",
+            "https://insidethemagic.net/2026/12/doctor-doom-taking-over-disneyland-resortss-avengers-campus-cj1/",
+            "https://www.disneytouristblog.com/haazareth-witches-doctor-doom-fight-fantastic-four-avengers-for-control-of-campus-in-new-entertainment/",
+            "https://disneytouristblog.com/new-doctor-doom-throne-popcorn-bucket-highlights-food-coming-to-disney-parks-for-avengers-doomsday/",
+            "https://blogmickey.com/2026/11/where-to-find-the-doctor-doom-doomstadt-throne-popcorn-bucket/",
+            "https://disneyblog.com/news/doctor-doom-popcorn-bucket-arrives-at-select-disney-locations/",
+            "https://insidethemagic.net/2026/12/disneyland-hotel-workers-authorize-strike-as-disney-calls-it-part-of-the-negotiation-process-rl1/",
+            "https://www.unitehere11.org/strike-vote-at-disneyland/",
+            "https://deeparrival.com/news/disneyland-resort-cast-member-strike-vote-december-9-2026/",
+            "https://disneyparksblog.com/dlr/disneyland-popcorn-buckets-sippers-novelties/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/",
+            "https://disneyland.disney.go.com/offers-discounts/southern-california-resident-ticket-2027/",
+            "https://www.laughingplace.com/disney-parks/disneyland-2026-candy-cane-distribution-dates/"
+          ]
+        },
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/",
+            "https://mickeyvisit.com/disney-ride-closures-january-december-11-2026/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://wdwnt.com/2026/12/disneyland-railroad-and-sailing-ship-columbia-closing-for-refurbishment-in-january-2027/",
+            "https://themeparkshark.com/2026/12/13/sailing-ship-columbia-refurbishment-january-2027/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/"
+          ]
+        }
+      ],
+      "changes": [
+        "New roundup for week of December 13, 2026 (lead: Disneyland Railroad closes Jan 18, 2027 with no reopening date; Haunted Mansion and Columbia reopen Jan 22)",
+        "Ticker updated to the new post's five headlines",
+        "/rides: Haunted Mansion closing note now gives Jan 11-21, 2027 closure and Jan 22 reopening",
+        "/rides: added Sailing Ship Columbia closure Jan 18-21, 2027 (reopens Jan 22)",
+        "/rides: added Disneyland Railroad closure from Jan 18, 2027 (reopening not yet announced)"
+      ],
+      "needsAshu": [
+        "/itineraries lean on the Disneyland Railroad as a toddler rest and shortcut; plans for Jan 18, 2027 onward need a closure warning (Monday audit or hand edit). Same for Columbia Jan 18-21 and the Haunted Mansion Jan 22 reopening, which replaces the open-ended 'from Jan 11' warnings",
+        "Bluey's Best Day Ever! reportedly closed Tuesdays and Wednesdays in January 2027 and Pixie Hollow Tinker Bell meet closed Tuesdays and Thursdays (Mickey Visit only). Left out; check the Disneyland calendar",
+        "Lamplight Lounge (DCA) reportedly closes Jan 4, 2027, Boardwalk Dining back Jan 18 and full restaurant Jan 30 (Mickey Visit only). Left out",
+        "Candy Palace candy cane dates after Dec 16 conflict (Laughing Place: Dec 21, 23, 25; MousePlanet: Dec 22, 24, 25). Post only lists Dec 14 and 16 and says to check the app",
+        "Tomorrowland Skyline Terrace reopening still conflicts (MousePlanet: late January 2027; Disney Tourist Blog: TBD, likely spring). Not in the post",
+        "Star Tours 40th anniversary Jan 9, 2027 and Super Bowl Cavalcade Feb 15 (MousePlanet only). Left out",
+        "Doctor Doom bucket price and release date at DCA unannounced; Doom showtimes and end date unannounced",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
+        "Firsthand note worth adding: is the Doom evening takeover workable with kids under 5, and how bad is Avengers Campus the week Doomsday opens"
+      ]
     }
   ]
 }

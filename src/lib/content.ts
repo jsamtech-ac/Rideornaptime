@@ -492,6 +492,7 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: 'Any height',
     heightInches: null,
+    closing: 'Closed Jan 18 – 21, 2027 for refurbishment (reopens Jan 22)',
     age2: 'maybe',
     age4: 'maybe',
     age6: 'maybe',
@@ -556,6 +557,7 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: 'Any height',
     heightInches: null,
+    closing: 'Closes Jan 18, 2027 for refurbishment (reopening date not yet announced)',
     age2: 'must-do',
     age4: 'must-do',
     age6: 'maybe',
@@ -652,7 +654,7 @@ export const RIDES: Ride[] = [
     height: 'Any height',
     heightInches: null,
     closing:
-      'Holiday overlay through early January; closes Jan 11, 2027 to remove it (reopening date not yet announced)',
+      'Holiday overlay through Jan 10, 2027; closed Jan 11 – 21, 2027 to remove it (reopens Jan 22)',
     age2: 'skip',
     age4: 'maybe',
     age6: 'must-do',
@@ -1247,7 +1249,7 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-07'
+export const RIDES_LAST_REVIEWED = '2026-12-13'
 export const SEASONAL_LAST_REVIEWED = '2026-12-07'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
 export const HOLIDAYS_LAST_REVIEWED = '2026-12-07'
