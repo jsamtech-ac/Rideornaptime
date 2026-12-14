@@ -80,7 +80,7 @@ const disneyland: HolidayItem[] = [
     title: 'Haunted Mansion Holiday',
     fit: { label: 'Brave 4+, most 6+', tone: 'caution' },
     accent: 'gold',
-    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through Jan 10, then the ride closes Jan 11, 2027 to remove the overlay (reopening date not yet announced).",
+    body: "Jack Skellington's Christmas takeover — sillier and more colorful than the regular Mansion, but the Oogie Boogie scene still spooks some preschoolers. Runs through Jan 10, then the ride closes Jan 11 – 21, 2027 to remove the overlay (regular Mansion back Jan 22).",
   },
   {
     title: '"A Christmas Fantasy" parade',
@@ -237,9 +237,11 @@ const sampleDay = [
 
 const closures = [
   "Snow White's Enchanted Wish and Pinocchio's Daring Journey — closed Jan 4 – 7, 2027 (reopen Jan 8).",
-  'Haunted Mansion — closes Jan 11, 2027 to remove the Holiday overlay (reopening date not yet announced).',
+  'Haunted Mansion — closed Jan 11 – 21, 2027 to remove the Holiday overlay (reopens Jan 22).',
   'Mark Twain Riverboat — closed Jan 11 – 14, 2027 (reopens Jan 15).',
   'Grizzly River Run (DCA) — closes Jan 11, 2027 for refurbishment (reopening date not yet announced).',
+  'Sailing Ship Columbia — closed Jan 18 – 21, 2027 (reopens Jan 22).',
+  'Disneyland Railroad — closes Jan 18, 2027 for refurbishment (reopening date not yet announced).',
   "it's a small world — closes for a stretch after the holiday overlay ends to remove it (dates not yet announced).",
   'Autopia — gas cars must be retired by Feb 1, 2027; expect a closure for the electric switch.',
 ]
@@ -255,7 +257,7 @@ const faqs = [
   },
   {
     q: 'What is the best week to visit Disneyland for the holidays with kids?',
-    a: 'With the season under way, Dec 7–10 is the best window left — full decor, Santa is out, and schools are still in session. Dec 14–17 is the last good stretch before winter break. (Next year, the weekdays before Thanksgiving week are the sweet spot.) Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
+    a: 'With the season under way, Dec 14–17 is the best window left — full decor, Santa is out, and most schools are still in session, though crowds start climbing. After that, winter break crowds arrive. (Next year, the weekdays before Thanksgiving week are the sweet spot.) Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
   },
   {
     q: 'Is Haunted Mansion Holiday scary for toddlers?',
@@ -337,8 +339,8 @@ export default function HolidaysPage() {
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Best week</div>
-          <div className="holiday-stat-value">Dec 7–10</div>
-          <div className="holiday-stat-note">Mon–Thu, before school breaks</div>
+          <div className="holiday-stat-value">Dec 14–17</div>
+          <div className="holiday-stat-note">Mon–Thu, last stretch before winter break</div>
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Avoid</div>
@@ -543,7 +545,7 @@ export default function HolidaysPage() {
           </div>
           <p>
             Disneyland Resort hotels are up to 20% off select stays of 3+ nights through Dec 18,
-            2026 (book by Dec 15) — a nice fit for the Dec 7–10 window. Staying close makes the nap
+            2026 (book by Dec 15) — a nice fit for the Dec 14–17 window. Staying close makes the nap
             break easy.
           </p>
         </div>

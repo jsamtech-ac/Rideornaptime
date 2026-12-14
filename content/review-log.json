@@ -397,6 +397,112 @@
         "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
         "Firsthand note worth adding: is the Doom evening takeover workable with kids under 5, and how bad is Avengers Campus the week Doomsday opens"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "job": "content-audit",
+      "rotation": ["/food", "/packing-list", "/holidays", "/seasonal"],
+      "pagesReviewed": [
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://chipandco.com/disneyland-railroad-sailing-ship-columbia-664461",
+            "https://piratesandprincesses.net/disneyland-railroad-and-sailing-ship-columbia-close-jan-18-2027/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/"
+          ]
+        },
+        {
+          "page": "/characters",
+          "dateField": "CHARACTERS_LAST_REVIEWED",
+          "sources": [
+            "https://insidethemagic.net/2026/12/doctor-doom-taking-over-disneyland-resortss-avengers-campus-cj1/",
+            "https://www.disneytouristblog.com/haazareth-witches-doctor-doom-fight-fantastic-four-avengers-for-control-of-campus-in-new-entertainment/",
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/"
+          ]
+        },
+        {
+          "page": "/itineraries",
+          "dateField": "ITINERARIES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://chipandco.com/disneyland-railroad-sailing-ship-columbia-664461",
+            "https://piratesandprincesses.net/disneyland-railroad-and-sailing-ship-columbia-close-jan-18-2027/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/"
+          ]
+        },
+        {
+          "page": "/holidays",
+          "dateField": "HOLIDAYS_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://chipandco.com/disneyland-railroad-sailing-ship-columbia-664461",
+            "https://piratesandprincesses.net/disneyland-railroad-and-sailing-ship-columbia-close-jan-18-2027/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/"
+          ]
+        },
+        {
+          "page": "/seasonal",
+          "dateField": "SEASONAL_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://chipandco.com/disneyland-railroad-sailing-ship-columbia-664461",
+            "https://piratesandprincesses.net/disneyland-railroad-and-sailing-ship-columbia-close-jan-18-2027/",
+            "https://insidethemagic.net/2026/12/disneyland-updates-calendar-with-january-22-reopening-for-two-classic-attractions-sb1/",
+            "https://mickeyvisit.com/disneyland-ride-closure-end-dates-refurbishment-december-11-2026/",
+            "https://chipandco.com/lamplight-lounge-to-close-for-refurbishment-at-disney-california-adventure-in-january-2027-665019"
+          ]
+        },
+        {
+          "page": "/food",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://chipandco.com/lamplight-lounge-to-close-for-refurbishment-at-disney-california-adventure-in-january-2027-665019",
+            "https://mickeyvisit.com/new-disneyland-restaurants-december-3-2026/",
+            "https://wdwnt.com/2026/12/three-new-restaurants-opening-in-2027-in-downtown-disney-district-at-disneyland-resort/",
+            "https://allears.net/2026/12/01/opening-timelines-confirmed-for-3-new-disneyland-restaurants/",
+            "https://piratesandprincesses.net/downtown-disney-adds-a-steakhouse-barbecue-and-boba-spot-in-2027/",
+            "https://disneyland.disney.go.com/faq/dining/outside-food-in-park/"
+          ]
+        },
+        {
+          "page": "/packing-list",
+          "sources": [
+            "https://disneyland.disney.go.com/faq/dining/outside-food-in-park/",
+            "https://disneyland.disney.go.com/park-rules/"
+          ]
+        }
+      ],
+      "changes": [
+        "/rides: re-checked January closures against Dec 14 sources; no changes needed (date stamped)",
+        "/characters: Doctor Doom entry now describes the evening Avengers Campus showdown that started Dec 11 (showtimes and end date not published)",
+        "/itineraries: 17 Haunted Mansion warnings now say closed Jan 11-21, 2027, back Jan 22 (were open-ended 'from Jan 11'). No itinerary block relies on the Disneyland Railroad or Columbia, so no Jan 18 warnings needed",
+        "/holidays: Haunted Mansion Holiday card and closures list give Jan 11-21 closure (back Jan 22); closures list adds Sailing Ship Columbia Jan 18-21 and Disneyland Railroad from Jan 18 (no reopening date)",
+        "/holidays: 'Best week' stat tile, best-week FAQ answer and hotel tip moved from the past Dec 7-10 window to Dec 14-17",
+        "/seasonal: January card gives Haunted Mansion Jan 11-21, adds Columbia Jan 18-21, Railroad from Jan 18 and Lamplight Lounge Jan 4-29; Holidays event note drops the past small world Oct 30-Nov 12 closure and swaps a banned word in its opener",
+        "/food: Lamplight Lounge notes the Jan 4-29, 2027 refurbishment (Boardwalk Dining back Jan 18, full restaurant Jan 30)",
+        "/food: Downtown Disney callout no longer presents Pearl's Roadside as open; it and Bopo Go! open sometime in 2027 per Disney (no dates)",
+        "/food: beignet seasonal-flavor line no longer refers to past Oct 31/Nov 13 dates",
+        "/packing-list: outside food, glass, alcohol and cooler rules re-checked against Disney's park rules; no changes"
+      ],
+      "needsAshu": [
+        "Plaza Inn character breakfast (/food, /characters): paused Aug 17 with a 'late September' return; Disney's page still lists it but no source confirms it's back. Quick check on Disneyland.com",
+        "Beignet prices (~$6 for 3, $10 for 6) on /food not re-verified",
+        "it's a small world overlay-removal dates still unannounced; Disneyland Railroad reopening date unannounced; Autopia electric-car closure dates unannounced",
+        "Candy Palace candy cane dates after Dec 16 still conflict (MousePlanet Dec 14: Dec 22, 24, 25; Laughing Place: Dec 21, 23, 25). Not on any page",
+        "Tomorrowland Skyline Terrace reopening ('late January 2027') is MousePlanet only; not on any page",
+        "Sailing Ship Columbia now reportedly runs daily since Dec 10 (Chip and Company, Pirates & Princesses); /rides still says weekends and peak periods. Left as is since it may be seasonal; worth a look",
+        "/holidays hotel tip points at a deal you must book by Dec 15; it goes stale after tomorrow. Bigger rewrite still due: post-season /holidays version (or nav label swap) in early January",
+        "Firsthand note worth adding: is the Doom evening takeover workable with kids under 5"
+      ]
     }
   ]
 }

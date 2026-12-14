@@ -63,7 +63,7 @@ function stub(
  * Lightning Lane rules, even if nothing changed. Editing this file also moves the "Plan checked"
  * badge, which reads the file's last commit date.
  */
-export const ITINERARIES_LAST_REVIEWED = '2026-12-07'
+export const ITINERARIES_LAST_REVIEWED = '2026-12-14'
 
 export const dayTemplates: DayTemplate[] = [
   // ===== Disneyland (15) — populated in Session 2A =====
@@ -163,7 +163,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Lightning Lane: Haunted Mansion (for 3:30 PM)',
-        body: "Set this one up before you leave the park so it's ready when you come back. Haunted Mansion is the New Orleans Square headliner to book for an after-nap return window (Pirates, reopened June 2026, is the walk-right-on alternative next door). Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
+        body: "Set this one up before you leave the park so it's ready when you come back. Haunted Mansion is the New Orleans Square headliner to book for an after-nap return window (Pirates, reopened June 2026, is the walk-right-on alternative next door). Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.",
         llRideId: 'haunted-mansion',
       },
       {
@@ -323,7 +323,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Haunted Mansion from bed (for 3:45)',
-        body: 'Tap from the hotel room. Haunted Mansion fits a 3:45 return window for a clean post-nap re-entry. Pirates is not on Lightning Lane, so this is the New Orleans Square booking. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'Tap from the hotel room. Haunted Mansion fits a 3:45 return window for a clean post-nap re-entry. Pirates is not on Lightning Lane, so this is the New Orleans Square booking. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
@@ -456,7 +456,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Lightning Lane: Haunted Mansion (for 4:15)',
-        body: 'From the hotel. Haunted Mansion standby crawls in the afternoon — booking for 4:15 lines up with your post-nap return and puts you in New Orleans Square right before dinner. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'From the hotel. Haunted Mansion standby crawls in the afternoon — booking for 4:15 lines up with your post-nap return and puts you in New Orleans Square right before dinner. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
@@ -590,7 +590,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Big Thunder one more time (for 4:00)',
-        body: 'If you have a tall-enough kid, Big Thunder is the right last-afternoon LL. Otherwise Haunted Mansion. Set it for 4:00 to land after any afternoon parade and before dinner. From Jan 11, 2027, Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick a different Multi Pass ride.',
+        body: 'If you have a tall-enough kid, Big Thunder is the right last-afternoon LL. Otherwise Haunted Mansion. Set it for 4:00 to land after any afternoon parade and before dinner. Jan 11 – 21, 2027, Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick a different Multi Pass ride on those dates.',
         llRideId: 'big-thunder-mountain-railroad',
       },
       {
@@ -732,7 +732,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Lightning Lane: Haunted Mansion',
-        body: 'Book Haunted Mansion for 2:30. NOLA Square is the natural after-lunch direction; this lands before the mid-afternoon slump. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'Book Haunted Mansion for 2:30. NOLA Square is the natural after-lunch direction; this lands before the mid-afternoon slump. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
@@ -893,7 +893,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Lightning Lane: Haunted Mansion',
-        body: 'For 2:30. NOLA Square is the natural direction out of lunch; Haunted Mansion lines up cleanly with the after-lunch return. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'For 2:30. NOLA Square is the natural direction out of lunch; Haunted Mansion lines up cleanly with the after-lunch return. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
@@ -1230,7 +1230,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Last LL: Haunted Mansion or Tiana's",
-        body: "For 5:30 PM. Haunted Mansion if you skipped it; Tiana's for the final headliner. Either is a strong last LL spot. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
+        body: "For 5:30 PM. Haunted Mansion if you skipped it; Tiana's for the final headliner. Either is a strong last LL spot. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.",
         llRideId: 'haunted-mansion',
       },
       {
@@ -1391,7 +1391,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Lightning Lane: Haunted Mansion',
-        body: "For 2:00 PM. Then immediately queue up for Tiana's standby in Bayou Country. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
+        body: "For 2:00 PM. Then immediately queue up for Tiana's standby in Bayou Country. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.",
         llRideId: 'haunted-mansion',
       },
       {
@@ -1607,7 +1607,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 30,
         type: 'ride',
         title: 'Use Lightning Lane: Haunted Mansion',
-        body: 'Tap in, book Space Mountain for 3:00. Haunted Mansion is the New Orleans Square anchor on a blitz. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'Tap in, book Space Mountain for 3:00. Haunted Mansion is the New Orleans Square anchor on a blitz. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         rideIds: ['haunted-mansion'],
       },
       {
@@ -1837,7 +1837,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Haunted Mansion',
-        body: 'For 3:30. Haunted is the NOLA Square anchor — Pirates next door fills the wait. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'For 3:30. Haunted is the NOLA Square anchor — Pirates next door fills the wait. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
@@ -2003,7 +2003,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 40,
         type: 'ride',
         title: 'Haunted Mansion standby',
-        body: 'Late afternoon is a soft spot — often a 30-minute standby at 4:30 vs. 50+ at peak, and shorter still if a seasonal parade is pulling people to Main Street. Pair it with Pirates next door if its standby is under 30. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick another ride for this slot.',
+        body: 'Late afternoon is a soft spot — often a 30-minute standby at 4:30 vs. 50+ at peak, and shorter still if a seasonal parade is pulling people to Main Street. Pair it with Pirates next door if its standby is under 30. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick another ride for this slot.',
         rideIds: ['haunted-mansion'],
       },
       {
@@ -2119,7 +2119,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 50,
         type: 'ride',
         title: 'Haunted Mansion standby',
-        body: 'Late afternoon is the soft spot — often a 30-minute standby at 4:30 vs. 50 minutes at peak (shorter still if a seasonal parade is running). Pair it with Pirates next door if its standby is under 30. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick another ride for this slot.',
+        body: 'Late afternoon is the soft spot — often a 30-minute standby at 4:30 vs. 50 minutes at peak (shorter still if a seasonal parade is running). Pair it with Pirates next door if its standby is under 30. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick another ride for this slot.',
         rideIds: ['haunted-mansion'],
       },
       {
@@ -2236,7 +2236,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 40,
         type: 'ride',
         title: 'Haunted Mansion standby',
-        body: 'Standby drops in the 1:30–2:30 window. 30-minute wait. Pair it with Pirates next door if its standby is under 30. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick another ride for this slot.',
+        body: 'Standby drops in the 1:30–2:30 window. 30-minute wait. Pair it with Pirates next door if its standby is under 30. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick another ride for this slot.',
         rideIds: ['haunted-mansion'],
       },
       {
@@ -2369,7 +2369,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 40,
         type: 'ride',
         title: 'Haunted Mansion standby',
-        body: 'Standby drops in the early afternoon. 30 minutes at 1:45 vs. 50+ at 5 PM. Brave 4+ kids handle it. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick another ride for this slot.',
+        body: 'Standby drops in the early afternoon. 30 minutes at 1:45 vs. 50+ at 5 PM. Brave 4+ kids handle it. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick another ride for this slot.',
         rideIds: ['haunted-mansion'],
       },
       {
@@ -3487,7 +3487,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Big Thunder Mountain',
-        body: 'For 5:30. If under 40", swap for Haunted Mansion. From Jan 11, 2027, Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick a different Multi Pass ride.',
+        body: 'For 5:30. If under 40", swap for Haunted Mansion. Jan 11 – 21, 2027, Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick a different Multi Pass ride on those dates.',
         llRideId: 'big-thunder-mountain-railroad',
       },
       {
@@ -3674,7 +3674,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 25,
         type: 'ride',
         title: "Use Mickey & Minnie's LL",
-        body: 'Re-book Big Thunder if your kid is 40"+, else Haunted Mansion. From Jan 11, 2027, Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so pick a different Multi Pass ride.',
+        body: 'Re-book Big Thunder if your kid is 40"+, else Haunted Mansion. Jan 11 – 21, 2027, Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so pick a different Multi Pass ride on those dates.',
         rideIds: ['mickey-and-minnies-runaway-railway'],
       },
       {
@@ -4046,7 +4046,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: 'Book Haunted Mansion',
-        body: 'For 5:30. Visiting Jan 11, 2027 or later? Haunted Mansion is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.',
+        body: 'For 5:30. Visiting Jan 11 – 21, 2027? Haunted Mansion is closed to remove its holiday overlay (back Jan 22), so book a different Multi Pass ride for this slot.',
         llRideId: 'haunted-mansion',
       },
       {
