@@ -1104,7 +1104,7 @@ export const FOOD_SPOTS: FoodSpot[] = [
     emoji: '🦐',
     name: 'Lamplight Lounge',
     location: 'Pixar Pier · DCA',
-    desc: "Best sit-down at DCA. Great lobster nachos, waterfront views. Book a reservation or expect a wait — but it's worth it for a real meal.",
+    desc: "Best sit-down at DCA. Great lobster nachos, waterfront views. Book a reservation or expect a wait — but it's worth it for a real meal. Closed for refurbishment Jan 4 – 29, 2027 (the Boardwalk Dining side reopens Jan 18, the full restaurant Jan 30).",
   },
   {
     emoji: '🌯',
@@ -1116,7 +1116,7 @@ export const FOOD_SPOTS: FoodSpot[] = [
     emoji: '🍩',
     name: 'Beignets & Mint Julep',
     location: 'New Orleans Square · Disneyland',
-    desc: "Mickey-shaped beignets — about $6 for 3 or $10 for 6. Seasonal flavors rotate in: pumpkin through Halloween Time (ends Oct 31), then holiday flavors from Nov 13. Mobile order to skip the line. Pair with a Mint Julep — it's non-alcoholic and refreshing.",
+    desc: "Mickey-shaped beignets — about $6 for 3 or $10 for 6. Seasonal flavors rotate in: holiday flavors during the holiday season, pumpkin during Halloween Time. Mobile order to skip the line. Pair with a Mint Julep — it's non-alcoholic and refreshing.",
   },
   {
     emoji: '🥨',
@@ -1249,10 +1249,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-13'
-export const SEASONAL_LAST_REVIEWED = '2026-12-07'
+export const RIDES_LAST_REVIEWED = '2026-12-14'
+export const SEASONAL_LAST_REVIEWED = '2026-12-14'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-12-07'
+export const HOLIDAYS_LAST_REVIEWED = '2026-12-14'
 
 export const PRIVACY_LAST_REVIEWED = '2026-04-22'
 
@@ -1339,7 +1339,7 @@ export const EVENTS_2026: SeasonalEvent[] = [
     whatItIs:
       "it's a small world Holiday and Haunted Mansion Holiday (its 25th year), Sleeping Beauty Castle snowfall, \"A Christmas Fantasy\" parade, Believe... in Holiday Magic fireworks, World of Color – Season of Light at DCA, holiday overlays on Mater's and Luigi's in Cars Land, and Santa (new this year: Santa moves to the Toontown Trolley Barn at Disneyland, plus Redwood Creek Challenge Trail at DCA, Nov 13 – Dec 24). Storytellers Café switches to Daisy's Holiday Pajama Party breakfast and Mickey's Christmas Carol Feast dinner.",
     kidNotes:
-      'Magical but crowded. Go Mon–Thu between Nov 13 and Dec 18 — those are the best-value holiday weeks. Avoid Dec 20 – Jan 1: the parks routinely hit capacity and phase-close entry. Note small world is closed Oct 30 – Nov 12 while the holiday overlay goes in.',
+      'Worth it but crowded. Go Mon–Thu between Nov 13 and Dec 18 — those are the best-value holiday weeks. Avoid Dec 20 – Jan 1: the parks routinely hit capacity and phase-close entry. The overlays come out in January: Haunted Mansion is closed Jan 11 – 21, 2027, and small world closes for a stretch (dates not yet announced).',
     ctaCampaign: 'event_holidays',
     ctaLabel: 'Book a Holidays trip',
   },
@@ -1467,7 +1467,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'lunar-new-year', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion closes Jan 11 to remove its holiday overlay (reopening not yet announced) and it's a small world closes for a stretch later in January (dates not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, and Grizzly River Run at DCA from Jan 11.",
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion is closed Jan 11 – 21 to remove its holiday overlay (back Jan 22) and it's a small world closes for a stretch later in January (dates not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, Sailing Ship Columbia Jan 18 – 21, the Disneyland Railroad from Jan 18 (reopening not yet announced), and Grizzly River Run at DCA from Jan 11. At DCA, Lamplight Lounge is closed Jan 4 – 29 (Boardwalk Dining back Jan 18).",
   },
   {
     month: 'February',

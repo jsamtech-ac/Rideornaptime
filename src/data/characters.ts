@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-12-07'
+export const CHARACTERS_LAST_REVIEWED = '2026-12-14'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -109,7 +109,7 @@ export const DCA_LAND_INTROS: Record<string, string> = {
   'San Fransokyo Square':
     'Baymax and Hiro greet outside the Hamada Bot Shop — one of the friendliest big-character meets for little kids. Check the app for times.',
   'Avengers Campus':
-    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ, and Bucky Barnes and Yelena Belova joined the Heroic Encounters lineup on Nov 27. Doctor Doom arrives Dec 11 for a limited time; Disney says guests may come face-to-face with him, but hasn't shared times (a big armored villain is a pass for most 2–4 year olds). Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
+    "The Marvel lineup. Spider-Man's rooftop drop is the showstopper — set a reminder in the app and be in position 15 min early. New from Nov 20, 2026: the Fantastic Four make limited-time appearances near Avengers HQ, and Bucky Barnes and Yelena Belova joined the Heroic Encounters lineup on Nov 27. Since Dec 11, Doctor Doom stars in a limited-time evening showdown: he and three Haazareth witches take on the Fantastic Four and the Avengers, then hold the campus for the rest of the night. Disney hasn't published showtimes or an end date (an armored villain takeover after dark is a pass for most 2–4 year olds). Through Jan 6, the Guardians of the Galaxy Awesome Dance Off! Holiday Edition (Star-Lord and Deadpool) plays out front of Mission: Breakout.",
   'Pixar Pier':
     'The roam-heaviest area in the resort. Buzz, Joy & Sadness, Incredibles, and the Toy Story crew all rotate here.',
   'Paradise Gardens':
