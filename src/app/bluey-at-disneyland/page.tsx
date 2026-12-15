@@ -10,9 +10,9 @@ import UpdatedBadge from '@/components/UpdatedBadge'
 import { SITE_URL } from '@/lib/content'
 
 const BLUEY_PUBLISHED = '2026-10-28'
-const BLUEY_LAST_REVIEWED = '2026-12-01'
+const BLUEY_LAST_REVIEWED = '2026-12-14'
 
-const TITLE = 'Bluey at Disneyland: The Complete Family Guide (2026)'
+const TITLE = 'Bluey at Disneyland: The Complete Family Guide (2027)'
 const DESCRIPTION =
   "Bluey's Best Day Ever at Fantasyland Theatre: show times, the Thursday-through-Monday schedule, how to catch it with young kids, and whether the Bluey Playhouse is worth $89.99. From a real parent."
 
@@ -124,7 +124,7 @@ export default function BlueyPage() {
         <small className="hero-credit">Photo: Disneyland Resort / Disney Parks Blog</small>
         <div className="hero-content">
           <div className="hero-badge">🐶 Bluey at Disneyland</div>
-          <h1>Bluey at Disneyland: The Complete Family Guide (2026)</h1>
+          <h1>Bluey at Disneyland: The Complete Family Guide (2027)</h1>
           <p className="hero-sub">
             Everything about Bluey&apos;s Best Day Ever! at the Fantasyland Theatre — show times,
             the Thursday-through-Monday schedule, how to get a good seat with a toddler, how to

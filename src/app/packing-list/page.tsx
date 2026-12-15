@@ -15,13 +15,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/packing-list/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Packing List for Kids (2026)',
+  title: 'Disneyland Packing List for Kids (2027)',
   description:
     'The Disneyland packing list for families with young kids — every item under $15, each one explained, tap to check off. Start packing the smart way.',
   alternates: { canonical: `${SITE_URL}/packing-list` },
   openGraph: {
     url: `${SITE_URL}/packing-list`,
-    title: 'Disneyland Packing List for Kids (2026)',
+    title: 'Disneyland Packing List for Kids (2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -80,7 +80,7 @@ export default function PackingListPage() {
       />
       <ArticleJsonLd
         path="/packing-list"
-        headline={'Disneyland Packing List for Kids (2026)'}
+        headline={'Disneyland Packing List for Kids (2027)'}
         description={
           'The exact packing list a real parent uses for Disneyland with kids 2–8 — what to bring, what to skip, and why.'
         }

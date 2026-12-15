@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/disneyland-2-day/page.tsx'
 const PAGE_PATH = '/itineraries/disneyland-2-day'
 
 export const metadata: Metadata = {
-  title: 'Disneyland 2-Day Itinerary with Kids — Ages 2-8 (2026)',
+  title: 'Disneyland 2-Day Itinerary with Kids — Ages 2-8 (2027)',
   description:
     "Two-day Disneyland plan with nap breaks, Lightning Lane stacking, and a real-parent's ride order. No fluff.",
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'Disneyland 2-Day Itinerary with Kids — Ages 2-8 (2026)',
+    title: 'Disneyland 2-Day Itinerary with Kids — Ages 2-8 (2027)',
     description:
       'Two-day Disneyland plan for families. Marquee headliners on Day 1, second-tier rides on Day 2, full naps both days.',
     type: 'article',
@@ -71,7 +71,7 @@ export default function DisneylandTwoDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="Disneyland 2-Day Itinerary for Families (2026)"
+        headline="Disneyland 2-Day Itinerary for Families (2027)"
         description="Two days at Disneyland with kids — marquee rides, deep cuts, naps, and nighttime shows."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -79,7 +79,7 @@ export default function DisneylandTwoDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🏰 2-Day Plan</div>
-        <h1>Disneyland 2-Day Itinerary for Families (2026)</h1>
+        <h1>Disneyland 2-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           Two days at Disneyland is the sweet spot with young kids. Day 1 is for the headliners
           everyone-can-do. Day 2 is for the second-tier rides one-day visitors miss. Both days

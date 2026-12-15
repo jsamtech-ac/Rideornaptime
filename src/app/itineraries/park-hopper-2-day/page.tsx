@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/park-hopper-2-day/page.tsx'
 const PAGE_PATH = '/itineraries/park-hopper-2-day'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Park Hopper 2-Day Itinerary — Ages 2-8 (2026)',
+  title: 'Disneyland Park Hopper 2-Day Itinerary — Ages 2-8 (2027)',
   description:
     'Two-day Park Hopper plan. Start DCA, rope drop Radiator Springs, hop to Disneyland after lunch. Built around nap windows.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'Disneyland Park Hopper 2-Day Itinerary — Ages 2-8 (2026)',
+    title: 'Disneyland Park Hopper 2-Day Itinerary — Ages 2-8 (2027)',
     description:
       'Two-day Park Hopper plan: rope drop DCA, hop to Disneyland after lunch, end with fireworks.',
     type: 'article',
@@ -71,7 +71,7 @@ export default function ParkHopperTwoDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="Disneyland Park Hopper 2-Day Itinerary for Families (2026)"
+        headline="Disneyland Park Hopper 2-Day Itinerary for Families (2027)"
         description="Two-day Park Hopper plan: rope drop DCA, hop to Disneyland after lunch, fireworks at night."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -79,7 +79,7 @@ export default function ParkHopperTwoDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🎢 Hopper 2-Day Plan</div>
-        <h1>Disneyland Park Hopper 2-Day Itinerary for Families (2026)</h1>
+        <h1>Disneyland Park Hopper 2-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           Two-day Park Hopper plan. Rope drop DCA for Radiator Springs Racers, hop to Disneyland
           after lunch for Fantasyland and fireworks. The most efficient way to cover both parks

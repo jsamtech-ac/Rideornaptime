@@ -11,13 +11,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/hidden-gems/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Hidden Gems & Parent Survival Tips (2026)',
+  title: 'Disneyland Hidden Gems & Parent Survival Tips (2027)',
   description:
     'The Disneyland secrets locals and pro parents actually use — best fireworks spot, the AC-cooled afternoon reset, Rider Switch, and more. Read these first.',
   alternates: { canonical: `${SITE_URL}/hidden-gems` },
   openGraph: {
     url: `${SITE_URL}/hidden-gems`,
-    title: 'Disneyland Hidden Gems & Parent Survival Tips (2026)',
+    title: 'Disneyland Hidden Gems & Parent Survival Tips (2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -52,7 +52,7 @@ export default function HiddenGemsPage() {
       />
       <ArticleJsonLd
         path="/hidden-gems"
-        headline={'Disneyland Hidden Gems for Families (2026)'}
+        headline={'Disneyland Hidden Gems for Families (2027)'}
         description={
           'Underrated Disneyland experiences families miss — quiet spots, sleeper rides, and moments kids love.'
         }

@@ -11,13 +11,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/first-visit/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'First Visit to Disneyland: A Family Guide (2026)',
+  title: 'First Visit to Disneyland: A Family Guide (2027)',
   description:
     'Everything a first-time family needs to know before visiting Disneyland — which park is which, how many days, tickets, the Disneyland app, Lightning Lane, rope drop, and the rookie mistakes to avoid.',
   alternates: { canonical: `${SITE_URL}/first-visit` },
   openGraph: {
     url: `${SITE_URL}/first-visit`,
-    title: 'First Visit to Disneyland: A Family Guide (2026)',
+    title: 'First Visit to Disneyland: A Family Guide (2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -80,7 +80,7 @@ export default function FirstVisitPage() {
       />
       <ArticleJsonLd
         path="/first-visit"
-        headline={'First Visit to Disneyland with Kids (2026)'}
+        headline={'First Visit to Disneyland with Kids (2027)'}
         description={
           "A first-timer's guide to Disneyland with kids — what to expect, what to book, and what every rookie parent gets wrong."
         }

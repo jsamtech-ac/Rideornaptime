@@ -11,13 +11,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/saving-money/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'How to Save Money at Disneyland (Family Guide 2026)',
+  title: 'How to Save Money at Disneyland (Family Guide 2027)',
   description:
     'Real money-saving tips for families at Disneyland — cheaper tickets, cheaper hotels, free parking hacks, and free celebration buttons. Start saving now.',
   alternates: { canonical: `${SITE_URL}/saving-money` },
   openGraph: {
     url: `${SITE_URL}/saving-money`,
-    title: 'How to Save Money at Disneyland (Family Guide 2026)',
+    title: 'How to Save Money at Disneyland (Family Guide 2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -56,7 +56,7 @@ export default function SavingMoneyPage() {
       />
       <ArticleJsonLd
         path="/saving-money"
-        headline={'How to Save Money at Disneyland (2026)'}
+        headline={'How to Save Money at Disneyland (2027)'}
         description={
           'Real tips from a parent on cutting Disneyland costs — tickets, food, hotels, and souvenirs without ruining the trip.'
         }

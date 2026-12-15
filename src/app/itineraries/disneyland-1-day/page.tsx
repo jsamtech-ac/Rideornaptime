@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/disneyland-1-day/page.tsx'
 const PAGE_PATH = '/itineraries/disneyland-1-day'
 
 export const metadata: Metadata = {
-  title: 'Disneyland 1-Day Itinerary with Kids — Ages 2-8 (2026)',
+  title: 'Disneyland 1-Day Itinerary with Kids — Ages 2-8 (2027)',
   description:
     'Hour-by-hour 1-day Disneyland plan built for families with young kids. Rope drop sequence, Lightning Lane booking cadence, nap window, and fireworks plan.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'Disneyland 1-Day Itinerary with Kids — Ages 2-8 (2026)',
+    title: 'Disneyland 1-Day Itinerary with Kids — Ages 2-8 (2027)',
     description:
       'Hour-by-hour 1-day Disneyland plan for families. Rope drop, Lightning Lane, nap break, fireworks.',
     type: 'article',
@@ -70,7 +70,7 @@ export default function DisneylandOneDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="Disneyland 1-Day Itinerary for Families with Kids (2026)"
+        headline="Disneyland 1-Day Itinerary for Families with Kids (2027)"
         description="One day at Disneyland with kids — rope drop, Lightning Lane, nap, and fireworks, hour-by-hour."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -78,7 +78,7 @@ export default function DisneylandOneDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🏰 1-Day Plan</div>
-        <h1>Disneyland 1-Day Itinerary for Families with Kids (2026)</h1>
+        <h1>Disneyland 1-Day Itinerary for Families with Kids (2027)</h1>
         <p className="hero-sub">
           One day to do Disneyland with little kids. It's tight but it works if you rope drop, book
           Lightning Lane the second you tap in, and accept that some headliners aren't getting

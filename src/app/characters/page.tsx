@@ -13,15 +13,15 @@ import UpdatedBadge from '@/components/UpdatedBadge'
 import { characters, CHARACTERS_LAST_REVIEWED, RELIABILITY_LABEL } from '@/data/characters'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Characters 2026: Where to Meet Every Character with Kids',
+  title: 'Disneyland Characters 2027: Where to Meet Every Character with Kids',
   description:
-    'Complete 2026 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8. Plus Bluey, Santa, and the new Star Wars lineup.',
+    'Complete 2027 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8. Plus Bluey, Santa, and the new Star Wars lineup.',
   alternates: { canonical: `${SITE_URL}/characters` },
   openGraph: {
     url: `${SITE_URL}/characters`,
-    title: 'Disneyland Characters 2026: Where to Meet Every Character with Kids',
+    title: 'Disneyland Characters 2027: Where to Meet Every Character with Kids',
     description:
-      'Complete 2026 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8.',
+      'Complete 2027 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8.',
     type: 'article',
     siteName: 'Ride or Naptime',
     locale: 'en_US',
@@ -82,7 +82,7 @@ const faqsGeneral = [
   },
   {
     q: 'How long are character meet-and-greet lines at Disneyland?',
-    a: 'Tier-1 characters (Mickey at Town Square, Anna & Elsa, Royal Hall princesses, Jack & Sally during Halloween Time) run 30-90 minutes. Mid-tier characters (Spider-Man, Tiana, Mando & Grogu, Buzz Lightyear) typically 15-30 minutes. Roaming characters (Alice, Mad Hatter, Pocahontas, Woody & Jessie) are almost always walk-ups under 15 minutes.',
+    a: 'Tier-1 characters (Mickey at Town Square, Anna & Elsa, Royal Hall princesses, Spider-Man after his rooftop drop, Jack & Sally during Halloween Time) run 30-90 minutes. Mid-tier characters (Tiana, Mando & Grogu, Buzz Lightyear) typically 15-30 minutes. Roaming characters (Alice, Mad Hatter, Pocahontas, Woody & Jessie) are almost always walk-ups under 15 minutes.',
   },
 ]
 
@@ -211,8 +211,8 @@ export default function CharactersPage() {
       />
       <ArticleJsonLd
         path="/characters"
-        headline="Disneyland Character Meet-and-Greets: Where to Find Every Character (2026)"
-        description="Complete 2026 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8."
+        headline="Disneyland Character Meet-and-Greets: Where to Find Every Character (2027)"
+        description="Complete 2027 guide to character meet-and-greets at Disneyland and DCA. Every location, every line wait, every character worth meeting with kids ages 2-8."
         datePublished="2026-04-15"
         dateModified={CHARACTERS_LAST_REVIEWED}
       />
@@ -227,7 +227,7 @@ export default function CharactersPage() {
         <Image src="/characters.jpg" alt="" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-content">
           <div className="hero-badge">🐭 Character Meet-and-Greets</div>
-          <h1>Disneyland Character Meet-and-Greets: Where to Find Every Character (2026)</h1>
+          <h1>Disneyland Character Meet-and-Greets: Where to Find Every Character (2027)</h1>
           <p className="hero-sub">
             Every character at Disneyland and DCA — where they meet, how long the line runs, and
             whether they're worth it for kids ages 2-8. Search by name, browse by park, or filter by
