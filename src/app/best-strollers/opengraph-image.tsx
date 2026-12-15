@@ -10,7 +10,7 @@ export default function Image() {
     ogTemplate({
       emoji: '👶',
       title: 'Best Disneyland Strollers',
-      subtitle: 'Parent-tested single and double picks for 2026',
+      subtitle: 'Parent-tested single and double picks for 2027',
     }),
     size
   )

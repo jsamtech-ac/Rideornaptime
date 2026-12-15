@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/dca-2-day/page.tsx'
 const PAGE_PATH = '/itineraries/dca-2-day'
 
 export const metadata: Metadata = {
-  title: 'DCA 2-Day Itinerary with Kids — Ages 2-8 (2026)',
+  title: 'DCA 2-Day Itinerary with Kids — Ages 2-8 (2027)',
   description:
     'Two-day DCA plan including Cars Land, Pixar Pier, World of Color, and the Lightning Lane math most blogs get wrong.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'DCA 2-Day Itinerary with Kids — Ages 2-8 (2026)',
+    title: 'DCA 2-Day Itinerary with Kids — Ages 2-8 (2027)',
     description:
       'Two days at California Adventure: Day 1 marquee, Day 2 deep cuts, World of Color both nights.',
     type: 'article',
@@ -71,7 +71,7 @@ export default function DcaTwoDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="California Adventure 2-Day Itinerary for Families (2026)"
+        headline="California Adventure 2-Day Itinerary for Families (2027)"
         description="Two days at DCA with kids — Day 1 marquee headliners, Day 2 Pixar Pier deep cuts and World of Color."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -79,7 +79,7 @@ export default function DcaTwoDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🏎️ DCA 2-Day Plan</div>
-        <h1>California Adventure 2-Day Itinerary for Families (2026)</h1>
+        <h1>California Adventure 2-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           Two days at DCA covers everything — Cars Land, Pixar Pier, Avengers Campus, Hollywood
           Land, two nights of World of Color. Day 1 is marquee. Day 2 is the deep cuts plus Grizzly

@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/park-hopper-3-day/page.tsx'
 const PAGE_PATH = '/itineraries/park-hopper-3-day'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Park Hopper 3-Day Itinerary — Ages 2-8 (2026)',
+  title: 'Disneyland Park Hopper 3-Day Itinerary — Ages 2-8 (2027)',
   description:
     'Three-day Park Hopper plan with full ride coverage, World of Color, fireworks, and breakfast at Plaza Inn.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'Disneyland Park Hopper 3-Day Itinerary — Ages 2-8 (2026)',
+    title: 'Disneyland Park Hopper 3-Day Itinerary — Ages 2-8 (2027)',
     description:
       'Three-day Park Hopper: full ride coverage, both nighttime shows, character breakfast finale.',
     type: 'article',
@@ -72,7 +72,7 @@ export default function ParkHopperThreeDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="Disneyland Park Hopper 3-Day Itinerary for Families (2026)"
+        headline="Disneyland Park Hopper 3-Day Itinerary for Families (2027)"
         description="Three-day Park Hopper plan: marquee, deep cuts, re-rides, World of Color, and castle fireworks finale."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -80,7 +80,7 @@ export default function ParkHopperThreeDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🎢 Hopper 3-Day Plan</div>
-        <h1>Disneyland Park Hopper 3-Day Itinerary for Families (2026)</h1>
+        <h1>Disneyland Park Hopper 3-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           Three Park Hopper days is the most flexible trip you can plan. Day 1 marquee. Day 2 deep
           cuts. Day 3 is the kid's pick — character breakfast, re-rides, and the castle fireworks

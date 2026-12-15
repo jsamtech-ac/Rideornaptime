@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/disneyland-3-day/page.tsx'
 const PAGE_PATH = '/itineraries/disneyland-3-day'
 
 export const metadata: Metadata = {
-  title: 'Disneyland 3-Day Itinerary with Kids — Ages 2-8 (2026)',
+  title: 'Disneyland 3-Day Itinerary with Kids — Ages 2-8 (2027)',
   description:
     'Three-day Disneyland plan: marquee headliners on day 1, second-tier rides on day 2, re-rides and fireworks on day 3.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'Disneyland 3-Day Itinerary with Kids — Ages 2-8 (2026)',
+    title: 'Disneyland 3-Day Itinerary with Kids — Ages 2-8 (2027)',
     description:
       'Three-day Disneyland family plan: Day 1 marquee, Day 2 deep cuts, Day 3 re-rides and fireworks.',
     type: 'article',
@@ -72,7 +72,7 @@ export default function DisneylandThreeDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="Disneyland 3-Day Itinerary for Families (2026)"
+        headline="Disneyland 3-Day Itinerary for Families (2027)"
         description="Three days at Disneyland with kids — marquee Day 1, deep cuts Day 2, re-rides and fireworks Day 3."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -80,7 +80,7 @@ export default function DisneylandThreeDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🏰 3-Day Plan</div>
-        <h1>Disneyland 3-Day Itinerary for Families (2026)</h1>
+        <h1>Disneyland 3-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           Three days is the luxury Disneyland plan. Day 1 builds the foundation. Day 2 hits the deep
           cuts. Day 3 is the kid's pick — re-rides, character breakfast, and the castle fireworks

@@ -16,13 +16,13 @@ import PrintButton from '@/components/PrintButton'
 const PAGE_FILE = 'src/app/itineraries/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Itineraries for Families — 1, 2 & 3 Day Plans with Kids (2026)',
+  title: 'Disneyland Itineraries for Families — 1, 2 & 3 Day Plans with Kids (2027)',
   description:
     'Hour-by-hour Disneyland and DCA itineraries built around nap windows, Lightning Lane timing, and real-parent reality. Pick your trip length and pace.',
   alternates: { canonical: `${SITE_URL}/itineraries` },
   openGraph: {
     url: `${SITE_URL}/itineraries`,
-    title: 'Disneyland Itineraries for Families — 1, 2 & 3 Day Plans with Kids (2026)',
+    title: 'Disneyland Itineraries for Families — 1, 2 & 3 Day Plans with Kids (2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -57,7 +57,7 @@ export default function ItinerariesPage() {
       />
       <ArticleJsonLd
         path="/itineraries"
-        headline={'Disneyland Itineraries with Kids (2026)'}
+        headline={'Disneyland Itineraries with Kids (2027)'}
         description={
           'Hour-by-hour Disneyland itineraries for families — 1-day, 2-day, and 3-day plans built around kids ages 2–8.'
         }

@@ -11,13 +11,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/food/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'Best Disneyland Food for Families (2026 — Dad-Tested)',
+  title: 'Best Disneyland Food for Families (2027 — Dad-Tested)',
   description:
     'The Disneyland and DCA food spots worth your money — from Plaza Inn fried chicken to Dole Whip to birria tacos. Mobile order everything. See the list.',
   alternates: { canonical: `${SITE_URL}/food` },
   openGraph: {
     url: `${SITE_URL}/food`,
-    title: 'Best Disneyland Food for Families (2026 — Dad-Tested)',
+    title: 'Best Disneyland Food for Families (2027 — Dad-Tested)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -52,7 +52,7 @@ export default function FoodPage() {
       />
       <ArticleJsonLd
         path="/food"
-        headline={'Best Disneyland Food for Families (2026)'}
+        headline={'Best Disneyland Food for Families (2027)'}
         description={
           'What to eat at Disneyland with picky kids — quick-service picks, snacks worth the line, and sit-downs that actually work.'
         }

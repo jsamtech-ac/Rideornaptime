@@ -13,13 +13,13 @@ import UpdatedBadge from '@/components/UpdatedBadge'
 import { RIDES, RIDES_LAST_REVIEWED, SITE_URL } from '@/lib/content'
 
 export const metadata: Metadata = {
-  title: 'Disneyland Rides for Kids: Age-by-Age Guide (2026)',
+  title: 'Disneyland Rides for Kids: Age-by-Age Guide (2027)',
   description:
     'Age-based ride ratings for Disneyland & DCA — which rides are worth it for ages 2, 4, 6, and 8. Honest takes from a real parent. See the full list.',
   alternates: { canonical: `${SITE_URL}/rides` },
   openGraph: {
     url: `${SITE_URL}/rides`,
-    title: 'Disneyland Rides for Kids: Age-by-Age Guide (2026)',
+    title: 'Disneyland Rides for Kids: Age-by-Age Guide (2027)',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -87,7 +87,7 @@ export default function RidesPage() {
       />
       <ArticleJsonLd
         path="/rides"
-        headline={'Disneyland Rides for Kids: Age-by-Age Guide (2026)'}
+        headline={'Disneyland Rides for Kids: Age-by-Age Guide (2027)'}
         description={
           'Age-based ride ratings for Disneyland & DCA — which rides are worth it for ages 2, 4, 6, and 8. Honest takes from a real parent.'
         }

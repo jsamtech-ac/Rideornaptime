@@ -14,13 +14,13 @@ const PAGE_FILE = 'src/app/itineraries/dca-1-day/page.tsx'
 const PAGE_PATH = '/itineraries/dca-1-day'
 
 export const metadata: Metadata = {
-  title: 'DCA 1-Day Itinerary with Kids — Ages 2-8 (2026)',
+  title: 'DCA 1-Day Itinerary with Kids — Ages 2-8 (2027)',
   description:
     'Disney California Adventure single-day plan for families with young kids. Rope drop Radiator Springs, Lightning Lane math, and World of Color timing.',
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
     url: `${SITE_URL}${PAGE_PATH}`,
-    title: 'DCA 1-Day Itinerary with Kids — Ages 2-8 (2026)',
+    title: 'DCA 1-Day Itinerary with Kids — Ages 2-8 (2027)',
     description:
       'One day at California Adventure: Radiator Springs rope drop, Cars Land, Pixar Pier, World of Color.',
     type: 'article',
@@ -70,7 +70,7 @@ export default function DcaOneDayPage() {
       />
       <ArticleJsonLd
         path={PAGE_PATH}
-        headline="California Adventure 1-Day Itinerary for Families (2026)"
+        headline="California Adventure 1-Day Itinerary for Families (2027)"
         description="One day at DCA with kids — RSR rope drop, Cars Land, Pixar Pier, World of Color."
         datePublished="2026-04-15"
         dateModified={getLastModifiedDate(PAGE_FILE, ITINERARY_DATA_FILE)}
@@ -78,7 +78,7 @@ export default function DcaOneDayPage() {
       <FaqJsonLd items={faqs} />
       <header className="hero">
         <div className="hero-badge">🏎️ DCA 1-Day Plan</div>
-        <h1>California Adventure 1-Day Itinerary for Families (2026)</h1>
+        <h1>California Adventure 1-Day Itinerary for Families (2027)</h1>
         <p className="hero-sub">
           One day at DCA with young kids works if you rope drop Radiator Springs Racers, do the
           Multi Pass math honestly, and join the World of Color virtual queue at noon sharp. Here's

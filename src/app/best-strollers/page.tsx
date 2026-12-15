@@ -12,13 +12,13 @@ import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 const PAGE_FILE = 'src/app/best-strollers/page.tsx'
 
 export const metadata: Metadata = {
-  title: 'Best Strollers for Disneyland 2026 — Budget to Best Picks for Families',
+  title: 'Best Strollers for Disneyland 2027 — Budget to Best Picks for Families',
   description:
     'Our top 6 Disney stroller picks for families with young kids — 3 single, 3 double, from budget to best. Tested opinions from a real park parent, not a gear blog.',
   alternates: { canonical: `${SITE_URL}/best-strollers` },
   openGraph: {
     url: `${SITE_URL}/best-strollers`,
-    title: 'Best Strollers for Disneyland 2026 — Budget to Best Picks',
+    title: 'Best Strollers for Disneyland 2027 — Budget to Best Picks',
     type: 'article',
     siteName: 'Ride or Naptime',
     publishedTime: '2026-04-15T00:00:00.000Z',
@@ -253,7 +253,7 @@ export default function BestStrollersPage() {
       />
       <ArticleJsonLd
         path="/best-strollers"
-        headline={'Best Strollers for Disneyland (2026)'}
+        headline={'Best Strollers for Disneyland (2027)'}
         description={
           'A parent-tested ranking of the best Disneyland strollers — single and double picks for long park days with kids 2–8.'
         }
@@ -273,7 +273,7 @@ export default function BestStrollersPage() {
         <Image src="/strollers.png" alt="" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-content">
           <div className="hero-badge">👶 Top 6 Strollers</div>
-          <h1>Best Strollers for Disneyland 2026</h1>
+          <h1>Best Strollers for Disneyland 2027</h1>
           <p className="hero-sub">
             Six real picks — three singles, three doubles, budget to best — from a parent who's
             pushed strollers through Disneyland a few times before. Not a gear-blog listicle.
