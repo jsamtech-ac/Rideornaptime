@@ -16,10 +16,25 @@ const ADDRESS = {
   addressCountry: 'US',
 }
 
-// Same 1-day, 1-park range as /saving-money. Keep in step when Disney changes ticket tiers.
-const PARK_TICKET_LOW_PRICE = 104
-const PARK_TICKET_HIGH_PRICE = 224
+// Same 1-day, 1-park pricing as /saving-money (tiers in effect since Oct 6, 2026).
+// Keep in step when Disney changes ticket tiers.
+const PARK_TICKET_FROM_PRICE = 104
+const PARK_TICKET_PRICES_FROM = '2026-10-06'
 const TICKETS_URL = 'https://disneyland.disney.go.com/tickets/'
+
+// Hard-ticket parties only get an offer once Disney publishes that year's price and
+// on-sale date. Until then they get no offer at all, rather than last year's numbers.
+const TICKETED_OFFERS: Partial<
+  Record<SeasonalEvent['slug'], { price: number; validFrom: string; url: string }>
+> = {
+  // Sweethearts' Nite 2027: from $159, public sale Dec 10, 2026. Later After Dark
+  // nights (Disneylandia, Star Wars, Pride) have no sale dates yet.
+  'after-dark': {
+    price: 159,
+    validFrom: '2026-12-10',
+    url: 'https://disneyland.disney.go.com/events-tours/after-dark-sweethearts-nite/',
+  },
+}
 
 // Event-specific photos where we have one; everything else gets the page's share image.
 const EVENT_IMAGE: Partial<Record<SeasonalEvent['slug'], string>> = {
@@ -34,22 +49,25 @@ const VENUE: Record<SeasonalEvent['park'], string> = {
 }
 
 function offersFor(e: SeasonalEvent) {
-  // Hard-ticket parties: next year's prices aren't published yet, so no price
-  // (last year's numbers would be wrong). Everything else comes with a park ticket.
   if (e.ticketed) {
+    const t = TICKETED_OFFERS[e.slug]
+    if (!t) return undefined
     return {
       '@type': 'Offer',
-      url: TICKETS_URL,
+      url: t.url,
+      price: t.price,
       priceCurrency: 'USD',
+      validFrom: t.validFrom,
       availability: 'https://schema.org/InStock',
     }
   }
+  // Included with park admission: "from" the cheapest 1-day ticket.
   return {
-    '@type': 'AggregateOffer',
+    '@type': 'Offer',
     url: TICKETS_URL,
+    price: PARK_TICKET_FROM_PRICE,
     priceCurrency: 'USD',
-    lowPrice: PARK_TICKET_LOW_PRICE,
-    highPrice: PARK_TICKET_HIGH_PRICE,
+    validFrom: PARK_TICKET_PRICES_FROM,
     availability: 'https://schema.org/InStock',
   }
 }
@@ -68,7 +86,7 @@ export default function EventsJsonLd({ events, path, openEndedEnd = '2027-12-31'
     isAccessibleForFree: false,
     image: EVENT_IMAGE[e.slug] ? [`${SITE_URL}${EVENT_IMAGE[e.slug]}`, pageImage] : [pageImage],
     location: { '@type': 'Place', name: VENUE[e.park], address: ADDRESS },
-    offers: offersFor(e),
+    ...(offersFor(e) ? { offers: offersFor(e) } : {}),
     performer: { '@type': 'PerformingGroup', name: 'Disneyland Resort Entertainment' },
     organizer: {
       '@type': 'Organization',
