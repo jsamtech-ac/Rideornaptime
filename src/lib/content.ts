@@ -1250,7 +1250,7 @@ export const PACKING_LIST: PackingItem[] = [
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
 export const RIDES_LAST_REVIEWED = '2026-12-14'
-export const SEASONAL_LAST_REVIEWED = '2026-12-14'
+export const SEASONAL_LAST_REVIEWED = '2026-12-16'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
 export const HOLIDAYS_LAST_REVIEWED = '2026-12-14'
 
@@ -1400,7 +1400,7 @@ export const EVENTS_2026: SeasonalEvent[] = [
     end: '2027-06-17',
     dateLabel: 'Select nights, Jan 24 – Jun 17, 2027',
     ticketed: true,
-    priceHint: '2026 nights ran ~$159–$185 per ticket',
+    priceHint: "Sweethearts' Nite 2027 from $159 (price varies by night); on sale since Dec 10",
     bookWhen: 'Tickets usually drop 8–10 weeks before each event',
     familyVerdict: 'skip-with-littles',
     theme: 'castle',
