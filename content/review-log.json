@@ -503,6 +503,68 @@
         "/holidays hotel tip points at a deal you must book by Dec 15; it goes stale after tomorrow. Bigger rewrite still due: post-season /holidays version (or nav label swap) in early January",
         "Firsthand note worth adding: is the Doom evening takeover workable with kids under 5"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "job": "weekly-roundup",
+      "post": "content/news/posts/2026-12-20.mdx",
+      "pagesReviewed": [
+        {
+          "page": "/news/disneyland-news-families-week-of-december-20-2026",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-ride-closure-refurbishment-december-14-2026/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/",
+            "https://www.disneytouristblog.com/refurbishment-season-starts-soon-at-disneyland-with-12-new-closures-in-early-2027/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://mickeyvisit.com/2027-calendar-disneyland-disney-world-december-16-2026/",
+            "https://mickeyvisit.com/disneyland-tomorrowland-transformation-december-18-2026/",
+            "https://mickeyblog.com/2026/12/19/update-disneylands-gas-powered-autopia-cars-are-sticking-around-a-little-longer",
+            "https://mickeyvisit.com/changes-opening-day-disneyland-ride-december-16-2026/",
+            "https://wdwnt.com/2026/12/avengers-doomsday-doomstadt-throne-popcorn-bucket-debuts-at-disney-california-adventure/",
+            "https://mickeyblog.com/2026/12/19/photos-the-doomstadt-throne-popcorn-bucket-arrives-at-disneyland-resort",
+            "https://thedisneyscoop.com/doctor-doom-throne-popcorn-bucket-28-99-disney-california-adventure",
+            "https://www.travelerstoday.com/articles/61646/20261218/disneyland-hotels-workers-can-strike-any-day-over-healthcare-changes-no-date-set.htm",
+            "https://insidethemagic.net/2026/12/disneyland-hotel-workers-authorize-strike-as-disney-calls-it-part-of-the-negotiation-process-rl1/",
+            "https://mouseplanet.com/disneyland-resort-update-for-december-14-2026/53644/",
+            "https://disneyland.disney.go.com/offers-discounts/southern-california-resident-ticket-2027/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        },
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-ride-closure-refurbishment-december-14-2026/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/",
+            "https://www.disneytouristblog.com/refurbishment-season-starts-soon-at-disneyland-with-12-new-closures-in-early-2027/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://mickeyvisit.com/2027-calendar-disneyland-disney-world-december-16-2026/",
+            "https://mickeyvisit.com/disneyland-tomorrowland-transformation-december-18-2026/",
+            "https://mickeyblog.com/2026/12/19/update-disneylands-gas-powered-autopia-cars-are-sticking-around-a-little-longer",
+            "https://mickeyvisit.com/changes-opening-day-disneyland-ride-december-16-2026/"
+          ]
+        }
+      ],
+      "changes": [
+        "New roundup for week of December 20, 2026 (lead: it's a small world closes Jan 25, 2027 for overlay removal, no reopening date; Autopia gas cars get a CARB extension past Feb 1)",
+        "Ticker updated to the new post's five headlines",
+        "/rides: it's a small world closing note now gives holiday version through Jan 24 and closure from Jan 25, 2027 (reopening not announced)",
+        "/rides: Autopia closing note no longer says gas cars retire by Feb 1; extension granted, no new deadline or closure dates",
+        "/rides: Redwood Creek Challenge Trail adds Jan 7-23, 2027 closure (back Jan 24)"
+      ],
+      "needsAshu": [
+        "/seasonal February card and /holidays + /seasonal January notes still say Autopia closes for Feb 1 and small world dates 'not yet announced'; Monday audit should update (small world closes Jan 25; Autopia extended, no date). Redwood Creek Jan 7-23 closure not on /seasonal yet",
+        "/itineraries: small world is a toddler staple; plans for Jan 25, 2027 onward need a closure warning (Monday audit)",
+        "Lamplight Lounge Boardwalk Dining reopening conflicts (MousePlanet/Undercover Tourist: Jan 18; Disney Tourist Blog: no hours through Feb 12). Post says check the app",
+        "Monsters Inc. closure timing conflicts (Undercover Tourist: permanently closing 2027; Disney Tourist Blog: not in early 2027, likely 2028-29). Post says no date announced",
+        "Pym Tasting Lab as a Doom bucket location is MickeyBlog only; post names Pym Test Kitchen only",
+        "Star Tours 40th anniversary Jan 9, 2027 is MousePlanet only; in Watching as unconfirmed",
+        "Candy cane dates after Dec 20 still conflict between sources; post says check the app",
+        "Hotel guest perks (outdoor movies Dec 21/23/28/30, Story Time With Santa through Dec 24) are Mickey Visit only; left out",
+        "Hotel strike: outcome of Dec 15/17 sessions unreported; check after Dec 21 session",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
+        "Firsthand note worth adding: is the $28.99 Doom bucket worth it for a young kid, and how bad Christmas week felt in the parks"
+      ]
     }
   ]
 }
