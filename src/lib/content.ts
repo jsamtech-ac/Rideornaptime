@@ -166,7 +166,7 @@ export const RIDES: Ride[] = [
     height: 'Any height',
     heightInches: null,
     closing:
-      'Holiday overlay (400,000 lights) through early January 2027, then a short January closure to remove it (dates not yet announced)',
+      'Holiday overlay (400,000 lights) through Jan 24, 2027, then closed from Jan 25 to remove it (reopening date not yet announced)',
     age2: 'must-do',
     age4: 'must-do',
     age6: 'must-do',
@@ -361,7 +361,7 @@ export const RIDES: Ride[] = [
     park: 'DL',
     height: '32" with adult / 54" to drive alone',
     closing:
-      'Gas cars retire by Feb 1, 2027 — expect a closure for the switch to electric (dates not yet announced)',
+      'State extension lets the gas cars keep running past Feb 1, 2027; the switch to electric is still coming (no new deadline or closure dates announced)',
     heightInches: 32,
     age2: 'skip',
     age4: 'skip',
@@ -849,7 +849,8 @@ export const RIDES: Ride[] = [
     park: 'DCA',
     height: 'Any height',
     heightInches: null,
-    closing: "Santa's spot (winter wonderland) at DCA through Dec 24",
+    closing:
+      "Santa's spot (winter wonderland) at DCA through Dec 24; trail closed Jan 7 – 23, 2027 (back Jan 24)",
     age2: 'maybe',
     age4: 'must-do',
     age6: 'must-do',
@@ -1249,7 +1250,7 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-14'
+export const RIDES_LAST_REVIEWED = '2026-12-20'
 export const SEASONAL_LAST_REVIEWED = '2026-12-16'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
 export const HOLIDAYS_LAST_REVIEWED = '2026-12-14'
