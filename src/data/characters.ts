@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-12-14'
+export const CHARACTERS_LAST_REVIEWED = '2026-12-21'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -105,7 +105,7 @@ export const DCA_LAND_INTROS: Record<string, string> = {
   'Buena Vista Street':
     'Mickey and friends greet guests along Buena Vista Street on a rotating basis — a good DCA backup if Town Square Theater is slammed. Through Jan 6, Miguel joins Mariachi Alegría de Disneyland for holiday songs here on select days.',
   'Hollywood Land':
-    'Anna & Elsa Royal Welcome is here — the most demanded meet at the resort. Mike & Sulley meet near the Monsters, Inc. attraction (closing 2027), and the Zootopia crew has been meeting on the Hollywood Backlot near the Studio Store since Nov 2025.',
+    'Anna & Elsa Royal Welcome is here — the most demanded meet at the resort. Mike & Sulley meet near the Monsters, Inc. attraction (slated to close, no date yet), and the Zootopia crew has been meeting on the Hollywood Backlot near the Studio Store since Nov 2025.',
   'San Fransokyo Square':
     'Baymax and Hiro greet outside the Hamada Bot Shop — one of the friendliest big-character meets for little kids. Check the app for times.',
   'Avengers Campus':
@@ -826,7 +826,7 @@ export const characters: Character[] = [
     kidAppeal: { age2: 'maybe', age4: 'must-meet', age6: 'must-meet', age8: 'great' },
     expectedLine: 'medium',
     notes:
-      "Sulley's costume is huge — some 2-year-olds love him as a giant teddy bear, others run. Pair with riding Monsters, Inc. which is closing in 2027.",
+      "Sulley's costume is huge — some 2-year-olds love him as a giant teddy bear, others run. Pair with riding Monsters, Inc., which is slated to close (no date announced yet).",
   },
   {
     id: 'russell-and-dug',
@@ -1291,6 +1291,6 @@ export const characters: Character[] = [
     kidAppeal: { age2: 'great', age4: 'must-meet', age6: 'must-meet', age8: 'great' },
     expectedLine: 'long',
     notes:
-      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Go on a weekday morning before school breaks start (by Dec 17) for the best wait.',
+      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Dec 24 is the last day for both, and this is winter-break week, so go right at park open for the best wait.',
   },
 ]

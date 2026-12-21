@@ -63,7 +63,7 @@ function stub(
  * Lightning Lane rules, even if nothing changed. Editing this file also moves the "Plan checked"
  * badge, which reads the file's last commit date.
  */
-export const ITINERARIES_LAST_REVIEWED = '2026-12-14'
+export const ITINERARIES_LAST_REVIEWED = '2026-12-21'
 
 export const dayTemplates: DayTemplate[] = [
   // ===== Disneyland (15) — populated in Session 2A =====
@@ -110,7 +110,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 60,
         type: 'ride',
         title: 'Stack Fantasyland: Dumbo, Small World, Alice',
-        body: "Four rides in 60 minutes if you move. Dumbo (10 min wait now, 45+ by 10 AM), Small World (15 min, AC, 15-min ride is the reset button), Alice (10 min). Skip the Carrousel unless your kid demands it — Storybook Land eats 25 minutes you don't have yet.",
+        body: "Four rides in 60 minutes if you move. Dumbo (10 min wait now, 45+ by 10 AM), Small World (15 min, AC, 15-min ride is the reset button), Alice (10 min). Skip the Carrousel unless your kid demands it — Storybook Land eats 25 minutes you don't have yet. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world', 'alice-in-wonderland'],
       },
       {
@@ -180,7 +180,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Book one more from bed: it's a small world or Star Tours",
-        body: 'Pick based on weather and your kid. Hot day → it\'s a small world (air-conditioned, 15-minute sit-down, and a second spin hits different after a nap). Kid 6+ who handles motion → Star Tours (40" required, random Star Wars scene every ride).',
+        body: "Pick based on weather and your kid. Hot day → it's a small world (air-conditioned, 15-minute sit-down, and a second spin hits different after a nap). Kid 6+ who handles motion → Star Tours (40\" required, random Star Wars scene every ride). Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so go with Star Tours or another Multi Pass ride.",
         llRideId: 'its-a-small-world',
       },
       {
@@ -262,7 +262,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 60,
         type: 'ride',
         title: 'Fantasyland stack: Dumbo + Small World',
-        body: 'Dumbo first — its line grows faster than anything else in Fantasyland. Small World after — 15 minutes of air-conditioning is the secret reset button. Skip the Carrousel unless your kid demands it; you have multiple days for the second-tier rides.',
+        body: "Dumbo first — its line grows faster than anything else in Fantasyland. Small World after — 15 minutes of air-conditioning is the secret reset button. Skip the Carrousel unless your kid demands it; you have multiple days for the second-tier rides. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world'],
       },
       {
@@ -670,7 +670,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Book Lightning Lane: it's a small world",
-        body: "Small world for ~9:45. Peter Pan has no Lightning Lane — it's a standby ride you're grabbing next, while the line is still short. Small world is the Fantasyland booking that saves you a 25–35 minute midmorning line.",
+        body: "Small world for ~9:45. Peter Pan has no Lightning Lane — it's a standby ride you're grabbing next, while the line is still short. Small world is the Fantasyland booking that saves you a 25–35 minute midmorning line. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
         llRideId: 'its-a-small-world',
       },
       {
@@ -831,7 +831,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Book Lightning Lane: it's a small world",
-        body: "Small world for ~9:45. Peter Pan has no Lightning Lane, so you're riding it standby next while the line is short — small world is the Fantasyland booking that keeps your morning moving.",
+        body: "Small world for ~9:45. Peter Pan has no Lightning Lane, so you're riding it standby next while the line is short — small world is the Fantasyland booking that keeps your morning moving. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
         llRideId: 'its-a-small-world',
       },
       {
@@ -1338,7 +1338,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 45,
         type: 'ride',
         title: 'Fantasyland stack: Dumbo, Small World, Alice',
-        body: "Three rides in 45 minutes if you sprint. Dumbo (line is now 40+ min — eat that today), Small World, Alice. Skip the dark rides (Snow White / Pinocchio / Mr. Toad) — those don't fit a blitz. Peter Pan has no Lightning Lane and runs 45+ by now; if it's non-negotiable, ride it late tonight — during the fireworks if there's a show, otherwise the last hour before close.",
+        body: "Three rides in 45 minutes if you sprint. Dumbo (line is now 40+ min — eat that today), Small World, Alice. Skip the dark rides (Snow White / Pinocchio / Mr. Toad) — those don't fit a blitz. Peter Pan has no Lightning Lane and runs 45+ by now; if it's non-negotiable, ride it late tonight — during the fireworks if there's a show, otherwise the last hour before close. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world', 'alice-in-wonderland'],
       },
       {
@@ -1946,7 +1946,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 75,
         type: 'ride',
         title: 'Stack Fantasyland: 4 rides in 75 minutes',
-        body: "Dumbo, Small World, Alice, Casey Jr. No-LL day means rope drop does 80% of the work. Skip the Carrousel (medium line, low payoff) and Storybook Land (25-minute time sink) — those don't fit a no-LL day.",
+        body: "Dumbo, Small World, Alice, Casey Jr. No-LL day means rope drop does 80% of the work. Skip the Carrousel (medium line, low payoff) and Storybook Land (25-minute time sink) — those don't fit a no-LL day. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: [
           'dumbo-the-flying-elephant',
           'its-a-small-world',
@@ -2067,7 +2067,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 60,
         type: 'ride',
         title: 'Fantasyland stack: Dumbo + Small World + Alice',
-        body: 'Three more rides before 9:30 if you move. Save Casey Jr. and Storybook Land for Day 2 — those eat morning time on a multi-day trip.',
+        body: "Three more rides before 9:30 if you move. Save Casey Jr. and Storybook Land for Day 2 — those eat morning time on a multi-day trip. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world', 'alice-in-wonderland'],
       },
       {
@@ -2192,7 +2192,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 45,
         type: 'ride',
         title: 'Fantasyland stack: Dumbo + Small World',
-        body: "Two rides before 10 AM. Dumbo first (line grows fastest), then Small World. Skip Carrousel + Storybook Land — both eat time you don't have without LL.",
+        body: "Two rides before 10 AM. Dumbo first (line grows fastest), then Small World. Skip Carrousel + Storybook Land — both eat time you don't have without LL. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world'],
       },
       {
@@ -2325,7 +2325,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 60,
         type: 'ride',
         title: 'Fantasyland: Dumbo + Small World + Alice',
-        body: "Three more rides before 10:15 if you move. Save the deep cuts for Day 2 — those don't fit without LL and you have multiple days.",
+        body: "Three more rides before 10:15 if you move. Save the deep cuts for Day 2 — those don't fit without LL and you have multiple days. Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so skip it and keep moving.",
         rideIds: ['dumbo-the-flying-elephant', 'its-a-small-world', 'alice-in-wonderland'],
       },
       {
@@ -3427,7 +3427,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Book DL Lightning Lane: it's a small world",
-        body: 'Book small world for ~12:45 — gives you time to walk over after lunch, and 15 air-conditioned minutes is the perfect pre-nap wind-down. (No more 11 AM gate on second-park LLs as of June 2026, so grab the window that fits your walk-over.)',
+        body: "Book small world for ~12:45 — gives you time to walk over after lunch, and 15 air-conditioned minutes is the perfect pre-nap wind-down. (No more 11 AM gate on second-park LLs as of June 2026, so grab the window that fits your walk-over.) Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
         llRideId: 'its-a-small-world',
       },
       {
@@ -3623,7 +3623,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 2,
         type: 'll-booking',
         title: "Book DL Lightning Lane: it's a small world",
-        body: "No 11 AM gate on second-park LLs since June 2026 — book small world for 12:45 to line up with your walk-over. (Peter Pan isn't on Lightning Lane; it gets the late-night standby slot tonight.)",
+        body: "No 11 AM gate on second-park LLs since June 2026 — book small world for 12:45 to line up with your walk-over. (Peter Pan isn't on Lightning Lane; it gets the late-night standby slot tonight.) Visiting from Jan 25, 2027? it's a small world is closed to remove its holiday overlay (reopening not yet announced), so book a different Multi Pass ride for this slot.",
         llRideId: 'its-a-small-world',
       },
       {

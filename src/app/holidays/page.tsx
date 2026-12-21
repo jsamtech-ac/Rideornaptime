@@ -74,7 +74,7 @@ const disneyland: HolidayItem[] = [
   {
     title: "it's a small world Holiday",
     fit: { label: 'Perfect for ages 2+' },
-    body: 'The ride gets holiday lights, a new soundtrack mash-up of "Jingle Bells" and "Deck the Halls," and a glowing facade at night. It\'s on Lightning Lane Multi Pass — worth booking because holiday lines run long. Runs through early January; the ride then closes briefly to remove the overlay (dates not yet announced).',
+    body: 'The ride gets holiday lights, a new soundtrack mash-up of "Jingle Bells" and "Deck the Halls," and a glowing facade at night. It\'s on Lightning Lane Multi Pass — worth booking because holiday lines run long. Runs through Jan 24, 2027; the ride then closes from Jan 25 to remove the overlay (reopening date not yet announced).',
   },
   {
     title: 'Haunted Mansion Holiday',
@@ -97,7 +97,7 @@ const disneyland: HolidayItem[] = [
   {
     title: 'Santa at the Toontown Trolley Barn',
     fit: { label: 'Ages 2–8' },
-    body: 'New location for 2026, Nov 13 – Dec 24. Go on a weekday morning before school breaks start (by Dec 17) for the shortest wait, and pair it with Runaway Railway next door.',
+    body: "New location for 2026, Nov 13 – Dec 24. It's winter-break week now, so go right at park open for the shortest wait before Santa's last day, and pair it with Runaway Railway next door.",
   },
   {
     title: 'Sleeping Beauty Castle & Main Street decor',
@@ -242,8 +242,9 @@ const closures = [
   'Grizzly River Run (DCA) — closes Jan 11, 2027 for refurbishment (reopening date not yet announced).',
   'Sailing Ship Columbia — closed Jan 18 – 21, 2027 (reopens Jan 22).',
   'Disneyland Railroad — closes Jan 18, 2027 for refurbishment (reopening date not yet announced).',
-  "it's a small world — closes for a stretch after the holiday overlay ends to remove it (dates not yet announced).",
-  'Autopia — gas cars must be retired by Feb 1, 2027; expect a closure for the electric switch.',
+  'Redwood Creek Challenge Trail (DCA) — closed Jan 7 – 23, 2027 (reopens Jan 24).',
+  "it's a small world — holiday version through Jan 24, then closed from Jan 25, 2027 to remove the overlay (reopening date not yet announced).",
+  'Autopia — a state extension lets the gas cars keep running past Feb 1, 2027 (no closure dates announced for the electric switch).',
 ]
 
 const faqs = [
@@ -257,7 +258,7 @@ const faqs = [
   },
   {
     q: 'What is the best week to visit Disneyland for the holidays with kids?',
-    a: 'With the season under way, Dec 14–17 is the best window left — full decor, Santa is out, and most schools are still in session, though crowds start climbing. After that, winter break crowds arrive. (Next year, the weekdays before Thanksgiving week are the sweet spot.) Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
+    a: 'With winter break under way, Jan 2–6 is the best window left — crowds ease as schools return and it is the last chance for the full holiday decor and shows (Santa wraps Dec 24). (Next year, the weekdays before Thanksgiving week are the sweet spot.) Avoid Thanksgiving week (Nov 23–29) and Dec 20 – Jan 1, when the parks often hit capacity.',
   },
   {
     q: 'Is Haunted Mansion Holiday scary for toddlers?',
@@ -339,8 +340,8 @@ export default function HolidaysPage() {
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Best week</div>
-          <div className="holiday-stat-value">Dec 14–17</div>
-          <div className="holiday-stat-note">Mon–Thu, last stretch before winter break</div>
+          <div className="holiday-stat-value">Jan 2–6</div>
+          <div className="holiday-stat-note">Crowds ease as schools return</div>
         </div>
         <div className="holiday-stat" role="listitem">
           <div className="holiday-stat-label">Avoid</div>
@@ -540,13 +541,13 @@ export default function HolidaysPage() {
           <div className="tip-card-header">
             <div className="tip-card-icon mint">🏨</div>
             <div>
-              <h3>Hotel deal for the early season</h3>
+              <h3>Hotel deal for the last days</h3>
             </div>
           </div>
           <p>
-            Disneyland Resort hotels are up to 20% off select stays of 3+ nights through Dec 18,
-            2026 (book by Dec 15) — a nice fit for the Dec 14–17 window. Staying close makes the nap
-            break easy.
+            The early-season hotel deal has ended. The next Disneyland Resort hotel offer is up to
+            20% off select Sunday through Thursday nights, Jan 4 – Feb 25, 2027 (book by Feb 17),
+            which covers the last three days of the season. Staying close makes the nap break easy.
           </p>
         </div>
 
