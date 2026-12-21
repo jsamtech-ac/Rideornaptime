@@ -565,6 +565,95 @@
         "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
         "Firsthand note worth adding: is the $28.99 Doom bucket worth it for a young kid, and how bad Christmas week felt in the parks"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "job": "content-audit",
+      "rotation": ["/seasonal", "/holidays"],
+      "pagesReviewed": [
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://travelhost.com/theme-parks/disneyland-january-2027-ride-closures-autopia-lamplight-lounge-deals",
+            "https://travel.yahoo.com/guides/united-states/california/anaheim/articles/disneyland-closes-nine-attractions-january-123700708.html",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/",
+            "https://mickeyblog.com/2026/12/19/update-disneylands-gas-powered-autopia-cars-are-sticking-around-a-little-longer"
+          ]
+        },
+        {
+          "page": "/characters",
+          "dateField": "CHARACTERS_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://www.micechat.com/449807-disneyland-update-christmas-cockroaches-doctor-doom-the-magic-key-lockout/",
+            "https://travelhost.com/theme-parks/disneyland-january-2027-ride-closures-autopia-lamplight-lounge-deals",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/"
+          ]
+        },
+        {
+          "page": "/itineraries",
+          "dateField": "ITINERARIES_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://travelhost.com/theme-parks/disneyland-january-2027-ride-closures-autopia-lamplight-lounge-deals",
+            "https://travel.yahoo.com/guides/united-states/california/anaheim/articles/disneyland-closes-nine-attractions-january-123700708.html",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/"
+          ]
+        },
+        {
+          "page": "/seasonal",
+          "dateField": "SEASONAL_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://travelhost.com/theme-parks/disneyland-january-2027-ride-closures-autopia-lamplight-lounge-deals",
+            "https://travel.yahoo.com/guides/united-states/california/anaheim/articles/disneyland-closes-nine-attractions-january-123700708.html",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://www.micechat.com/449807-disneyland-update-christmas-cockroaches-doctor-doom-the-magic-key-lockout/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/",
+            "https://mickeyblog.com/2026/12/19/update-disneylands-gas-powered-autopia-cars-are-sticking-around-a-little-longer"
+          ]
+        },
+        {
+          "page": "/holidays",
+          "dateField": "HOLIDAYS_LAST_REVIEWED",
+          "sources": [
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://travelhost.com/theme-parks/disneyland-january-2027-ride-closures-autopia-lamplight-lounge-deals",
+            "https://travel.yahoo.com/guides/united-states/california/anaheim/articles/disneyland-closes-nine-attractions-january-123700708.html",
+            "https://www.disneytouristblog.com/disneyland-refurbishment-calendar/",
+            "https://thedisneyscoop.com/its-a-small-world-holiday-closes-disneyland-january-25/",
+            "https://mickeyblog.com/2026/12/19/update-disneylands-gas-powered-autopia-cars-are-sticking-around-a-little-longer",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        }
+      ],
+      "changes": [
+        "/rides: Monsters, Inc. no longer says it closes in 2027; it is slated to close for expansion but no date is announced (TravelHost, Disney Tourist Blog). Other closure notes re-checked, unchanged",
+        "/characters: Monsters, Inc. mentions match the no-date status; Santa tip no longer points at the past pre-Dec 17 window (Dec 24 is the last day)",
+        "/itineraries: 12 small world blocks (Fantasyland stacks and Lightning Lane bookings) now warn it is closed from Jan 25, 2027 with no reopening date and give a swap",
+        "/itineraries (DCA 2-day FAQ): Grizzly River Run answer notes the closure from Jan 11, 2027",
+        "/seasonal: Holidays event note and January card give small world closure from Jan 25; January card adds Redwood Creek Challenge Trail Jan 7-23 and softens Lamplight Boardwalk Dining to dates vary; February card drops the Feb 1 Autopia closure (state extension, no dates)",
+        "/holidays: small world card and closures list give Jan 25 closure; closures list adds Redwood Creek Jan 7-23 and the Autopia extension; Santa tip, best-week stat tile and best-week FAQ moved off the past Dec 14-17 window to Jan 2-6; expired hotel deal replaced with the Jan 4-Feb 25, 2027 offer (book by Feb 17)"
+      ],
+      "needsAshu": [
+        "World of Color Jan 7 - Feb 18, 2027: every source says it returns Feb 19 but none gives the schedule in between. DCA itinerary evenings are built around World of Color with no dark-window warning. Check the Disneyland calendar and add a warning if it is dark (highest priority)",
+        "Hotel offer on /holidays (up to 20% off select Sun-Thu nights Jan 4 - Feb 25, 2027, book by Feb 17) reuses the Dec 20 roundup source; the Disney Parks Blog page could not be re-fetched this run. Quick confirm",
+        "Lamplight Lounge Boardwalk Dining reopening conflicts (MousePlanet: Jan 18; MiceChat: Jan 23 to TBA; Disney Tourist Blog: no hours through Feb 12). /seasonal now says dates vary; /food (not in rotation) still says Jan 18",
+        "Monsters, Inc. closure timing conflicts (Undercover Tourist earlier: 2027; Disney Tourist Blog: likely 2028-29; TravelHost: postponed). Pages now say no date announced",
+        "Plaza Inn character breakfast return still unconfirmed (/characters, /food)",
+        "Sailing Ship Columbia daily vs weekends-only schedule still unresolved (/rides says seasonal, some days)",
+        "Pixie Hollow (Tinker Bell meet) closed Tuesdays and Thursdays per MousePlanet only; no Tinker Bell entry on /characters",
+        "Star Tours 40th anniversary Jan 9 and Super Bowl Cavalcade Feb 15, 2027 are MousePlanet only; not on any page",
+        "Hotel strike: outcome of the Dec 21 bargaining session not yet reported",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified)",
+        "Bigger rewrite: /holidays needs its post-season version (or nav label swap) once the season ends Jan 6",
+        "Bigger rewrite: from Jan 25 the Disneyland Railroad and small world are both closed, so late-January toddler plans lose both big sit-down rides. A single late-January closures callout on /itineraries would beat per-block warnings (structural, your call)",
+        "Firsthand note worth adding: how Christmas week actually felt with little kids, and whether the $28.99 Doom bucket is worth it"
+      ]
     }
   ]
 }

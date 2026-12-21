@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     q: 'Should we ride Grizzly River Run on a 2-day DCA trip?',
-    a: 'Yes, on Day 2 only — and pack a poncho. 42" minimum. You will get soaked. Save it for the warmer of your two days; the AC-rides break right after warms you back up.',
+    a: 'Yes, on Day 2 only — and pack a poncho. 42" minimum. You will get soaked. Save it for the warmer of your two days; the AC-rides break right after warms you back up. Visiting from Jan 11, 2027? Grizzly River Run is closed for refurbishment (reopening not yet announced).',
   },
   {
     q: 'When should we book Lamplight Lounge for a 2-day DCA trip?',

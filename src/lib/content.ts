@@ -898,12 +898,12 @@ export const RIDES: Ride[] = [
     park: 'DCA',
     height: 'Any height',
     heightInches: null,
-    closing: 'Last chance — closing in 2027 (date not yet announced)',
+    closing: 'Last chance — slated to close for future expansion (date not yet announced)',
     age2: 'must-do',
     age4: 'must-do',
     age6: 'must-do',
     age8: 'maybe',
-    take: 'Gentle ride, Monsters characters are a hit. Disney says it closes permanently in 2027 (no date yet) to make way for future expansion, so ride it while you still can.',
+    take: "Gentle ride, Monsters characters are a hit. It's slated to close permanently to make way for future expansion, but no closure date has been announced, so ride it while you still can.",
     llType: 'MP',
     averageStandbyMin: { earlyMorning: 10, midMorning: 25, afternoon: 30, evening: 20 },
     riderSwitchUseful: false,
@@ -1250,10 +1250,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-20'
-export const SEASONAL_LAST_REVIEWED = '2026-12-16'
+export const RIDES_LAST_REVIEWED = '2026-12-21'
+export const SEASONAL_LAST_REVIEWED = '2026-12-21'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-12-14'
+export const HOLIDAYS_LAST_REVIEWED = '2026-12-21'
 
 export const PRIVACY_LAST_REVIEWED = '2026-04-22'
 
@@ -1340,7 +1340,7 @@ export const EVENTS_2026: SeasonalEvent[] = [
     whatItIs:
       "it's a small world Holiday and Haunted Mansion Holiday (its 25th year), Sleeping Beauty Castle snowfall, \"A Christmas Fantasy\" parade, Believe... in Holiday Magic fireworks, World of Color – Season of Light at DCA, holiday overlays on Mater's and Luigi's in Cars Land, and Santa (new this year: Santa moves to the Toontown Trolley Barn at Disneyland, plus Redwood Creek Challenge Trail at DCA, Nov 13 – Dec 24). Storytellers Café switches to Daisy's Holiday Pajama Party breakfast and Mickey's Christmas Carol Feast dinner.",
     kidNotes:
-      'Worth it but crowded. Go Mon–Thu between Nov 13 and Dec 18 — those are the best-value holiday weeks. Avoid Dec 20 – Jan 1: the parks routinely hit capacity and phase-close entry. The overlays come out in January: Haunted Mansion is closed Jan 11 – 21, 2027, and small world closes for a stretch (dates not yet announced).',
+      'Worth it but crowded. Go Mon–Thu between Nov 13 and Dec 18 — those are the best-value holiday weeks. Avoid Dec 20 – Jan 1: the parks routinely hit capacity and phase-close entry. The overlays come out in January: Haunted Mansion is closed Jan 11 – 21, 2027, and small world closes from Jan 25 (reopening not yet announced).',
     ctaCampaign: 'event_holidays',
     ctaLabel: 'Book a Holidays trip',
   },
@@ -1468,7 +1468,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'lunar-new-year', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion is closed Jan 11 – 21 to remove its holiday overlay (back Jan 22) and it's a small world closes for a stretch later in January (dates not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, Sailing Ship Columbia Jan 18 – 21, the Disneyland Railroad from Jan 18 (reopening not yet announced), and Grizzly River Run at DCA from Jan 11. At DCA, Lamplight Lounge is closed Jan 4 – 29 (Boardwalk Dining back Jan 18).",
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion is closed Jan 11 – 21 to remove its holiday overlay (back Jan 22) and it's a small world closes from Jan 25 (reopening not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, Sailing Ship Columbia Jan 18 – 21, the Disneyland Railroad from Jan 18 (reopening not yet announced), and Grizzly River Run at DCA from Jan 11. Also at DCA, Redwood Creek Challenge Trail is closed Jan 7 – 23 and Lamplight Lounge Jan 4 – 29 (Boardwalk Dining reopening dates vary, so check the app).",
   },
   {
     month: 'February',
@@ -1478,7 +1478,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['lunar-new-year', 'nighttime-returns', 'bluey', 'after-dark'],
     avoidDates: "Feb 13 – 15 (Presidents' Day weekend) — Valentine's + holiday combine",
     bestWindow: "Weekdays in early February, then the week after Presidents' Day",
-    desc: "Great until Presidents' Day weekend. Lunar New Year runs at DCA through Feb 21, and Remember… Dreams Come True, World of Color and the new Muppets show all start Feb 19. Mickey and pals debut new sun-themed outfits at DCA on Feb 22. Autopia's gas cars must be retired by Feb 1, so expect it to close for the switch to electric.",
+    desc: "Great until Presidents' Day weekend. Lunar New Year runs at DCA through Feb 21, and Remember… Dreams Come True, World of Color and the new Muppets show all start Feb 19. Mickey and pals debut new sun-themed outfits at DCA on Feb 22. Autopia got a state extension past the Feb 1 gas-car deadline, so it keeps running for now (no closure dates announced for the switch to electric).",
   },
   {
     month: 'March',
