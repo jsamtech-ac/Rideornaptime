@@ -1,3 +1,4 @@
+import ConsentSettingsLink from '@/components/ConsentSettingsLink'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -79,8 +80,8 @@ export default function PrivacyPage() {
           <p>
             Google Analytics 4 and Google Tag Manager record page views, approximate city-level
             location (IP-derived, not precise), device type, and how you got here (search, link,
-            direct). If you reject cookies in the banner, these run in &ldquo;cookieless&rdquo; mode
-            — aggregate pings only, no ID on you.
+            direct). If you opt out, these run in &ldquo;cookieless&rdquo; mode — aggregate pings
+            only, no ID on you.
           </p>
         </div>
 
@@ -151,8 +152,9 @@ export default function PrivacyPage() {
             <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
               Google&apos;s privacy policy
             </a>{' '}
-            covers what they do with the data. We run Consent Mode v2 with default-deny — nothing
-            fires until you choose.
+            covers what they do with the data. We run Consent Mode v2: in the EU, UK and Switzerland
+            nothing is stored until you accept; elsewhere analytics is on by default and you can opt
+            out anytime. Advertising signals are always off.
           </p>
         </div>
 
@@ -190,7 +192,9 @@ export default function PrivacyPage() {
           <h2>Cookies &amp; tracking</h2>
         </div>
         <p className="section-intro">
-          Strictly-necessary cookies (none today) and analytics cookies (opt-in via the banner).
+          Strictly-necessary cookies (none today) and analytics cookies. In the EU, UK and
+          Switzerland analytics is opt-in; everywhere else it&apos;s on by default with an easy
+          opt-out.
         </p>
 
         <div className="tip-card">
@@ -199,18 +203,20 @@ export default function PrivacyPage() {
             <h3>Analytics cookies</h3>
           </div>
           <p>
-            When you accept, Google Analytics sets <code>_ga</code> and <code>_ga_*</code> cookies
-            (expire after ~2 years) that generate an anonymous client ID. If you reject, those
-            cookies are never set — GA runs in Consent Mode v2 &ldquo;cookieless ping&rdquo; mode,
-            which gives us only aggregate counts with no identifier on you.
+            When analytics is on, Google Analytics sets <code>_ga</code> and <code>_ga_*</code>{' '}
+            cookies (expire after ~2 years) that generate an anonymous client ID. If you reject (or
+            your browser sends a Global Privacy Control signal), those cookies aren&apos;t set — GA
+            runs in Consent Mode v2 &ldquo;cookieless ping&rdquo; mode, which gives us only
+            aggregate counts with no identifier on you. We don&apos;t run ads and we never sell or
+            share your data.
           </p>
         </div>
 
         <div className="callout pro">
           <div className="callout-label">Change your mind?</div>
           <p>
-            Clear <code>ror_consent</code> in your browser&apos;s local storage and reload — the
-            banner will come back. Or change your browser&apos;s cookie settings at any time.
+            Use <ConsentSettingsLink className="consent-settings-inline" /> in the footer (or right
+            here) to accept or reject at any time. Your browser&apos;s cookie settings work too.
           </p>
         </div>
       </section>

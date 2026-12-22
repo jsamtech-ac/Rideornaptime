@@ -83,8 +83,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="consent-default" strategy="beforeInteractive">
           {`window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
+          // EEA, UK and Switzerland: opt-in. Nothing is stored until the visitor accepts.
           gtag('consent', 'default', {
             analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            wait_for_update: 500,
+            region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+          });
+          // Everywhere else (US model): first-party analytics on by default, opt-out via the
+          // banner or footer. Ad signals stay denied: we run no ads and never sell or share data.
+          gtag('consent', 'default', {
+            analytics_storage: 'granted',
             ad_storage: 'denied',
             ad_user_data: 'denied',
             ad_personalization: 'denied',
@@ -92,13 +103,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           });
           try {
             var saved = window.localStorage.getItem('ror_consent');
-            if (saved === 'granted') {
-              gtag('consent', 'update', {
-                analytics_storage: 'granted',
-                ad_storage: 'granted',
-                ad_user_data: 'granted',
-                ad_personalization: 'granted'
-              });
+            var gpc = navigator.globalPrivacyControl === true;
+            if (saved === 'denied' || (gpc && saved !== 'granted')) {
+              // Explicit rejection, or a Global Privacy Control signal, turns analytics off.
+              gtag('consent', 'update', { analytics_storage: 'denied' });
+            } else if (saved === 'granted') {
+              gtag('consent', 'update', { analytics_storage: 'granted' });
             }
           } catch (e) {}`}
         </Script>

@@ -1255,7 +1255,7 @@ export const SEASONAL_LAST_REVIEWED = '2026-12-21'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
 export const HOLIDAYS_LAST_REVIEWED = '2026-12-21'
 
-export const PRIVACY_LAST_REVIEWED = '2026-04-22'
+export const PRIVACY_LAST_REVIEWED = '2026-12-21'
 
 export const EVENTS_2026: SeasonalEvent[] = [
   {

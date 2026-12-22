@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { NAV_GROUPS } from '@/lib/content'
 import ContactForm from './ContactForm'
+import ConsentSettingsLink from './ConsentSettingsLink'
 
 const FOOTER_LINKS = NAV_GROUPS.flatMap((g) => g.items)
 
@@ -18,6 +19,7 @@ export default function Footer() {
       </div>
       <div className="footer-legal-links">
         <Link href="/privacy">Privacy</Link>
+        <ConsentSettingsLink />
       </div>
       <div className="footer-disclaimer">
         This site is not affiliated with, endorsed by, or sponsored by The Walt Disney Company or
