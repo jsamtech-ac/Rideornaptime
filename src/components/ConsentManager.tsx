@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 
 const STORAGE_KEY = 'ror_consent'
+export const OPEN_CONSENT_EVENT = 'ror:open-consent'
 
 type Decision = 'granted' | 'denied'
 
@@ -15,13 +16,8 @@ declare global {
 }
 
 function updateConsent(decision: Decision) {
-  const value = decision === 'granted' ? 'granted' : 'denied'
-  const payload = {
-    analytics_storage: value,
-    ad_storage: value,
-    ad_user_data: value,
-    ad_personalization: value,
-  }
+  // Only analytics is ever toggled. Ad signals stay denied: the site runs no ads.
+  const payload = { analytics_storage: decision === 'granted' ? 'granted' : 'denied' }
   if (typeof window !== 'undefined') {
     window.dataLayer = window.dataLayer ?? []
     if (window.gtag) {
@@ -64,8 +60,12 @@ export default function ConsentManager() {
       timeoutId = setTimeout(check, 500)
     }
 
+    const reopen = () => setVisible(true)
+    window.addEventListener(OPEN_CONSENT_EVENT, reopen)
+
     return () => {
       cancelled = true
+      window.removeEventListener(OPEN_CONSENT_EVENT, reopen)
       if (timeoutId !== undefined) clearTimeout(timeoutId)
       if (idleHandle !== undefined && typeof idleWindow.cancelIdleCallback === 'function') {
         idleWindow.cancelIdleCallback(idleHandle)
@@ -86,9 +86,8 @@ export default function ConsentManager() {
   return (
     <div className="consent-banner" role="region" aria-label="Cookie consent">
       <p className="consent-banner-text">
-        We use cookies for analytics (Google Analytics + Google Tag Manager) to understand which
-        guides actually help families. Choose what you&apos;re comfortable with — we don&apos;t sell
-        data.{' '}
+        We use Google Analytics cookies to see which guides actually help families. No ads, and we
+        never sell or share your data. You can change this anytime from the footer.{' '}
         <Link href="/privacy" className="consent-banner-link">
           See our privacy policy
         </Link>
