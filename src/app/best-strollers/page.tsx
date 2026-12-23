@@ -6,6 +6,7 @@ import ArticleJsonLd from '@/components/ArticleJsonLd'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/ItemListJsonLd'
 import TicketsCTA from '@/components/TicketsCTA'
+import AffiliateLink from '@/components/AffiliateLink'
 import { SITE_URL } from '@/lib/content'
 import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
 
@@ -193,10 +194,10 @@ function PickCard({ p }: { p: Pick }) {
         </div>
       </div>
 
-      <a
+      <AffiliateLink
         href={p.link}
-        target="_blank"
-        rel="sponsored noopener"
+        partner="amazon"
+        placement={`stroller_${p.name}_image`}
         style={{
           display: 'block',
           marginTop: '1rem',
@@ -214,7 +215,7 @@ function PickCard({ p }: { p: Pick }) {
           sizes="(max-width: 768px) 90vw, 480px"
           style={{ maxWidth: '100%', height: 'auto', maxHeight: '260px', objectFit: 'contain' }}
         />
-      </a>
+      </AffiliateLink>
 
       <p style={{ marginTop: '0.75rem' }}>
         <strong>Key callouts:</strong>
@@ -229,15 +230,15 @@ function PickCard({ p }: { p: Pick }) {
         <strong>Honest take:</strong> {p.honest}
       </p>
 
-      <a
+      <AffiliateLink
         href={p.link}
-        target="_blank"
-        rel="sponsored noopener"
+        partner="amazon"
+        placement={`stroller_${p.name}_button`}
         className="tickets-cta-btn primary"
         style={{ marginTop: '0.75rem', display: 'inline-block' }}
       >
         Check Price on Amazon →
-      </a>
+      </AffiliateLink>
     </div>
   )
 }

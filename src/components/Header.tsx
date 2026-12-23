@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
+import AffiliateLink from '@/components/AffiliateLink'
 import { NAV_GROUPS, type NavGroup } from '@/lib/content'
 
 function isGroupActive(group: NavGroup, pathname: string) {
@@ -117,14 +118,14 @@ export default function Header() {
           {NAV_GROUPS.map((group) => (
             <DesktopGroup key={group.label} group={group} pathname={pathname} />
           ))}
-          <a
+          <AffiliateLink
             href="https://www.getawaytoday.com?referrerid=9474&utm_source=rideornaptime&utm_medium=affiliate&utm_campaign=navbar"
-            target="_blank"
-            rel="sponsored noopener"
+            partner="getawaytoday"
+            placement="nav_desktop"
             className="nav-cta"
           >
             Buy Cheap Tix
-          </a>
+          </AffiliateLink>
         </div>
 
         <div className={`nav-mobile ${navOpen ? 'open' : ''}`}>
@@ -154,14 +155,14 @@ export default function Header() {
             </section>
           ))}
           <section className="nav-mobile-group">
-            <a
+            <AffiliateLink
               href="https://www.getawaytoday.com?referrerid=9474&utm_source=rideornaptime&utm_medium=affiliate&utm_campaign=navbar"
-              target="_blank"
-              rel="sponsored noopener"
+              partner="getawaytoday"
+              placement="nav_mobile"
               className="nav-cta nav-cta-mobile"
             >
               Buy Cheap Tix
-            </a>
+            </AffiliateLink>
           </section>
         </div>
       </div>

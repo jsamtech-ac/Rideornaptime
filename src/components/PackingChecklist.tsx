@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
+import AffiliateLink from '@/components/AffiliateLink'
 import { PACKING_LIST, type PackingItem } from '@/lib/content'
 
 function ChecklistItem({ item }: { item: PackingItem }) {
@@ -22,10 +23,11 @@ function ChecklistItem({ item }: { item: PackingItem }) {
           // Stop propagation so tapping a product doesn't also tick the row off.
           <div className="packing-products" onClick={(e) => e.stopPropagation()}>
             {item.affiliates.map((a, i) => (
-              <a
+              <AffiliateLink
                 key={i}
                 href={a.href}
-                target="_blank"
+                partner="amazon"
+                placement={`packing_${item.item}`}
                 rel="sponsored nofollow noopener noreferrer"
                 className="packing-product"
                 aria-label={`Check price on Amazon — ${a.label}`}
@@ -36,7 +38,7 @@ function ChecklistItem({ item }: { item: PackingItem }) {
                   </span>
                 )}
                 <span className="packing-product-cta">Check Price on Amazon →</span>
-              </a>
+              </AffiliateLink>
             ))}
           </div>
         )}
