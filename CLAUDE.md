@@ -38,7 +38,7 @@ Tests: **no unit-test runner** (no Jest/Vitest). Only Playwright a11y/E2E in
 - Content is file-based: structured TS in `src/data`/`src/lib`, news as MDX. No database.
 - Design system is CSS custom properties in `globals.css` (`--sun`, `--sky`, `--space-*`, `--radius-*`); no Tailwind. Fonts via `next/font`.
 - Age-keyed data uses `age2/age4/age6/age8` with `Verdict` unions (`'must-do' | 'maybe' | 'skip'`).
-- Affiliate links go through `AffiliateLink.tsx`/`AffiliateCTA.tsx`: `rel="sponsored nofollow noopener"`, `target="_blank"`, and a GTM `affiliate_click` dataLayer push. Keep FTC disclosure intact.
+- Affiliate links render through the shared `AffiliateLink.tsx` client anchor (used by `AffiliateCTA.tsx` and `TicketsCTA.tsx`): it applies `rel="sponsored nofollow noopener"`, `target="_blank"`, and pushes an `affiliate_click` event to the GTM dataLayer (`affiliate_partner`, `affiliate_placement`, `affiliate_href`, `page_path`). Any new affiliate link must go through `AffiliateLink` so tracking and rel apply. Keep FTC disclosure intact.
 - Path alias `@/*` → `src/*`.
 - Only env var is `RESEND_API_KEY` (in `.env.local`, uncommitted); GTM/GA IDs are hardcoded in `src/app/layout.tsx`.
 - `main` is PR-only; Vercel auto-deploys it. `next.config.js` uses `output: 'standalone'` and redirects www → apex.

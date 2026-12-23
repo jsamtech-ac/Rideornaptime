@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import AffiliateLink from '@/components/AffiliateLink'
 import { getAwayTodayUrl } from '@/lib/affiliate'
 
 type Partner = 'getawaytoday' | 'undercovertourist' | 'amazon'
@@ -95,15 +96,15 @@ export default function AffiliateCTA({ partner, headline, body, cta, campaign }:
       ) : null}
       <h3 className="affiliate-cta-headline">{h}</h3>
       <p className="affiliate-cta-body">{p}</p>
-      <a
+      <AffiliateLink
         href={href}
-        target="_blank"
-        rel="sponsored noopener"
+        partner={partner}
+        placement={campaign ?? `cta_${partner}`}
         className="affiliate-cta-link"
         aria-label={`${h} (affiliate link, opens in a new tab)`}
       >
         {c}
-      </a>
+      </AffiliateLink>
     </aside>
   )
 }
