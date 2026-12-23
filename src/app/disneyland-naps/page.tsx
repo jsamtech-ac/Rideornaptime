@@ -8,6 +8,7 @@ import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/ItemListJsonLd'
 import TicketsCTA from '@/components/TicketsCTA'
 import UpdatedBadge from '@/components/UpdatedBadge'
+import AffiliateLink from '@/components/AffiliateLink'
 import { SITE_URL } from '@/lib/content'
 import { getAwayTodayUrl } from '@/lib/affiliate'
 import { getLastModified, getLastModifiedDate } from '@/lib/getLastModified'
@@ -285,13 +286,13 @@ export default function DisneylandNapsPage() {
           <p>
             Get Away Today bundles hotels near the gate with discounted tickets, and code{' '}
             <strong>RIDETIME</strong> takes $10 off.{' '}
-            <a
+            <AffiliateLink
               href={getAwayTodayUrl('naps-hotels')}
-              target="_blank"
-              rel="sponsored nofollow noopener"
+              partner="getawaytoday"
+              placement="naps_hotels"
             >
               See walkable hotel packages →
-            </a>
+            </AffiliateLink>
           </p>
         </div>
       </section>
@@ -348,15 +349,16 @@ export default function DisneylandNapsPage() {
               </div>
             </div>
             <p>{g.why}</p>
-            <a
+            <AffiliateLink
               href={g.link}
-              target="_blank"
+              partner="amazon"
+              placement={`naps_gear_${g.name}`}
               rel="sponsored nofollow noopener"
               className="tickets-cta-btn primary"
               style={{ marginTop: '0.75rem', display: 'inline-block' }}
             >
               Check Price on Amazon →
-            </a>
+            </AffiliateLink>
           </div>
         ))}
       </section>
