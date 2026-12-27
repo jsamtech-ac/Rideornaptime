@@ -1,42 +1,42 @@
 {
-  "weekOf": "2026-12-20",
-  "lastUpdated": "2026-12-20T12:48:21Z",
+  "weekOf": "2026-12-27",
+  "lastUpdated": "2026-12-27T12:51:35Z",
   "ticker": [
     {
       "id": "1",
-      "headline": "\"it's a small world\" closes January 25, 2027, with no reopening date",
-      "tag": "🌍 Ride Status",
-      "link": "/news/disneyland-news-families-week-of-december-20-2026",
+      "headline": "New Year's Eve: Disneyland open to 2 AM, fireworks at 9 PM and midnight",
+      "tag": "🎆 Plan Update",
+      "link": "/news/disneyland-news-families-week-of-december-27-2026",
       "priority": 1
     },
     {
       "id": "2",
-      "headline": "Autopia's gas cars get a state extension past February 1",
-      "tag": "🚗 Ride Status",
-      "link": "/news/disneyland-news-families-week-of-december-20-2026",
+      "headline": "Disneyland Railroad closure moves a day later, to January 19",
+      "tag": "🚂 Ride Status",
+      "link": "/news/disneyland-news-families-week-of-december-27-2026",
       "priority": 2
     },
     {
       "id": "3",
-      "headline": "Doctor Doom throne popcorn bucket on sale at DCA for $28.99",
-      "tag": "🍿 Food",
-      "link": "/news/disneyland-news-families-week-of-december-20-2026",
+      "headline": "Holidays end January 6; World of Color returns February 19",
+      "tag": "🎄 Seasonal",
+      "link": "/news/disneyland-news-families-week-of-december-27-2026",
       "priority": 3
     },
     {
       "id": "4",
-      "headline": "Redwood Creek Challenge Trail closed January 7 to 23, back January 24",
-      "tag": "🌲 Closure",
-      "link": "/news/disneyland-news-families-week-of-december-20-2026",
+      "headline": "Mickey and Minnie get Luke and Leia looks for Star Wars' 50th in 2027",
+      "tag": "👀 Watching",
+      "link": "/news/disneyland-news-families-week-of-december-27-2026",
       "priority": 4
     },
     {
       "id": "5",
-      "headline": "Disneyland hotel workers: no strike date, talks resume December 21",
+      "headline": "Disneyland hotel workers: still no strike date after December caravan",
       "tag": "🏨 Hotels",
-      "link": "/news/disneyland-news-families-week-of-december-20-2026",
+      "link": "/news/disneyland-news-families-week-of-december-27-2026",
       "priority": 5
     }
   ],
-  "currentPostSlug": "disneyland-news-families-week-of-december-20-2026"
+  "currentPostSlug": "disneyland-news-families-week-of-december-27-2026"
 }

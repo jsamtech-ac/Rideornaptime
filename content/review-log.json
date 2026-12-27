@@ -654,6 +654,64 @@
         "Bigger rewrite: from Jan 25 the Disneyland Railroad and small world are both closed, so late-January toddler plans lose both big sit-down rides. A single late-January closures callout on /itineraries would beat per-block warnings (structural, your call)",
         "Firsthand note worth adding: how Christmas week actually felt with little kids, and whether the $28.99 Doom bucket is worth it"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "job": "weekly-roundup",
+      "post": "content/news/posts/2026-12-27.mdx",
+      "pagesReviewed": [
+        {
+          "page": "/news/disneyland-news-families-week-of-december-27-2026",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://www.themeparkiq.com/disneyland/refurbishment-schedule",
+            "https://piratesandprincesses.net/disneyland-new-years-eve-2026-hours-fireworks-and-parade/",
+            "https://www.enchantedinsider.com/new-years-eve-at-disneyland-2026-fireworks-crowds-hours-survival-tips/",
+            "https://disneyland.disney.go.com/entertainment/disney-california-adventure/world-of-color-season-of-light/",
+            "https://disneyland.disney.go.com/entertainment/disney-california-adventure/world-of-color-one/",
+            "https://mouseplanet.com/disneyland-resort-update-for-december-21-2026/53654/",
+            "https://wdwnt.com/2026/12/hundreds-of-disney-workers-community-allies-organize-roving-protest-around-disneyland-resort/",
+            "https://www.travelerstoday.com/articles/61646/20261218/disneyland-hotels-workers-can-strike-any-day-over-healthcare-changes-no-date-set.htm",
+            "https://www.disneytouristblog.com/refurbishment-season-starts-soon-at-disneyland-with-12-new-closures-in-early-2027/",
+            "https://piratesandprincesses.net/every-disneyland-ride-closing-in-january-2027-with-dates/",
+            "https://www.undercovertourist.com/blog/disneyland-refurbishments-closings/",
+            "https://wdwnt.com/2026/12/mark-twain-riverboat-reopening-date-revealed-for-disneyland/",
+            "https://chipandco.com/mickey-minnie-debut-star-wars-looks-50th-anniversary-666913",
+            "https://blogmickey.com/2026/12/star-wars-50th-new-mickey-minnie-costumes-coming-to-disney-parks-in-2027/",
+            "https://piratesandprincesses.net/duffy-and-shelliemay-debut-at-disneylands-lunar-new-year-in-2027/",
+            "https://www.undercovertourist.com/blog/lunar-new-year-disney-california-adventure/",
+            "https://disneyland.disney.go.com/offers-discounts/southern-california-resident-ticket-2027/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        },
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://www.themeparkiq.com/disneyland/refurbishment-schedule"
+          ]
+        }
+      ],
+      "changes": [
+        "New roundup for week of December 27, 2026 (lead: New Year's Eve hours 8 AM-2 AM at Disneyland, fireworks 9 PM and midnight; Disneyland Railroad closure moved from Jan 18 to Jan 19, 2027)",
+        "Ticker updated to the new post's five headlines",
+        "/rides: Disneyland Railroad closing note now says closes Jan 19, 2027 (was Jan 18; reopening not announced)"
+      ],
+      "needsAshu": [
+        "Confirm in the Disneyland app that the Disneyland Railroad's last operating day is Jan 18, 2027 (closure Jan 19). Sources: Mickey Visit + ThemeParkIQ; Disney Tourist Blog, Undercover Tourist and Pirates & Princesses still say Jan 18 but predate the Dec 23 change",
+        "/seasonal January card (content.ts) and /holidays closures list (src/app/holidays/page.tsx) still say Railroad closes Jan 18; Monday audit should update to Jan 19 (roundup did not touch those pages)",
+        "New Year's Eve Dec 31, 2026 hours/fireworks come from Pirates & Princesses and Enchanted Insider reading Disney's calendar; Disney's calendar page didn't render for verification. Quick check in the app",
+        "Mark Twain Riverboat: ThemeParkIQ shows Jan 12-15, 2027 (changed ~Dec 26); all other sources say Jan 11-14. Pages still say Jan 11-14; in Watching as unconfirmed",
+        "it's a small world: ThemeParkIQ shows Jan 25-Feb 4, 2027 (reopening ~Feb 5); no other source. Also Disney's own small world page still lists the holiday version through Jan 6 while trackers show it through Jan 24, and Undercover Tourist lists a Jan 7 closure. Pages keep Jan 25",
+        "Blue Bayou and River Belle Terrace closed Jan 18-21, 2027 per ThemeParkIQ only; left out",
+        "Dec 31 one-day ticket price ($224) and Magic Key NYE blockouts (all tiers vs varies by tier) not verified; left out",
+        "World of Color Jan 7-Feb 18: post says it's not on the calendar after Jan 6 and returns Feb 19 (Disney pages give Season of Light through Jan 6 and no ONE return date). DCA itinerary evenings still need a dark-window warning (Monday audit)",
+        "Lamplight Lounge Boardwalk Dining reopening still conflicts (Jan 18 vs no hours through Feb 12); post says check the app",
+        "Hotel strike: Dec 21 session outcome still unreported; caravan Dec 23 is WDWNT only (post mentions it with the multi-sourced no-strike-date fact)",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
+        "Firsthand note worth adding: New Year's Eve with little kids (did you do the 9 PM show and leave?)"
+      ]
     }
   ]
 }
