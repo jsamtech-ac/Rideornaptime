@@ -97,7 +97,7 @@ const disneyland: HolidayItem[] = [
   {
     title: 'Santa at the Toontown Trolley Barn',
     fit: { label: 'Ages 2–8' },
-    body: "New location for 2026, Nov 13 – Dec 24. It's winter-break week now, so go right at park open for the shortest wait before Santa's last day, and pair it with Runaway Railway next door.",
+    body: "New location for 2026, Nov 13 – Dec 24. Santa's 2026 visits are over. The next holiday season starts Nov 12, 2027; when Santa is in, go right at park open and pair it with Runaway Railway next door.",
   },
   {
     title: 'Sleeping Beauty Castle & Main Street decor',
@@ -241,7 +241,7 @@ const closures = [
   'Mark Twain Riverboat — closed Jan 11 – 14, 2027 (reopens Jan 15).',
   'Grizzly River Run (DCA) — closes Jan 11, 2027 for refurbishment (reopening date not yet announced).',
   'Sailing Ship Columbia — closed Jan 18 – 21, 2027 (reopens Jan 22).',
-  'Disneyland Railroad — closes Jan 18, 2027 for refurbishment (reopening date not yet announced).',
+  'Disneyland Railroad — closes Jan 19, 2027 for refurbishment (reopening date not yet announced).',
   'Redwood Creek Challenge Trail (DCA) — closed Jan 7 – 23, 2027 (reopens Jan 24).',
   "it's a small world — holiday version through Jan 24, then closed from Jan 25, 2027 to remove the overlay (reopening date not yet announced).",
   'Autopia — a state extension lets the gas cars keep running past Feb 1, 2027 (no closure dates announced for the electric switch).',
