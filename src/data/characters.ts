@@ -1,5 +1,5 @@
 /** Bump whenever character locations, dining, or seasonal dates are re-checked. */
-export const CHARACTERS_LAST_REVIEWED = '2026-12-21'
+export const CHARACTERS_LAST_REVIEWED = '2026-12-28'
 
 export type CharacterPark = 'DL' | 'DCA'
 
@@ -1291,6 +1291,6 @@ export const characters: Character[] = [
     kidAppeal: { age2: 'great', age4: 'must-meet', age6: 'must-meet', age8: 'great' },
     expectedLine: 'long',
     notes:
-      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Dec 24 is the last day for both, and this is winter-break week, so go right at park open for the best wait.',
+      'Santa moved to the Toontown Trolley Barn this year — easy to pair with a Runaway Railway ride. The DCA Santa at Redwood Creek is usually the shorter line. Both wrapped for 2026 on Dec 24; next season starts Nov 12, 2027, so check the app then for dates and go right at park open for the best wait.',
   },
 ]

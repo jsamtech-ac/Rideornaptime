@@ -63,7 +63,7 @@ function stub(
  * Lightning Lane rules, even if nothing changed. Editing this file also moves the "Plan checked"
  * badge, which reads the file's last commit date.
  */
-export const ITINERARIES_LAST_REVIEWED = '2026-12-21'
+export const ITINERARIES_LAST_REVIEWED = '2026-12-28'
 
 export const dayTemplates: DayTemplate[] = [
   // ===== Disneyland (15) — populated in Session 2A =====
@@ -2488,7 +2488,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue NOW',
-        body: 'Opens 12:00 PM sharp in the Disneyland app. You must be tapped into DCA to join. Kids 3+ each need their own virtual queue slot; under 3 do not. Slots can run out in under a minute on busy days — have the app open at 11:59 and tap refresh.',
+        body: 'Opens 12:00 PM sharp in the Disneyland app. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead. You must be tapped into DCA to join. Kids 3+ each need their own virtual queue slot; under 3 do not. Slots can run out in under a minute on busy days — have the app open at 11:59 and tap refresh.',
       },
       {
         id: 'lunch',
@@ -2647,7 +2647,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue',
-        body: "Opens 12:00 PM in the app. Must be tapped into DCA. Day 1 evening = World of Color, so don't skip this.",
+        body: "Opens 12:00 PM in the app. Must be tapped into DCA. Day 1 evening = World of Color, so don't skip this. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead.",
       },
       {
         id: 'tsmm',
@@ -2806,7 +2806,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue',
-        body: 'Last DCA evening = World of Color one more time. Same drill: 12:00 PM sharp.',
+        body: 'Last DCA evening = World of Color one more time. Same drill: 12:00 PM sharp. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead.',
       },
       {
         id: 'lunch',
@@ -2974,7 +2974,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue',
-        body: 'Blitz at DCA still needs the WoC virtual queue. 12:00 PM in the app.',
+        body: 'Blitz at DCA still needs the WoC virtual queue. 12:00 PM in the app. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead.',
       },
       {
         id: 'tsmm',
@@ -3152,7 +3152,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue',
-        body: '12:00 PM in the app.',
+        body: '12:00 PM in the app. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead.',
       },
       {
         id: 'tsmm',
@@ -3275,7 +3275,7 @@ export const dayTemplates: DayTemplate[] = [
         durationMin: 5,
         type: 'tip',
         title: 'Join World of Color virtual queue',
-        body: "12:00 PM in the app. Must be tapped into DCA. No LL, but this virtual queue is FREE — don't skip it.",
+        body: "12:00 PM in the app. Must be tapped into DCA. No LL, but this virtual queue is FREE — don't skip it. Visiting Jan 7 – Feb 18, 2027? Season of Light ends Jan 6 and World of Color does not return until Feb 19, so check the app and plan an early night instead.",
       },
       {
         id: 'lunch',

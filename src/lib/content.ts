@@ -1250,10 +1250,10 @@ export const PACKING_LIST: PackingItem[] = [
 ]
 
 /** Bump whenever ride statuses, LL tiers, or closures in RIDES are re-checked. */
-export const RIDES_LAST_REVIEWED = '2026-12-27'
-export const SEASONAL_LAST_REVIEWED = '2026-12-21'
+export const RIDES_LAST_REVIEWED = '2026-12-28'
+export const SEASONAL_LAST_REVIEWED = '2026-12-28'
 /** Bump whenever the /holidays guide's dates, shows, or deals are re-checked. */
-export const HOLIDAYS_LAST_REVIEWED = '2026-12-21'
+export const HOLIDAYS_LAST_REVIEWED = '2026-12-28'
 
 export const PRIVACY_LAST_REVIEWED = '2026-12-21'
 
@@ -1468,7 +1468,7 @@ export const SEASONS: SeasonMonth[] = [
     eventsActive: ['holidays', 'lunar-new-year', 'bluey', 'after-dark'],
     bestWindow: "Jan 5 – Jan 21 (after the New Year's crash, before Lunar New Year)",
     avoidDates: 'Jan 1 – Jan 3 (holiday-week tail) and Jan 16 – 18 (MLK weekend)',
-    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion is closed Jan 11 – 21 to remove its holiday overlay (back Jan 22) and it's a small world closes from Jan 25 (reopening not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, Sailing Ship Columbia Jan 18 – 21, the Disneyland Railroad from Jan 18 (reopening not yet announced), and Grizzly River Run at DCA from Jan 11. Also at DCA, Redwood Creek Challenge Trail is closed Jan 7 – 23 and Lamplight Lounge Jan 4 – 29 (Boardwalk Dining reopening dates vary, so check the app).",
+    desc: "Post-holiday lull. Short lines, cool weather, often the best-value month of the year. Holidays wrap Jan 6, and Lunar New Year opens at DCA on Jan 22. Haunted Mansion is closed Jan 11 – 21 to remove its holiday overlay (back Jan 22) and it's a small world closes from Jan 25 (reopening not yet announced). Snow White and Pinocchio are closed Jan 4 – 7, Mark Twain Riverboat Jan 11 – 14, Sailing Ship Columbia Jan 18 – 21, the Disneyland Railroad from Jan 19 (reopening not yet announced), and Grizzly River Run at DCA from Jan 11. Also at DCA, Redwood Creek Challenge Trail is closed Jan 7 – 23 and Lamplight Lounge Jan 4 – 29 (Boardwalk Dining reopening dates vary, so check the app).",
   },
   {
     month: 'February',

@@ -712,6 +712,99 @@
         "Confirm RIDETIME promo code at Get Away Today (still unverified, left out again)",
         "Firsthand note worth adding: New Year's Eve with little kids (did you do the 9 PM show and leave?)"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "job": "content-audit",
+      "rotation": ["/first-visit", "/fireworks", "/seasonal", "/holidays"],
+      "pagesReviewed": [
+        {
+          "page": "/rides",
+          "dateField": "RIDES_LAST_REVIEWED",
+          "sources": [
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/",
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://www.themeparkiq.com/disneyland/refurbishment-schedule"
+          ]
+        },
+        {
+          "page": "/characters",
+          "dateField": "CHARACTERS_LAST_REVIEWED",
+          "sources": [
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/",
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        },
+        {
+          "page": "/itineraries",
+          "dateField": "ITINERARIES_LAST_REVIEWED",
+          "sources": [
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/",
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://blogmickey.com/2026/12/disneyland-sets-february-19th-return-for-two-classic-nighttime-shows/",
+            "https://www.laughingplace.com/disney-parks/dlr-rdct-and-woc-return/",
+            "https://disneyparksblog.com/dlr/disneyland-entertainment-2027-fireworks-parade-and-more/"
+          ]
+        },
+        {
+          "page": "/seasonal",
+          "dateField": "SEASONAL_LAST_REVIEWED",
+          "sources": [
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/",
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://www.themeparkiq.com/disneyland/refurbishment-schedule",
+            "https://blogmickey.com/2026/12/disneyland-sets-february-19th-return-for-two-classic-nighttime-shows/",
+            "https://www.laughingplace.com/disney-parks/dlr-rdct-and-woc-return/"
+          ]
+        },
+        {
+          "page": "/holidays",
+          "dateField": "HOLIDAYS_LAST_REVIEWED",
+          "sources": [
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/",
+            "https://mickeyvisit.com/disneyland-changes-ride-closure-date-december-24-2026/",
+            "https://www.themeparkiq.com/disneyland/refurbishment-schedule",
+            "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+          ]
+        },
+        {
+          "page": "/first-visit",
+          "sources": [
+            "https://disneyparksblog.com/dlr/disneyland-entertainment-2027-fireworks-parade-and-more/"
+          ]
+        },
+        {
+          "page": "/fireworks",
+          "sources": [
+            "https://blogmickey.com/2026/12/disneyland-sets-february-19th-return-for-two-classic-nighttime-shows/",
+            "https://www.laughingplace.com/disney-parks/dlr-rdct-and-woc-return/",
+            "https://disneyparksblog.com/dlr/disneyland-entertainment-2027-fireworks-parade-and-more/",
+            "https://allears.net/2026/12/23/wait-disneyland-is-closing-how-many-rides-after-christmas/"
+          ]
+        }
+      ],
+      "changes": [
+        "/rides: all January closure notes re-checked against AllEars and Mickey Visit; no changes (Railroad already Jan 19)",
+        "/characters: Santa tip no longer tells families to go this week; notes both 2026 visits ended Dec 24 and next season starts Nov 12, 2027",
+        "/itineraries: All 6 \"Join World of Color virtual queue\" blocks now warn that Season of Light ends Jan 6 and World of Color returns Feb 19, 2027, so Jan 7 - Feb 18 visitors should check the app and plan an early night",
+        "/seasonal: January card gives the Disneyland Railroad closure as Jan 19 (was Jan 18)",
+        "/holidays: closures list gives the Railroad closure as Jan 19 (was Jan 18); Santa Trolley Barn card no longer says it's Santa's last week",
+        "/first-visit, /fireworks: checked, no changes needed (fireworks quiet stretch Jan 7 - Feb 18 and Feb 19 return already correct)"
+      ],
+      "needsAshu": [
+        "Lunar New Year (Jan 22 - Feb 21, 2027): the Dec 27 roundup reports Duffy and ShellieMay debuting in the procession and new outfits for Mickey, Minnie, Donald and Daisy. Source pages couldn't be re-fetched this run, so /characters Lunar New Year card still mentions Mulan and Mushu only. Confirm and add",
+        "Bluey's Best Day closed Tuesdays and Wednesdays starting in January per AllEars only; not on any page. Confirm in the app",
+        "World of Color Jan 7 - Feb 18: itineraries now warn, but no source says outright that it is dark (only that it returns Feb 19). Check the Disneyland calendar for any January nights",
+        "Disneyland Railroad Jan 19 closure: still Mickey Visit + ThemeParkIQ vs AllEars (Jan 18, older). Quick app check",
+        "Mark Twain Riverboat Jan 11-14 vs ThemeParkIQ Jan 12-15; pages keep Jan 11-14 (AllEars and Mickey Visit agree)",
+        "Mickey as Luke and Minnie as Leia coming to Disney Parks in 2027, details promised in January; add to /characters once Disneyland dates are out",
+        "Lamplight Lounge Boardwalk Dining reopening still conflicts; /food says Jan 18",
+        "Confirm RIDETIME promo code at Get Away Today (still unverified)",
+        "Bigger rewrite: /holidays needs its post-season version (or nav label swap) after Jan 6",
+        "Bigger rewrite: a single late-January closures callout on /itineraries (Railroad from Jan 19, small world from Jan 25, no World of Color until Feb 19) would beat per-block warnings",
+        "Firsthand note worth adding: New Year's Eve with little kids"
+      ]
     }
   ]
 }
